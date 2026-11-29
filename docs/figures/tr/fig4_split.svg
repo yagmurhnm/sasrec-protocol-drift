@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="380" viewBox="0 0 900 380" role="img" aria-labelledby="ti de">
+<title id="ti">Başka bir bölme: P1 leave-one-out ve P2 global zamansal 8:1:1</title>
+<desc id="de">Doğrulama: P1 leave-one-out 0.1426, P2 zamansal, örnek ort. 0.1471, P2 zamansal, kullanıcı ort. 0.1261; Test: P1 leave-one-out 0.1343, P2 zamansal, örnek ort. 0.0907, P2 zamansal, kullanıcı ort. 0.0819</desc>
+<style>
+  .t{fill:#1f2328} .s{fill:#59636e} .g{stroke:#d1d9e0} .ax{stroke:#8c959f}
+  .c1{fill:#2a78d6} .c2{fill:#eb6834} .c3{fill:#1baf7a} .k1{stroke:#2a78d6} .k2{stroke:#eb6834}
+  .dot{fill:#ffffff;stroke:#1f2328} .wh{stroke:#1f2328}
+  text{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Noto Sans",Helvetica,Arial,sans-serif}
+  @media (prefers-color-scheme: dark){
+    .t{fill:#f0f6fc} .s{fill:#9198a1} .g{stroke:#3d444d} .ax{stroke:#656c76}
+    .c1{fill:#3987e5} .c2{fill:#d95926} .c3{fill:#199e70} .k1{stroke:#3987e5} .k2{stroke:#d95926}
+    .dot{fill:#0d1117;stroke:#f0f6fc} .wh{stroke:#f0f6fc}
+  }
+</style>
+<text x="24.0" y="34.0" class="t" font-size="17" text-anchor="start" font-weight="600">Başka bir bölme: P1 leave-one-out ve P2 global zamansal 8:1:1</text>
+<text x="24.0" y="56.0" class="s" font-size="12" text-anchor="start">Tam sıralama NDCG@10 · P2 kendi bölmesinde yeniden eğitildi · değerlendirilen kullanıcı: P1 6,040; P2 1,135 (doğ.) / 1,206 (test) · 3 seed</text>
+<rect x="70" y="70" width="12" height="12" rx="2" class="c1"/>
+<text x="88.0" y="81.0" class="t" font-size="13" text-anchor="start">P1 leave-one-out</text>
+<rect x="220.4" y="70" width="12" height="12" rx="2" class="c2"/>
+<text x="238.4" y="81.0" class="t" font-size="13" text-anchor="start">P2 zamansal, örnek ort.</text>
+<rect x="419.1" y="70" width="12" height="12" rx="2" class="c3"/>
+<text x="437.1" y="81.0" class="t" font-size="13" text-anchor="start">P2 zamansal, kullanıcı ort.</text>
+<line x1="70" x2="880" y1="310.0" y2="310.0" class="ax" stroke-width="1"/>
+<text x="62.0" y="314.0" class="s" font-size="12" text-anchor="end">0.00</text>
+<line x1="70" x2="880" y1="257.5" y2="257.5" class="g" stroke-width="1"/>
+<text x="62.0" y="261.5" class="s" font-size="12" text-anchor="end">0.04</text>
+<line x1="70" x2="880" y1="205.0" y2="205.0" class="g" stroke-width="1"/>
+<text x="62.0" y="209.0" class="s" font-size="12" text-anchor="end">0.08</text>
+<line x1="70" x2="880" y1="152.5" y2="152.5" class="g" stroke-width="1"/>
+<text x="62.0" y="156.5" class="s" font-size="12" text-anchor="end">0.12</text>
+<line x1="70" x2="880" y1="100.0" y2="100.0" class="g" stroke-width="1"/>
+<text x="62.0" y="104.0" class="s" font-size="12" text-anchor="end">0.16</text>
+<path class="c1" d="M142.5,310.0 V126.8 Q142.5,122.8 146.5,122.8 H222.5 Q226.5,122.8 226.5,126.8 V310.0 Z"/>
+<text x="184.5" y="114.8" class="t" font-size="13" text-anchor="middle" font-weight="600">0.1426</text>
+<path class="c2" d="M230.5,310.0 V120.9 Q230.5,116.9 234.5,116.9 H310.5 Q314.5,116.9 314.5,120.9 V310.0 Z"/>
+<text x="272.5" y="108.9" class="t" font-size="13" text-anchor="middle" font-weight="600">0.1471</text>
+<path class="c3" d="M318.5,310.0 V148.5 Q318.5,144.5 322.5,144.5 H398.5 Q402.5,144.5 402.5,148.5 V310.0 Z"/>
+<text x="360.5" y="136.5" class="t" font-size="13" text-anchor="middle" font-weight="600">0.1261</text>
+<text x="272.5" y="332.0" class="t" font-size="14" text-anchor="middle">Doğrulama</text>
+<path class="c1" d="M547.5,310.0 V137.7 Q547.5,133.7 551.5,133.7 H627.5 Q631.5,133.7 631.5,137.7 V310.0 Z"/>
+<text x="589.5" y="125.7" class="t" font-size="13" text-anchor="middle" font-weight="600">0.1343</text>
+<path class="c2" d="M635.5,310.0 V194.9 Q635.5,190.9 639.5,190.9 H715.5 Q719.5,190.9 719.5,194.9 V310.0 Z"/>
+<text x="677.5" y="182.9" class="t" font-size="13" text-anchor="middle" font-weight="600">0.0907</text>
+<path class="c3" d="M723.5,310.0 V206.5 Q723.5,202.5 727.5,202.5 H803.5 Q807.5,202.5 807.5,206.5 V310.0 Z"/>
+<text x="765.5" y="194.5" class="t" font-size="13" text-anchor="middle" font-weight="600">0.0819</text>
+<text x="677.5" y="332.0" class="t" font-size="14" text-anchor="middle">Test</text>
+</svg>

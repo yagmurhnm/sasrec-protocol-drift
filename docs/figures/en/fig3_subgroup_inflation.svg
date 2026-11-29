@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="466" viewBox="0 0 900 466" role="img" aria-labelledby="ti de">
+<title id="ti">Inflation is not uniform: sampled / full NDCG@10 by subgroup</title>
+<desc id="de">All users: pop100 ×3.39, uni100 ×4.28; Target: head item: pop100 ×3.01, uni100 ×3.93; Target: tail item: pop100 ×5.72, uni100 ×6.55; History ≤ 50 items: pop100 ×3.04, uni100 ×3.93; History 401+ items: pop100 ×4.15, uni100 ×4.88; float32 ties with history: 0: pop100 ×6.42, uni100 ×9.31; float32 ties with history: 3–9: pop100 ×2.69, uni100 ×3.18; Last history item → target &gt; 30 d: pop100 ×7.95, uni100 ×12.84; Target dated 2002–03: pop100 ×5.10, uni100 ×7.49</desc>
+<style>
+  .t{fill:#1f2328} .s{fill:#59636e} .g{stroke:#d1d9e0} .ax{stroke:#8c959f}
+  .c1{fill:#2a78d6} .c2{fill:#eb6834} .c3{fill:#1baf7a} .k1{stroke:#2a78d6} .k2{stroke:#eb6834}
+  .dot{fill:#ffffff;stroke:#1f2328} .wh{stroke:#1f2328}
+  text{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Noto Sans",Helvetica,Arial,sans-serif}
+  @media (prefers-color-scheme: dark){
+    .t{fill:#f0f6fc} .s{fill:#9198a1} .g{stroke:#3d444d} .ax{stroke:#656c76}
+    .c1{fill:#3987e5} .c2{fill:#d95926} .c3{fill:#199e70} .k1{stroke:#3987e5} .k2{stroke:#d95926}
+    .dot{fill:#0d1117;stroke:#f0f6fc} .wh{stroke:#f0f6fc}
+  }
+</style>
+<text x="24.0" y="34.0" class="t" font-size="17" text-anchor="start" font-weight="600">Inflation is not uniform: sampled / full NDCG@10 by subgroup</text>
+<text x="24.0" y="56.0" class="s" font-size="13" text-anchor="start">Parent arm, validation, mean of 3 seeds · exploratory analysis</text>
+<rect x="300" y="70" width="12" height="12" rx="2" class="c1"/>
+<text x="318.0" y="81.0" class="t" font-size="13" text-anchor="start">100 popularity negatives</text>
+<rect x="520" y="70" width="12" height="12" rx="2" class="c2"/>
+<text x="538.0" y="81.0" class="t" font-size="13" text-anchor="start">100 uniform negatives</text>
+<line x1="300.0" x2="300.0" y1="98" y2="410.0" class="ax" stroke-width="1"/>
+<text x="300.0" y="428.0" class="s" font-size="12" text-anchor="middle">×0</text>
+<line x1="380.0" x2="380.0" y1="98" y2="410.0" class="g" stroke-width="1"/>
+<text x="380.0" y="428.0" class="s" font-size="12" text-anchor="middle">×2</text>
+<line x1="460.0" x2="460.0" y1="98" y2="410.0" class="g" stroke-width="1"/>
+<text x="460.0" y="428.0" class="s" font-size="12" text-anchor="middle">×4</text>
+<line x1="540.0" x2="540.0" y1="98" y2="410.0" class="g" stroke-width="1"/>
+<text x="540.0" y="428.0" class="s" font-size="12" text-anchor="middle">×6</text>
+<line x1="620.0" x2="620.0" y1="98" y2="410.0" class="g" stroke-width="1"/>
+<text x="620.0" y="428.0" class="s" font-size="12" text-anchor="middle">×8</text>
+<line x1="700.0" x2="700.0" y1="98" y2="410.0" class="g" stroke-width="1"/>
+<text x="700.0" y="428.0" class="s" font-size="12" text-anchor="middle">×10</text>
+<line x1="780.0" x2="780.0" y1="98" y2="410.0" class="g" stroke-width="1"/>
+<text x="780.0" y="428.0" class="s" font-size="12" text-anchor="middle">×12</text>
+<line x1="860.0" x2="860.0" y1="98" y2="410.0" class="g" stroke-width="1"/>
+<text x="860.0" y="428.0" class="s" font-size="12" text-anchor="middle">×14</text>
+<text x="580.0" y="450.0" class="s" font-size="12" text-anchor="middle">ratio to full-ranking NDCG@10</text>
+<text x="288.0" y="117.0" class="t" font-size="13" text-anchor="end" font-weight="600">All users</text>
+<text x="288.0" y="132.0" class="s" font-size="11" text-anchor="end">n = 6,040 · full 0.143</text>
+<path class="c1" d="M300.0,108.0 H432.6 Q435.6,108.0 435.6,111.0 V116.0 Q435.6,119.0 432.6,119.0 H300.0 Z"/>
+<text x="441.6" y="118.0" class="t" font-size="11" text-anchor="start">×3.39</text>
+<path class="c2" d="M300.0,121.0 H468.2 Q471.2,121.0 471.2,124.0 V129.0 Q471.2,132.0 468.2,132.0 H300.0 Z"/>
+<text x="477.2" y="131.0" class="t" font-size="11" text-anchor="start">×4.28</text>
+<text x="288.0" y="151.0" class="t" font-size="13" text-anchor="end">Target: head item</text>
+<text x="288.0" y="166.0" class="s" font-size="11" text-anchor="end">n = 3,738 · full 0.167</text>
+<path class="c1" d="M300.0,142.0 H417.4 Q420.4,142.0 420.4,145.0 V150.0 Q420.4,153.0 417.4,153.0 H300.0 Z"/>
+<text x="426.4" y="152.0" class="t" font-size="11" text-anchor="start">×3.01</text>
+<path class="c2" d="M300.0,155.0 H454.2 Q457.2,155.0 457.2,158.0 V163.0 Q457.2,166.0 454.2,166.0 H300.0 Z"/>
+<text x="463.2" y="165.0" class="t" font-size="11" text-anchor="start">×3.93</text>
+<text x="288.0" y="185.0" class="t" font-size="13" text-anchor="end">Target: tail item</text>
+<text x="288.0" y="200.0" class="s" font-size="11" text-anchor="end">n = 603 · full 0.067</text>
+<path class="c1" d="M300.0,176.0 H525.8 Q528.8,176.0 528.8,179.0 V184.0 Q528.8,187.0 525.8,187.0 H300.0 Z"/>
+<text x="534.8" y="186.0" class="t" font-size="11" text-anchor="start">×5.72</text>
+<path class="c2" d="M300.0,189.0 H559.0 Q562.0,189.0 562.0,192.0 V197.0 Q562.0,200.0 559.0,200.0 H300.0 Z"/>
+<text x="568.0" y="199.0" class="t" font-size="11" text-anchor="start">×6.55</text>
+<text x="288.0" y="219.0" class="t" font-size="13" text-anchor="end">History ≤ 50 items</text>
+<text x="288.0" y="234.0" class="s" font-size="11" text-anchor="end">n = 1,874 · full 0.177</text>
+<path class="c1" d="M300.0,210.0 H418.6 Q421.6,210.0 421.6,213.0 V218.0 Q421.6,221.0 418.6,221.0 H300.0 Z"/>
+<text x="427.6" y="220.0" class="t" font-size="11" text-anchor="start">×3.04</text>
+<path class="c2" d="M300.0,223.0 H454.2 Q457.2,223.0 457.2,226.0 V231.0 Q457.2,234.0 454.2,234.0 H300.0 Z"/>
+<text x="463.2" y="233.0" class="t" font-size="11" text-anchor="start">×3.93</text>
+<text x="288.0" y="253.0" class="t" font-size="13" text-anchor="end">History 401+ items</text>
+<text x="288.0" y="268.0" class="s" font-size="11" text-anchor="end">n = 594 · full 0.086</text>
+<path class="c1" d="M300.0,244.0 H463.0 Q466.0,244.0 466.0,247.0 V252.0 Q466.0,255.0 463.0,255.0 H300.0 Z"/>
+<text x="472.0" y="254.0" class="t" font-size="11" text-anchor="start">×4.15</text>
+<path class="c2" d="M300.0,257.0 H492.2 Q495.2,257.0 495.2,260.0 V265.0 Q495.2,268.0 492.2,268.0 H300.0 Z"/>
+<text x="501.2" y="267.0" class="t" font-size="11" text-anchor="start">×4.88</text>
+<text x="288.0" y="287.0" class="t" font-size="13" text-anchor="end">float32 ties with history: 0</text>
+<text x="288.0" y="302.0" class="s" font-size="11" text-anchor="end">n = 2,324 · full 0.044</text>
+<path class="c1" d="M300.0,278.0 H553.8 Q556.8,278.0 556.8,281.0 V286.0 Q556.8,289.0 553.8,289.0 H300.0 Z"/>
+<text x="562.8" y="288.0" class="t" font-size="11" text-anchor="start">×6.42</text>
+<path class="c2" d="M300.0,291.0 H669.4 Q672.4,291.0 672.4,294.0 V299.0 Q672.4,302.0 669.4,302.0 H300.0 Z"/>
+<text x="678.4" y="301.0" class="t" font-size="11" text-anchor="start">×9.31</text>
+<text x="288.0" y="321.0" class="t" font-size="13" text-anchor="end">float32 ties with history: 3–9</text>
+<text x="288.0" y="336.0" class="s" font-size="11" text-anchor="end">n = 1,584 · full 0.252</text>
+<path class="c1" d="M300.0,312.0 H404.6 Q407.6,312.0 407.6,315.0 V320.0 Q407.6,323.0 404.6,323.0 H300.0 Z"/>
+<text x="413.6" y="322.0" class="t" font-size="11" text-anchor="start">×2.69</text>
+<path class="c2" d="M300.0,325.0 H424.2 Q427.2,325.0 427.2,328.0 V333.0 Q427.2,336.0 424.2,336.0 H300.0 Z"/>
+<text x="433.2" y="335.0" class="t" font-size="11" text-anchor="start">×3.18</text>
+<text x="288.0" y="355.0" class="t" font-size="13" text-anchor="end">Last history item → target &gt; 30 d</text>
+<text x="288.0" y="370.0" class="s" font-size="11" text-anchor="end">n = 179 · full 0.018</text>
+<path class="c1" d="M300.0,346.0 H615.0 Q618.0,346.0 618.0,349.0 V354.0 Q618.0,357.0 615.0,357.0 H300.0 Z"/>
+<text x="624.0" y="356.0" class="t" font-size="11" text-anchor="start">×7.95</text>
+<path class="c2" d="M300.0,359.0 H810.6 Q813.6,359.0 813.6,362.0 V367.0 Q813.6,370.0 810.6,370.0 H300.0 Z"/>
+<text x="819.6" y="369.0" class="t" font-size="11" text-anchor="start">×12.84</text>
+<text x="288.0" y="389.0" class="t" font-size="13" text-anchor="end">Target dated 2002–03</text>
+<text x="288.0" y="404.0" class="s" font-size="11" text-anchor="end">n = 562 · full 0.043</text>
+<path class="c1" d="M300.0,380.0 H501.0 Q504.0,380.0 504.0,383.0 V388.0 Q504.0,391.0 501.0,391.0 H300.0 Z"/>
+<text x="510.0" y="390.0" class="t" font-size="11" text-anchor="start">×5.10</text>
+<path class="c2" d="M300.0,393.0 H596.6 Q599.6,393.0 599.6,396.0 V401.0 Q599.6,404.0 596.6,404.0 H300.0 Z"/>
+<text x="605.6" y="403.0" class="t" font-size="11" text-anchor="start">×7.49</text>
+</svg>

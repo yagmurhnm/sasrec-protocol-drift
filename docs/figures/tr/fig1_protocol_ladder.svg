@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="430" viewBox="0 0 900 430" role="img" aria-labelledby="ti de">
+<title id="ti">Aynı ağırlıklar, dört protokol: test NDCG@10</title>
+<desc id="de">Tam sıralama 0.1343; Tam, geçmiş maskeli 0.1808; 100 popüler negatif 0.4550; 100 rastgele negatif 0.5780; protocol gap +0.4437; L50→L200 -0.0051</desc>
+<style>
+  .t{fill:#1f2328} .s{fill:#59636e} .g{stroke:#d1d9e0} .ax{stroke:#8c959f}
+  .c1{fill:#2a78d6} .c2{fill:#eb6834} .c3{fill:#1baf7a} .k1{stroke:#2a78d6} .k2{stroke:#eb6834}
+  .dot{fill:#ffffff;stroke:#1f2328} .wh{stroke:#1f2328}
+  text{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Noto Sans",Helvetica,Arial,sans-serif}
+  @media (prefers-color-scheme: dark){
+    .t{fill:#f0f6fc} .s{fill:#9198a1} .g{stroke:#3d444d} .ax{stroke:#656c76}
+    .c1{fill:#3987e5} .c2{fill:#d95926} .c3{fill:#199e70} .k1{stroke:#3987e5} .k2{stroke:#d95926}
+    .dot{fill:#0d1117;stroke:#f0f6fc} .wh{stroke:#f0f6fc}
+  }
+</style>
+<text x="24.0" y="34.0" class="t" font-size="19" text-anchor="start" font-weight="600">Aynı ağırlıklar, dört protokol: test NDCG@10</text>
+<text x="24.0" y="58.0" class="s" font-size="13" text-anchor="start">SASRec · RecBole 1.2.1 · MovieLens-1M · 3 seed ortalaması (noktalar = seed'ler)</text>
+<line x1="70" x2="590" y1="350.0" y2="350.0" class="ax" stroke-width="1"/>
+<text x="62.0" y="354.0" class="s" font-size="12" text-anchor="end">0.0</text>
+<line x1="70" x2="590" y1="313.6" y2="313.6" class="g" stroke-width="1"/>
+<text x="62.0" y="317.6" class="s" font-size="12" text-anchor="end">0.1</text>
+<line x1="70" x2="590" y1="277.1" y2="277.1" class="g" stroke-width="1"/>
+<text x="62.0" y="281.1" class="s" font-size="12" text-anchor="end">0.2</text>
+<line x1="70" x2="590" y1="240.7" y2="240.7" class="g" stroke-width="1"/>
+<text x="62.0" y="244.7" class="s" font-size="12" text-anchor="end">0.3</text>
+<line x1="70" x2="590" y1="204.3" y2="204.3" class="g" stroke-width="1"/>
+<text x="62.0" y="208.3" class="s" font-size="12" text-anchor="end">0.4</text>
+<line x1="70" x2="590" y1="167.9" y2="167.9" class="g" stroke-width="1"/>
+<text x="62.0" y="171.9" class="s" font-size="12" text-anchor="end">0.5</text>
+<line x1="70" x2="590" y1="131.4" y2="131.4" class="g" stroke-width="1"/>
+<text x="62.0" y="135.4" class="s" font-size="12" text-anchor="end">0.6</text>
+<line x1="70" x2="590" y1="95.0" y2="95.0" class="g" stroke-width="1"/>
+<text x="62.0" y="99.0" class="s" font-size="12" text-anchor="end">0.7</text>
+<path class="c1" d="M103.0,350.0 V305.1 Q103.0,301.1 107.0,301.1 H163.0 Q167.0,301.1 167.0,305.1 V350.0 Z"/>
+<circle cx="121.0" cy="301.4" r="3.2" class="dot" stroke-width="1.3"/>
+<circle cx="135.0" cy="300.2" r="3.2" class="dot" stroke-width="1.3"/>
+<circle cx="149.0" cy="301.6" r="3.2" class="dot" stroke-width="1.3"/>
+<text x="135.0" y="289.1" class="t" font-size="15" text-anchor="middle" font-weight="600">0.1343</text>
+<text x="135.0" y="271.1" class="s" font-size="13" text-anchor="middle">referans</text>
+<text x="135.0" y="370.0" class="t" font-size="13" text-anchor="middle">Tam sıralama</text>
+<path class="c1" d="M233.0,350.0 V288.1 Q233.0,284.1 237.0,284.1 H293.0 Q297.0,284.1 297.0,288.1 V350.0 Z"/>
+<circle cx="251.0" cy="284.1" r="3.2" class="dot" stroke-width="1.3"/>
+<circle cx="265.0" cy="283.6" r="3.2" class="dot" stroke-width="1.3"/>
+<circle cx="279.0" cy="284.7" r="3.2" class="dot" stroke-width="1.3"/>
+<text x="265.0" y="272.1" class="t" font-size="15" text-anchor="middle" font-weight="600">0.1808</text>
+<text x="265.0" y="254.1" class="s" font-size="13" text-anchor="middle">×1.35</text>
+<text x="265.0" y="370.0" class="t" font-size="13" text-anchor="middle">Tam</text>
+<text x="265.0" y="386.0" class="t" font-size="13" text-anchor="middle">geçmiş maskeli</text>
+<path class="c1" d="M363.0,350.0 V188.2 Q363.0,184.2 367.0,184.2 H423.0 Q427.0,184.2 427.0,188.2 V350.0 Z"/>
+<circle cx="381.0" cy="184.9" r="3.2" class="dot" stroke-width="1.3"/>
+<circle cx="395.0" cy="183.8" r="3.2" class="dot" stroke-width="1.3"/>
+<circle cx="409.0" cy="184.1" r="3.2" class="dot" stroke-width="1.3"/>
+<text x="395.0" y="172.2" class="t" font-size="15" text-anchor="middle" font-weight="600">0.4550</text>
+<text x="395.0" y="154.2" class="s" font-size="13" text-anchor="middle">×3.39</text>
+<text x="395.0" y="370.0" class="t" font-size="13" text-anchor="middle">100 popüler</text>
+<text x="395.0" y="386.0" class="t" font-size="13" text-anchor="middle">negatif</text>
+<path class="c1" d="M493.0,350.0 V143.4 Q493.0,139.4 497.0,139.4 H553.0 Q557.0,139.4 557.0,143.4 V350.0 Z"/>
+<circle cx="511.0" cy="140.3" r="3.2" class="dot" stroke-width="1.3"/>
+<circle cx="525.0" cy="139.0" r="3.2" class="dot" stroke-width="1.3"/>
+<circle cx="539.0" cy="139.0" r="3.2" class="dot" stroke-width="1.3"/>
+<text x="525.0" y="127.4" class="t" font-size="15" text-anchor="middle" font-weight="600">0.5780</text>
+<text x="525.0" y="109.4" class="s" font-size="13" text-anchor="middle">×4.30</text>
+<text x="525.0" y="370.0" class="t" font-size="13" text-anchor="middle">100 rastgele</text>
+<text x="525.0" y="386.0" class="t" font-size="13" text-anchor="middle">negatif</text>
+<text transform="rotate(-90 24 222.5)" x="24.0" y="222.5" class="s" font-size="12" text-anchor="middle">NDCG@10</text>
+<line x1="622" x2="622" y1="75" y2="390" class="g" stroke-width="1"/>
+<text x="760.0" y="89.0" class="s" font-size="12" text-anchor="middle">Aynı y ekseni</text>
+<line x1="640" x2="880" y1="350.0" y2="350.0" class="ax" stroke-width="1"/>
+<line x1="640" x2="880" y1="313.6" y2="313.6" class="g" stroke-width="1"/>
+<line x1="640" x2="880" y1="277.1" y2="277.1" class="g" stroke-width="1"/>
+<line x1="640" x2="880" y1="240.7" y2="240.7" class="g" stroke-width="1"/>
+<line x1="640" x2="880" y1="204.3" y2="204.3" class="g" stroke-width="1"/>
+<line x1="640" x2="880" y1="167.9" y2="167.9" class="g" stroke-width="1"/>
+<line x1="640" x2="880" y1="131.4" y2="131.4" class="g" stroke-width="1"/>
+<line x1="640" x2="880" y1="95.0" y2="95.0" class="g" stroke-width="1"/>
+<path class="c1" d="M672.0,350.0 V192.4 Q672.0,188.4 676.0,188.4 H724.0 Q728.0,188.4 728.0,192.4 V350.0 Z"/>
+<text x="700.0" y="176.4" class="t" font-size="15" text-anchor="middle" font-weight="600">+0.4437</text>
+<rect x="792.0" y="348.0" width="56" height="2.0" class="c2"/>
+<text x="820.0" y="336.0" class="t" font-size="15" text-anchor="middle" font-weight="600">−0.0051</text>
+<path d="M736.0,188.4 h10 V348.0 h-10" fill="none" class="ax" stroke-width="1.2"/>
+<text x="752.0" y="265.2" class="t" font-size="14" text-anchor="start" font-weight="600">≈87 kat büyük</text>
+<text x="752.0" y="283.2" class="s" font-size="12" text-anchor="start">0.4437 / 0.0051</text>
+<text x="700.0" y="370.0" class="t" font-size="13" text-anchor="middle">Protokol seçimi</text>
+<text x="700.0" y="386.0" class="s" font-size="12" text-anchor="middle">full → uni100</text>
+<text x="820.0" y="370.0" class="t" font-size="13" text-anchor="middle">Model değişikliği</text>
+<text x="820.0" y="386.0" class="s" font-size="12" text-anchor="middle">L 50 → 200</text>
+</svg>
