@@ -1,0 +1,81 @@
+kategori,user_id,liste,konum,film_adi,yil,tur,skor,gecmiste,hedef_mi,hedef_film_adi,hedef_sira0_maskesiz,hedef_sira0_maskeli,gecmis_ustte_d,gecmis_top10_maskesiz_g,gecmis_uzunlugu
+T1,2699,maskesiz,1,Good Will Hunting,1997,Drama,7.1484,1,0,From Here to Eternity,95,86,9,3,98
+T1,2699,maskesiz,2,"Last Picture Show, The",1971,Drama,6.8941,0,0,From Here to Eternity,95,86,9,3,98
+T1,2699,maskesiz,3,Sling Blade,1996,Drama Thriller,6.8802,0,0,From Here to Eternity,95,86,9,3,98
+T1,2699,maskesiz,4,Chariots of Fire,1981,Drama,6.758,0,0,From Here to Eternity,95,86,9,3,98
+T1,2699,maskesiz,5,My Left Foot,1989,Drama,6.685,1,0,From Here to Eternity,95,86,9,3,98
+T1,2699,maskesiz,6,"Elephant Man, The",1980,Drama,6.5716,0,0,From Here to Eternity,95,86,9,3,98
+T1,2699,maskesiz,7,Apollo 13,1995,Drama,6.5341,0,0,From Here to Eternity,95,86,9,3,98
+T1,2699,maskesiz,8,Dead Man Walking,1995,Drama,6.5045,1,0,From Here to Eternity,95,86,9,3,98
+T1,2699,maskesiz,9,Elizabeth,1998,Drama,6.428,0,0,From Here to Eternity,95,86,9,3,98
+T1,2699,maskesiz,10,October Sky,1999,Drama,6.3403,0,0,From Here to Eternity,95,86,9,3,98
+T1,2699,maskeli,1,"Last Picture Show, The",1971,Drama,6.8941,0,0,From Here to Eternity,95,86,9,3,98
+T1,2699,maskeli,2,Sling Blade,1996,Drama Thriller,6.8802,0,0,From Here to Eternity,95,86,9,3,98
+T1,2699,maskeli,3,Chariots of Fire,1981,Drama,6.758,0,0,From Here to Eternity,95,86,9,3,98
+T1,2699,maskeli,4,"Elephant Man, The",1980,Drama,6.5716,0,0,From Here to Eternity,95,86,9,3,98
+T1,2699,maskeli,5,Apollo 13,1995,Drama,6.5341,0,0,From Here to Eternity,95,86,9,3,98
+T1,2699,maskeli,6,Elizabeth,1998,Drama,6.428,0,0,From Here to Eternity,95,86,9,3,98
+T1,2699,maskeli,7,October Sky,1999,Drama,6.3403,0,0,From Here to Eternity,95,86,9,3,98
+T1,2699,maskeli,8,"Right Stuff, The",1983,Drama,6.3309,0,0,From Here to Eternity,95,86,9,3,98
+T1,2699,maskeli,9,Awakenings,1990,Drama,6.2867,0,0,From Here to Eternity,95,86,9,3,98
+T1,2699,maskeli,10,Hoosiers,1986,Drama,6.2839,0,0,From Here to Eternity,95,86,9,3,98
+T2,3580,maskesiz,1,Tomorrow Never Dies,1997,Action Romance Thriller,8.529,0,0,Lethal Weapon,51,42,9,3,70
+T2,3580,maskesiz,2,Rumble in the Bronx,1995,Action Adventure Crime,8.5282,0,0,Lethal Weapon,51,42,9,3,70
+T2,3580,maskesiz,3,Men in Black,1997,Action Adventure Comedy Sci-Fi,8.3719,0,0,Lethal Weapon,51,42,9,3,70
+T2,3580,maskesiz,4,Clear and Present Danger,1994,Action Adventure Thriller,8.3125,0,0,Lethal Weapon,51,42,9,3,70
+T2,3580,maskesiz,5,Face/Off,1997,Action Sci-Fi Thriller,8.3026,1,0,Lethal Weapon,51,42,9,3,70
+T2,3580,maskesiz,6,Willow,1988,Action Adventure Fantasy,8.1488,1,0,Lethal Weapon,51,42,9,3,70
+T2,3580,maskesiz,7,GoldenEye,1995,Action Adventure Thriller,7.9859,0,0,Lethal Weapon,51,42,9,3,70
+T2,3580,maskesiz,8,Logan's Run,1976,Action Adventure Sci-Fi,7.8564,0,0,Lethal Weapon,51,42,9,3,70
+T2,3580,maskesiz,9,Conan the Barbarian,1982,Action Adventure,7.5884,0,0,Lethal Weapon,51,42,9,3,70
+T2,3580,maskesiz,10,Predator,1987,Action Sci-Fi Thriller,7.5224,1,0,Lethal Weapon,51,42,9,3,70
+T2,3580,maskeli,1,Tomorrow Never Dies,1997,Action Romance Thriller,8.529,0,0,Lethal Weapon,51,42,9,3,70
+T2,3580,maskeli,2,Rumble in the Bronx,1995,Action Adventure Crime,8.5282,0,0,Lethal Weapon,51,42,9,3,70
+T2,3580,maskeli,3,Men in Black,1997,Action Adventure Comedy Sci-Fi,8.3719,0,0,Lethal Weapon,51,42,9,3,70
+T2,3580,maskeli,4,Clear and Present Danger,1994,Action Adventure Thriller,8.3125,0,0,Lethal Weapon,51,42,9,3,70
+T2,3580,maskeli,5,GoldenEye,1995,Action Adventure Thriller,7.9859,0,0,Lethal Weapon,51,42,9,3,70
+T2,3580,maskeli,6,Logan's Run,1976,Action Adventure Sci-Fi,7.8564,0,0,Lethal Weapon,51,42,9,3,70
+T2,3580,maskeli,7,Conan the Barbarian,1982,Action Adventure,7.5884,0,0,Lethal Weapon,51,42,9,3,70
+T2,3580,maskeli,8,Desperado,1995,Action Romance Thriller,7.339,0,0,Lethal Weapon,51,42,9,3,70
+T2,3580,maskeli,9,Enemy of the State,1998,Action Thriller,7.285,0,0,Lethal Weapon,51,42,9,3,70
+T2,3580,maskeli,10,Die Hard: With a Vengeance,1995,Action Thriller,7.2782,0,0,Lethal Weapon,51,42,9,3,70
+K,2356,maskesiz,1,"Birds, The",1963,Horror,9.3821,1,0,Planet of the Apes,15,9,6,4,22
+K,2356,maskesiz,2,Rosemary's Baby,1968,Horror Thriller,8.9462,0,0,Planet of the Apes,15,9,6,4,22
+K,2356,maskesiz,3,Splendor in the Grass,1961,Drama,8.0418,0,0,Planet of the Apes,15,9,6,4,22
+K,2356,maskesiz,4,Easy Rider,1969,Adventure Drama,7.9541,1,0,Planet of the Apes,15,9,6,4,22
+K,2356,maskesiz,5,Who's Afraid of Virginia Woolf?,1966,Drama,7.6672,1,0,Planet of the Apes,15,9,6,4,22
+K,2356,maskesiz,6,Butch Cassidy and the Sundance Kid,1969,Action Comedy Western,7.6019,0,0,Planet of the Apes,15,9,6,4,22
+K,2356,maskesiz,7,Belle de jour,1967,Drama,7.5372,0,0,Planet of the Apes,15,9,6,4,22
+K,2356,maskesiz,8,"Producers, The",1968,Comedy Musical,7.4891,0,0,Planet of the Apes,15,9,6,4,22
+K,2356,maskesiz,9,"Odd Couple, The",1968,Comedy,7.4766,0,0,Planet of the Apes,15,9,6,4,22
+K,2356,maskesiz,10,Cat Ballou,1965,Comedy Western,7.474,1,0,Planet of the Apes,15,9,6,4,22
+K,2356,maskeli,1,Rosemary's Baby,1968,Horror Thriller,8.9462,0,0,Planet of the Apes,15,9,6,4,22
+K,2356,maskeli,2,Splendor in the Grass,1961,Drama,8.0418,0,0,Planet of the Apes,15,9,6,4,22
+K,2356,maskeli,3,Butch Cassidy and the Sundance Kid,1969,Action Comedy Western,7.6019,0,0,Planet of the Apes,15,9,6,4,22
+K,2356,maskeli,4,Belle de jour,1967,Drama,7.5372,0,0,Planet of the Apes,15,9,6,4,22
+K,2356,maskeli,5,"Producers, The",1968,Comedy Musical,7.4891,0,0,Planet of the Apes,15,9,6,4,22
+K,2356,maskeli,6,"Odd Couple, The",1968,Comedy,7.4766,0,0,Planet of the Apes,15,9,6,4,22
+K,2356,maskeli,7,"Man for All Seasons, A",1966,Drama,7.3444,0,0,Planet of the Apes,15,9,6,4,22
+K,2356,maskeli,8,West Side Story,1961,Musical Romance,7.3027,0,0,Planet of the Apes,15,9,6,4,22
+K,2356,maskeli,9,Jaws,1975,Action Horror,7.2162,0,0,Planet of the Apes,15,9,6,4,22
+K,2356,maskeli,10,Planet of the Apes,1968,Action Sci-Fi,7.0496,0,1,Planet of the Apes,15,9,6,4,22
+D,2032,maskesiz,1,Deep Impact,1998,Action Drama Sci-Fi Thriller,8.3083,0,0,Double Jeopardy,3,3,0,2,61
+D,2032,maskesiz,2,Outbreak,1995,Action Drama Thriller,8.295,0,0,Double Jeopardy,3,3,0,2,61
+D,2032,maskesiz,3,Demolition Man,1993,Action Sci-Fi,8.004,0,0,Double Jeopardy,3,3,0,2,61
+D,2032,maskesiz,4,Double Jeopardy,1999,Action Thriller,7.9739,0,1,Double Jeopardy,3,3,0,2,61
+D,2032,maskesiz,5,Natural Born Killers,1994,Action Thriller,7.9492,0,0,Double Jeopardy,3,3,0,2,61
+D,2032,maskesiz,6,Arachnophobia,1990,Action Comedy Sci-Fi Thriller,7.9317,0,0,Double Jeopardy,3,3,0,2,61
+D,2032,maskesiz,7,Cliffhanger,1993,Action Adventure Crime,7.7245,0,0,Double Jeopardy,3,3,0,2,61
+D,2032,maskesiz,8,"Jackal, The",1997,Action Thriller,7.5316,1,0,Double Jeopardy,3,3,0,2,61
+D,2032,maskesiz,9,Blown Away,1994,Action Thriller,7.5039,0,0,Double Jeopardy,3,3,0,2,61
+D,2032,maskesiz,10,Mercury Rising,1998,Action Drama Thriller,7.3988,1,0,Double Jeopardy,3,3,0,2,61
+D,2032,maskeli,1,Deep Impact,1998,Action Drama Sci-Fi Thriller,8.3083,0,0,Double Jeopardy,3,3,0,2,61
+D,2032,maskeli,2,Outbreak,1995,Action Drama Thriller,8.295,0,0,Double Jeopardy,3,3,0,2,61
+D,2032,maskeli,3,Demolition Man,1993,Action Sci-Fi,8.004,0,0,Double Jeopardy,3,3,0,2,61
+D,2032,maskeli,4,Double Jeopardy,1999,Action Thriller,7.9739,0,1,Double Jeopardy,3,3,0,2,61
+D,2032,maskeli,5,Natural Born Killers,1994,Action Thriller,7.9492,0,0,Double Jeopardy,3,3,0,2,61
+D,2032,maskeli,6,Arachnophobia,1990,Action Comedy Sci-Fi Thriller,7.9317,0,0,Double Jeopardy,3,3,0,2,61
+D,2032,maskeli,7,Cliffhanger,1993,Action Adventure Crime,7.7245,0,0,Double Jeopardy,3,3,0,2,61
+D,2032,maskeli,8,Blown Away,1994,Action Thriller,7.5039,0,0,Double Jeopardy,3,3,0,2,61
+D,2032,maskeli,9,Con Air,1997,Action Adventure Thriller,7.3706,0,0,Double Jeopardy,3,3,0,2,61
+D,2032,maskeli,10,Waterworld,1995,Action Adventure,7.3583,0,0,Double Jeopardy,3,3,0,2,61

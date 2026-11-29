@@ -1,0 +1,19 @@
+{
+ "zaman": "2026-10-14T20:09:41",
+ "gpu": "NVIDIA A100-SXM4-40GB",
+ "rc_beklenti": 0,
+ "ihlaller": [],
+ "K5_ORTAM_FARKI": false,
+ "k5_satirlari": [],
+ "diger_ihlaller": [],
+ "ek_denetim": [],
+ "gru4rec_epoch_sure_sn_ort": 10.84,
+ "h04_kumulatif_sa": 0.098,
+ "tam_tahmin_sa": {
+  "merkez_sa": 0.68,
+  "alt_sa": 0.32,
+  "ust_sa": 1.35
+ },
+ "tam_izni": true,
+ "sinama": false
+}

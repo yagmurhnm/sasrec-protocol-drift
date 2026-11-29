@@ -1,0 +1,285 @@
+{
+  "zaman_utc": "2026-10-14T21:36:15+00:00",
+  "etiket": "KIRMIZI kart H04 (KK-6); BETİMSEL; sınıf/iddia yok; yalnız valid; eğitim yok, test yok",
+  "seed": 2020,
+  "duman": 0,
+  "resmi_n": 400,
+  "betik_sha256": "85ac04c2f88da7a15579bcf45833cb947f19ae2013fd61dc52a296a604894ed2",
+  "ortak_sha256": "521b0a016bbbc4febc25490c6e62b96dcad9a0667c8b66c99d55cf1f12d325f3",
+  "revizyon_kontrol_sha256": "348877bddfa3bc499afc3272fa24d4024199510d50f6eaa53a987c92fd1f7a28",
+  "sinir_kontrol_sha256": "176f875231cedeb05778c0fd5c94dce67aced80681a2196e670d97fbcb59ae6e",
+  "kimlik": {
+    "R12_yolu_ebeveyn": {
+      "n2020_sira_farkli": 0,
+      "n101_sira_farkli": 0,
+      "n202_sira_farkli": 0,
+      "n303_sira_farkli": 0,
+      "n404_sira_farkli": 0,
+      "gecti": true
+    },
+    "G_full_maskeli": {
+      "teshis_csv": "varyantlar/H04_teshis/cikti/puan_H04_gru4rec_tam_s2020.csv",
+      "teshis_csv_sha256": "8a8f1037f6f5682942ad46b0bf29aba9dd6df0117188f41c034cb448f87c08d7",
+      "full_sira_farkli": 0,
+      "maskeli_sira_farkli": 0,
+      "colab_sira": {
+        "n_karsilastirilan": 6040,
+        "sira_farkli": 5,
+        "max_abs": 1,
+        "ndcg_degisen": 0,
+        "ornek": [
+          [
+            "5552",
+            63,
+            62
+          ],
+          [
+            "4126",
+            950,
+            949
+          ],
+          [
+            "3971",
+            659,
+            660
+          ],
+          [
+            "3695",
+            1915,
+            1916
+          ],
+          [
+            "1827",
+            1438,
+            1439
+          ]
+        ],
+        "gecti": true
+      },
+      "maskeli_le_full_ihlal": 0,
+      "gecti": true
+    },
+    "G_pop100": {
+      "resmi_yol_n": 400,
+      "resmi_yol_sira_farkli": 0,
+      "neg_sha256": "29d933bed2333cb1549542cc875bd118b2696c4f6ecd955f8b4c021ca2fe59b5",
+      "aday_ort": 97.14172185430463,
+      "esitli_kullanici": 0,
+      "gecti": true
+    },
+    "G_uni100": {
+      "resmi_yol_n": 400,
+      "resmi_yol_sira_farkli": 0,
+      "neg_sha256": "e6f211040692a7d79dda81e006425ac2be0052cb23bb3a13f88e693d34796119",
+      "aday_ort": 99.65347682119206,
+      "esitli_kullanici": 0,
+      "gecti": true
+    },
+    "L50_full_maskeli": {
+      "teshis_csv": "varyantlar/H04_teshis/cikti/puan_baseline_L50_tam_s2020.csv",
+      "teshis_csv_sha256": "124b029787fd2585ed8b8130f7ae97d94fca1019190cd4946b840f974ebd282b",
+      "full_sira_farkli": 0,
+      "maskeli_sira_farkli": 0,
+      "colab_sira": {
+        "n_karsilastirilan": 6040,
+        "sira_farkli": 0,
+        "max_abs": 0,
+        "ndcg_degisen": 0,
+        "ornek": [],
+        "gecti": true
+      },
+      "maskeli_le_full_ihlal": 0,
+      "gecti": true
+    },
+    "L50_pop100": {
+      "resmi_yol_n": 400,
+      "resmi_yol_sira_farkli": 0,
+      "neg_sha256": "29d933bed2333cb1549542cc875bd118b2696c4f6ecd955f8b4c021ca2fe59b5",
+      "aday_ort": 97.14172185430463,
+      "esitli_kullanici": 0,
+      "preds_valid_sira_farkli": 0,
+      "4hane": [
+        true,
+        true
+      ],
+      "SINIR_A1_neg_sha256_ayni": true,
+      "gecti": true
+    },
+    "L50_uni100": {
+      "resmi_yol_n": 400,
+      "resmi_yol_sira_farkli": 0,
+      "neg_sha256": "e6f211040692a7d79dda81e006425ac2be0052cb23bb3a13f88e693d34796119",
+      "aday_ort": 99.65347682119206,
+      "esitli_kullanici": 0,
+      "preds_valid_sira_farkli": 0,
+      "4hane": [
+        true,
+        true
+      ],
+      "SINIR_A1_neg_sha256_ayni": true,
+      "gecti": true
+    },
+    "K9_negatif": {
+      "pop100": true,
+      "uni100": true
+    },
+    "kang_negatif_kollar_ayni": true
+  },
+  "muhur": {
+    "G": {
+      "ckpt/H04_gru4rec_tam_s2020/GRU4Rec-best.pth": {
+        "sha256": "c528d4a2674377c46bced9038bdf8461b453f78bb694c6462a50e815b9fb526b",
+        "muhur": "c528d4a2674377c46bced9038bdf8461b453f78bb694c6462a50e815b9fb526b",
+        "esit": true
+      }
+    },
+    "L50": {
+      "ckpt/baseline_L50_tam_s2020/SASRec-best.pth": {
+        "sha256": "ff6ef90924d710cc85aad6308bd1df89d6b4d8f0f88b3f50195adc95e440501f",
+        "muhur": "ff6ef90924d710cc85aad6308bd1df89d6b4d8f0f88b3f50195adc95e440501f",
+        "esit": true
+      }
+    }
+  },
+  "param_sayisi": {
+    "G": 319232,
+    "L50": 340544
+  },
+  "en_iyi_epoch": {
+    "G": 105,
+    "L50": 22
+  },
+  "config_farki": {
+    "G_full": [],
+    "G_pop100": [
+      "eval_args",
+      "test_neg_sample_args",
+      "valid_neg_sample_args"
+    ],
+    "G_uni100": [
+      "eval_args",
+      "test_neg_sample_args",
+      "valid_neg_sample_args"
+    ],
+    "L50_full": [],
+    "L50_pop100": [
+      "eval_args",
+      "test_neg_sample_args",
+      "valid_neg_sample_args"
+    ],
+    "L50_uni100": [
+      "eval_args",
+      "test_neg_sample_args",
+      "valid_neg_sample_args"
+    ]
+  },
+  "kang": {
+    "G": {
+      "hucre": [
+        {
+          "neg_seed": 2020,
+          "ana": true,
+          "ndcg@10": 0.6673034150256765,
+          "hit@10": 0.8509933774834437,
+          "neg_sha256": "5025a43feb733435465e0cd1383943cda7bba30a4ee44b0d7351d1f4bdca4424"
+        },
+        {
+          "neg_seed": 101,
+          "ana": false,
+          "ndcg@10": 0.6728404928173017,
+          "hit@10": 0.8526490066225165,
+          "neg_sha256": "9c0acc6d4823fb573e231a791ff3417fc381ea68b75b995d789e8b299c21adc1"
+        },
+        {
+          "neg_seed": 202,
+          "ana": false,
+          "ndcg@10": 0.6658059092525612,
+          "hit@10": 0.8486754966887418,
+          "neg_sha256": "c7cb519baca49ef12c190632d6d22b3c6f1d4116283590e9dacbba19f59ffb7e"
+        },
+        {
+          "neg_seed": 303,
+          "ana": false,
+          "ndcg@10": 0.6690003567023772,
+          "hit@10": 0.8526490066225165,
+          "neg_sha256": "1bff5980bcf469009345b33fa57ce8d4764fca6408b31a52d2a8964d4830f720"
+        },
+        {
+          "neg_seed": 404,
+          "ana": false,
+          "ndcg@10": 0.6716925442622931,
+          "hit@10": 0.8485099337748344,
+          "neg_sha256": "7c5438777d20f7a2e36e057ed46fe6c35c1d574cb3e613bab899f6c9a98c55e5"
+        }
+      ],
+      "analitik": {
+        "E_ndcg@10": 0.6701601020559946,
+        "se_tek_cekilis": 0.001815821350910204,
+        "z_5cekilis_ort": -1.0240110939383125
+      }
+    },
+    "L50": {
+      "hucre": [
+        {
+          "neg_seed": 2020,
+          "ana": true,
+          "ndcg@10": 0.6296536377366888,
+          "hit@10": 0.8263245033112583,
+          "neg_sha256": "5025a43feb733435465e0cd1383943cda7bba30a4ee44b0d7351d1f4bdca4424"
+        },
+        {
+          "neg_seed": 101,
+          "ana": false,
+          "ndcg@10": 0.6323886524869674,
+          "hit@10": 0.8248344370860927,
+          "neg_sha256": "9c0acc6d4823fb573e231a791ff3417fc381ea68b75b995d789e8b299c21adc1"
+        },
+        {
+          "neg_seed": 202,
+          "ana": false,
+          "ndcg@10": 0.6332870033370716,
+          "hit@10": 0.8276490066225165,
+          "neg_sha256": "c7cb519baca49ef12c190632d6d22b3c6f1d4116283590e9dacbba19f59ffb7e"
+        },
+        {
+          "neg_seed": 303,
+          "ana": false,
+          "ndcg@10": 0.6338911638605343,
+          "hit@10": 0.8283112582781457,
+          "neg_sha256": "1bff5980bcf469009345b33fa57ce8d4764fca6408b31a52d2a8964d4830f720"
+        },
+        {
+          "neg_seed": 404,
+          "ana": false,
+          "ndcg@10": 0.6372799935541642,
+          "hit@10": 0.8258278145695365,
+          "neg_sha256": "7c5438777d20f7a2e36e057ed46fe6c35c1d574cb3e613bab899f6c9a98c55e5"
+        }
+      ],
+      "analitik": {
+        "E_ndcg@10": 0.6336458233355068,
+        "se_tek_cekilis": 0.0018574702712424796,
+        "z_5cekilis_ort": -0.4162019796633849
+      }
+    }
+  },
+  "sure_sn": {
+    "G_full_kang": 4.5,
+    "G_pop100": 2.4,
+    "G_uni100": 2.1,
+    "L50_full_kang": 4.7,
+    "L50_pop100": 4.5,
+    "L50_uni100": 4.3
+  },
+  "ortam": {
+    "python": "3.9.6",
+    "torch": "2.8.0",
+    "numpy": "1.26.4",
+    "recbole": "1.2.1",
+    "platform": "macOS-26.6.2-arm64-arm-64bit",
+    "PYTHONHASHSEED": "0",
+    "deterministic": true,
+    "cuda": false
+  },
+  "toplam_sn": 72.5
+}

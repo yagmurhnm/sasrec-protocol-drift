@@ -1,0 +1,3 @@
+[kosum] torch 2.11.0+cu130 cuda_available=True
+[kosum] başladı run=H04_gru4rec_tam_s1234 pid=9034
+[kosum] bitti run=H04_gru4rec_tam_s1234 rc=0 sure=1072.8s  val_recall@10=0.3195, val_mrr@10=0.1418, val_ndcg@10=0.1833, val_hit@10=0.3195, val_precision@10=0.032, val_ndcg@10_kullanici_ort=0.183345

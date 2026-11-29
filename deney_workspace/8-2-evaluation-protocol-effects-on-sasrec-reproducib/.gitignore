@@ -1,0 +1,8 @@
+# MovieLens-1M license forbids redistribution: raw data and splits are never committed.
+# Run scripts/veri_hazirla.py to rebuild them (see data/data_manifest.md for checksums).
+/data/ml-1m/
+/data/raw/
+/data/splits/
+__pycache__/
+*.pyc
+.DS_Store

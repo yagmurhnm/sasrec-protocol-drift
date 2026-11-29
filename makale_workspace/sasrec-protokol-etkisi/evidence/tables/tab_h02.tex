@@ -1,0 +1,30 @@
+%% OTOMATİK ÜRETİLDİ — evidence/scripts/build_tables.py; elle düzenleme yapmayın.
+%% Kanıt id'leri: H02-001, H02-002, H02-003, H02-004, H02-005, H02-006, H02-007, H02-008, H02-010, H02-011, H02-012, H02-017, H02-021, H02-022, H02-023, H02-024, H02-036, H02-037, H02-038, H02-039, H02-040, H02-210, H02-212, H02-238, H02-248, H02-249, H02-260, H02-261, MRD-004
+\begin{table}[!htbp]
+\centering\small
+\caption{H02, full NDCG@10: P1 (LOO) ve P2 (global zamansal 8:1:1), iki ortalama biriminde; doğrulama ve test (ikinci açılış). Köşeli: \%95 GA.}\label{tab:h02}
+\begin{tabularx}{\textwidth}{@{}>{\raggedright\arraybackslash}X >{\centering\arraybackslash}p{3.4cm} >{\centering\arraybackslash}p{3.4cm}@{}}
+\toprule
+Satır & Doğrulama & Test (ikinci açılış) \\
+\midrule
+P2 değerlendirme kitlesi: kullanıcı / örnek & 1,135 / 99,416 & 1,206 / 99,416 \\
+P1 LOO, kullanıcı-ort.\ (6,040) & 0.1426\newline [0.1362, 0.1491] & 0.1343\newline [0.1280, 0.1406] \\
+P2, örnek-ort. & 0.1471\newline [0.1401, 0.1543] & 0.0907\newline [0.0849, 0.0966] \\
+P2, kullanıcı-ort. & 0.1261\newline [0.1203, 0.1321] & 0.0819\newline [0.0772, 0.0866] \\
+\midrule
+$\Delta$ P2 $-$ P1, örnek-ort. & $+$0.0045\newline [$-$0.0053, $+$0.0141] & $-$0.0436\newline [$-$0.0520, $-$0.0350] \\
+$\Delta$ P2 $-$ P1, kullanıcı-ort. & $-$0.0165\newline [$-$0.0252, $-$0.0078] & $-$0.0524\newline [$-$0.0602, $-$0.0446] \\
+\midrule
+\multicolumn{3}{@{}l}{\textit{Ayrıştırma$^{\mathrm{PH}}$, sıra 1: önce ağırlık (P2), sonra bölme}} \\
+\quad Bileşen: ağırlık (örnek $\to$ kullanıcı) & $+$0.0210 & $+$0.0088 \\
+\quad Bileşen: bölme, sabit popülasyon & $+$0.0153\newline [$+$0.0012, $+$0.0291] & $+$0.0138\newline [$+$0.0034, $+$0.0237] \\
+\multicolumn{3}{@{}l}{\textit{Ayrıştırma$^{\mathrm{PH}}$, sıra 2: önce bölme (örnek ağırlıklı), sonra ağırlık (P1)}} \\
+\quad Bileşen: bölme, sabit popülasyon & $+$0.0398\newline [$+$0.0119, $+$0.0640] & $+$0.0381\newline [$+$0.0235, $+$0.0514] \\
+\quad Bileşen: ağırlık (örnek $\to$ kullanıcı) & $-$0.0035 & $-$0.0155 \\
+Bileşen: popülasyon (P2 kitlesi vs 6,040; iki sırada aynı) & $-$0.0318 & $-$0.0662 \\
+P1 değeri: P2 kitlesi / diğer kullanıcılar & 0.1108 / 0.1500 & 0.0681 / 0.1508 \\
+Test/doğrulama oranı: P2 örnek-ort.\ / P1 & -- & 0.617 / 0.942 \\
+\botrule
+\end{tabularx}
+\footnotetext{Bileşen tanımları ve iki uygulama sırası Yöntem bölümündedir; sabit-popülasyon GA'ları aynı kullanıcılar üzerinde eşli bootstrap, $\Delta$ GA'ları bağımsız bootstrap. Ön-kayıt durumu: işaretsiz satırlar ön-kayıtlı; $^{\mathrm{K}}$ keşifsel (ön-kayıtsız ölçüm); $^{\mathrm{PH}}$ post-hoc (ön-kayıtsız, sonuçlar görüldükten sonra eklenen protokol ya da ayrıştırma); $^{\mathrm{TS}}$ test kümesi açıldıktan sonra eklendi.}
+\end{table}

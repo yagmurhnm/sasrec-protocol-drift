@@ -1,0 +1,1659 @@
+{
+ "olusturma": "deney-yurutucu, 2026-10-12 (H03 içe aktarım)",
+ "aciklama": "H03 ikincil/mekanizma ölçümleri. Tüm sayılar runs/*/metrics.json ve preds_valid.csv'den; test çağrılmadı. Kollar: ithal = baseline_ithal_s* (T4, L=50, ebeveyn), L50 = baseline_L50_tam_s* (A100, donanım-eşli), L200 = H03_len200_tam_s* (A100).",
+ "ana": {
+  "ithal": {
+   "seed": {
+    "42": {
+     "val_ndcg@10": 0.1419,
+     "val_hit@10": 0.2715,
+     "val_mrr@10": 0.1027,
+     "en_iyi_epoch": 41,
+     "toplam_epoch": 53,
+     "devam_sayisi": null,
+     "param_sayisi": 340544,
+     "tepe_bellek_mb": null,
+     "cihaz": "cpu (arm64, arm) — yalnız yeniden değerlendirme; eğitim: Colab Tesla T4 (önceki çalışma, torch 2.11.0+cu130)"
+    },
+    "1234": {
+     "val_ndcg@10": 0.144,
+     "val_hit@10": 0.272,
+     "val_mrr@10": 0.1052,
+     "en_iyi_epoch": 49,
+     "toplam_epoch": 61,
+     "devam_sayisi": null,
+     "param_sayisi": 340544,
+     "tepe_bellek_mb": null,
+     "cihaz": "cpu (arm64, arm) — yalnız yeniden değerlendirme; eğitim: Colab Tesla T4 (önceki çalışma, torch 2.11.0+cu130)"
+    },
+    "2020": {
+     "val_ndcg@10": 0.142,
+     "val_hit@10": 0.2717,
+     "val_mrr@10": 0.1026,
+     "en_iyi_epoch": 54,
+     "toplam_epoch": 66,
+     "devam_sayisi": null,
+     "param_sayisi": 340544,
+     "tepe_bellek_mb": null,
+     "cihaz": "cpu (arm64, arm) — yalnız yeniden değerlendirme; eğitim: Colab Tesla T4 (önceki çalışma, torch 2.11.0+cu130)"
+    }
+   },
+   "val_ndcg@10": {
+    "ort": 0.142633,
+    "std_ddof1": 0.001185
+   },
+   "val_hit@10": {
+    "ort": 0.271733,
+    "std_ddof1": 0.000252
+   },
+   "val_mrr@10": {
+    "ort": 0.1035,
+    "std_ddof1": 0.001473
+   }
+  },
+  "L50": {
+   "seed": {
+    "42": {
+     "val_ndcg@10": 0.1447,
+     "val_hit@10": 0.2707,
+     "val_mrr@10": 0.1065,
+     "en_iyi_epoch": 55,
+     "toplam_epoch": 67,
+     "devam_sayisi": 3,
+     "param_sayisi": 340544,
+     "tepe_bellek_mb": 1918,
+     "cihaz": "NVIDIA A100-SXM4-80GB"
+    },
+    "1234": {
+     "val_ndcg@10": 0.1424,
+     "val_hit@10": 0.2689,
+     "val_mrr@10": 0.1041,
+     "en_iyi_epoch": 39,
+     "toplam_epoch": 51,
+     "devam_sayisi": 2,
+     "param_sayisi": 340544,
+     "tepe_bellek_mb": 1918,
+     "cihaz": "NVIDIA A100-SXM4-80GB"
+    },
+    "2020": {
+     "val_ndcg@10": 0.1393,
+     "val_hit@10": 0.2611,
+     "val_mrr@10": 0.1023,
+     "en_iyi_epoch": 22,
+     "toplam_epoch": 34,
+     "devam_sayisi": 1,
+     "param_sayisi": 340544,
+     "tepe_bellek_mb": 1918,
+     "cihaz": "NVIDIA A100-SXM4-80GB"
+    }
+   },
+   "val_ndcg@10": {
+    "ort": 0.142133,
+    "std_ddof1": 0.00271
+   },
+   "val_hit@10": {
+    "ort": 0.2669,
+    "std_ddof1": 0.005103
+   },
+   "val_mrr@10": {
+    "ort": 0.1043,
+    "std_ddof1": 0.002107
+   }
+  },
+  "L200": {
+   "seed": {
+    "42": {
+     "val_ndcg@10": 0.1391,
+     "val_hit@10": 0.2637,
+     "val_mrr@10": 0.1013,
+     "en_iyi_epoch": 49,
+     "toplam_epoch": 61,
+     "devam_sayisi": 3,
+     "param_sayisi": 350144,
+     "tepe_bellek_mb": 9507,
+     "cihaz": "NVIDIA A100-SXM4-80GB"
+    },
+    "1234": {
+     "val_ndcg@10": 0.1372,
+     "val_hit@10": 0.2672,
+     "val_mrr@10": 0.0977,
+     "en_iyi_epoch": 38,
+     "toplam_epoch": 50,
+     "devam_sayisi": 2,
+     "param_sayisi": 350144,
+     "tepe_bellek_mb": 9507,
+     "cihaz": "NVIDIA A100-SXM4-80GB"
+    },
+    "2020": {
+     "val_ndcg@10": 0.1379,
+     "val_hit@10": 0.2647,
+     "val_mrr@10": 0.0994,
+     "en_iyi_epoch": 47,
+     "toplam_epoch": 59,
+     "devam_sayisi": 3,
+     "param_sayisi": 350144,
+     "tepe_bellek_mb": 9507,
+     "cihaz": "NVIDIA A100-SXM4-80GB"
+    }
+   },
+   "val_ndcg@10": {
+    "ort": 0.138067,
+    "std_ddof1": 0.000961
+   },
+   "val_hit@10": {
+    "ort": 0.2652,
+    "std_ddof1": 0.001803
+   },
+   "val_mrr@10": {
+    "ort": 0.099467,
+    "std_ddof1": 0.001801
+   }
+  }
+ },
+ "delta": {
+  "L200_eksi_ithal": {
+   "val_ndcg@10": {
+    "seed": {
+     "42": -0.0028,
+     "1234": -0.0068,
+     "2020": -0.0041
+    },
+    "ort": -0.004567,
+    "std_ddof1": 0.00204
+   },
+   "val_hit@10": {
+    "seed": {
+     "42": -0.0078,
+     "1234": -0.0048,
+     "2020": -0.007
+    },
+    "ort": -0.006533,
+    "std_ddof1": 0.001553
+   },
+   "val_mrr@10": {
+    "seed": {
+     "42": -0.0014,
+     "1234": -0.0075,
+     "2020": -0.0032
+    },
+    "ort": -0.004033,
+    "std_ddof1": 0.003134
+   }
+  },
+  "L200_eksi_L50": {
+   "val_ndcg@10": {
+    "seed": {
+     "42": -0.0056,
+     "1234": -0.0052,
+     "2020": -0.0014
+    },
+    "ort": -0.004067,
+    "std_ddof1": 0.002318
+   },
+   "val_hit@10": {
+    "seed": {
+     "42": -0.007,
+     "1234": -0.0017,
+     "2020": 0.0036
+    },
+    "ort": -0.0017,
+    "std_ddof1": 0.0053
+   },
+   "val_mrr@10": {
+    "seed": {
+     "42": -0.0052,
+     "1234": -0.0064,
+     "2020": -0.0029
+    },
+    "ort": -0.004833,
+    "std_ddof1": 0.001779
+   }
+  },
+  "L50_eksi_ithal": {
+   "val_ndcg@10": {
+    "seed": {
+     "42": 0.0028,
+     "1234": -0.0016,
+     "2020": -0.0027
+    },
+    "ort": -0.0005,
+    "std_ddof1": 0.00291
+   },
+   "val_hit@10": {
+    "seed": {
+     "42": -0.0008,
+     "1234": -0.0031,
+     "2020": -0.0106
+    },
+    "ort": -0.004833,
+    "std_ddof1": 0.005125
+   },
+   "val_mrr@10": {
+    "seed": {
+     "42": 0.0038,
+     "1234": -0.0011,
+     "2020": -0.0003
+    },
+    "ort": 0.0008,
+    "std_ddof1": 0.002629
+   }
+  }
+ },
+ "delta_yuvarlanmamis_ornek_ortalamasi": {
+  "L200_eksi_ithal": -0.004595,
+  "L200_eksi_L50": -0.004094,
+  "L50_eksi_ithal": -0.000501
+ },
+ "ornek_ortalamasi_yuvarlanmamis": {
+  "ithal_s42": 0.141949,
+  "ithal_s1234": 0.143952,
+  "ithal_s2020": 0.141998,
+  "L50_s42": 0.144687,
+  "L50_s1234": 0.14244,
+  "L50_s2020": 0.139269,
+  "L200_s42": 0.139074,
+  "L200_s1234": 0.137164,
+  "L200_s2020": 0.137877
+ },
+ "alt_grup_full": {
+  "kova_tanimi": "gecmis_uzunlugu = kullanıcının tüm etkileşimi − 2 (valid hedefinden önceki geçmiş)",
+  "kollar": {
+   "ithal": {
+    "gecmis_le50": {
+     "seed": {
+      "42": 0.173674,
+      "1234": 0.178824,
+      "2020": 0.177206
+     },
+     "ort": 0.176568,
+     "std_ddof1": 0.002634,
+     "n": 1874
+    },
+    "gecmis_51_200": {
+     "seed": {
+      "42": 0.147445,
+      "1234": 0.146971,
+      "2020": 0.143379
+     },
+     "ort": 0.145932,
+     "std_ddof1": 0.002223,
+     "n": 2605
+    },
+    "gecmis_gt200": {
+     "seed": {
+      "42": 0.094691,
+      "1234": 0.097049,
+      "2020": 0.097428
+     },
+     "ort": 0.096389,
+     "std_ddof1": 0.001483,
+     "n": 1561
+    }
+   },
+   "L50": {
+    "gecmis_le50": {
+     "seed": {
+      "42": 0.184713,
+      "1234": 0.176858,
+      "2020": 0.168749
+     },
+     "ort": 0.176773,
+     "std_ddof1": 0.007982,
+     "n": 1874
+    },
+    "gecmis_51_200": {
+     "seed": {
+      "42": 0.144281,
+      "1234": 0.146138,
+      "2020": 0.142458
+     },
+     "ort": 0.144292,
+     "std_ddof1": 0.00184,
+     "n": 2605
+    },
+    "gecmis_gt200": {
+     "seed": {
+      "42": 0.097314,
+      "1234": 0.094949,
+      "2020": 0.098554
+     },
+     "ort": 0.096939,
+     "std_ddof1": 0.001832,
+     "n": 1561
+    }
+   },
+   "L200": {
+    "gecmis_le50": {
+     "seed": {
+      "42": 0.174776,
+      "1234": 0.176477,
+      "2020": 0.176135
+     },
+     "ort": 0.175796,
+     "std_ddof1": 0.0009,
+     "n": 1874
+    },
+    "gecmis_51_200": {
+     "seed": {
+      "42": 0.139996,
+      "1234": 0.136911,
+      "2020": 0.137025
+     },
+     "ort": 0.137977,
+     "std_ddof1": 0.001749,
+     "n": 2605
+    },
+    "gecmis_gt200": {
+     "seed": {
+      "42": 0.094674,
+      "1234": 0.09039,
+      "2020": 0.093368
+     },
+     "ort": 0.092811,
+     "std_ddof1": 0.002196,
+     "n": 1561
+    }
+   }
+  },
+  "farklar": {
+   "L200_eksi_L50": {
+    "gecmis_le50": {
+     "seed": {
+      "42": -0.009937,
+      "1234": -0.000381,
+      "2020": 0.007386
+     },
+     "ort": -0.000977
+    },
+    "gecmis_51_200": {
+     "seed": {
+      "42": -0.004285,
+      "1234": -0.009227,
+      "2020": -0.005433
+     },
+     "ort": -0.006315
+    },
+    "gecmis_gt200": {
+     "seed": {
+      "42": -0.00264,
+      "1234": -0.004559,
+      "2020": -0.005186
+     },
+     "ort": -0.004128
+    }
+   },
+   "L200_eksi_ithal": {
+    "gecmis_le50": {
+     "seed": {
+      "42": 0.001102,
+      "1234": -0.002347,
+      "2020": -0.001071
+     },
+     "ort": -0.000772
+    },
+    "gecmis_51_200": {
+     "seed": {
+      "42": -0.007449,
+      "1234": -0.01006,
+      "2020": -0.006354
+     },
+     "ort": -0.007955
+    },
+    "gecmis_gt200": {
+     "seed": {
+      "42": -1.7e-05,
+      "1234": -0.006659,
+      "2020": -0.00406
+     },
+     "ort": -0.003578
+    }
+   },
+   "L50_eksi_ithal": {
+    "gecmis_le50": {
+     "seed": {
+      "42": 0.011039,
+      "1234": -0.001966,
+      "2020": -0.008457
+     },
+     "ort": 0.000205
+    },
+    "gecmis_51_200": {
+     "seed": {
+      "42": -0.003164,
+      "1234": -0.000833,
+      "2020": -0.000921
+     },
+     "ort": -0.00164
+    },
+    "gecmis_gt200": {
+     "seed": {
+      "42": 0.002623,
+      "1234": -0.0021,
+      "2020": 0.001126
+     },
+     "ort": 0.00055
+    }
+   }
+  }
+ },
+ "kullanici_esli_full": {
+  "yontem": "kullanıcı başına NDCG@10, her kolda 3 seed ortalaması; fark = kol A − kol B; %95 GA: kullanıcılar üzerinde yüzdelik bootstrap, B=10000, rng seed 20261012 (seed varyansı bu GA'ya girmez)",
+  "L200_eksi_L50": {
+   "tum": {
+    "n": 6040,
+    "fark_ort": -0.004094,
+    "ga95": [
+     -0.006558,
+     -0.001658
+    ]
+   },
+   "gecmis_le50": {
+    "n": 1874,
+    "fark_ort": -0.000978,
+    "ga95": [
+     -0.005335,
+     0.003301
+    ]
+   },
+   "gecmis_51_200": {
+    "n": 2605,
+    "fark_ort": -0.006315,
+    "ga95": [
+     -0.010548,
+     -0.002177
+    ]
+   },
+   "gecmis_gt200": {
+    "n": 1561,
+    "fark_ort": -0.004128,
+    "ga95": [
+     -0.008242,
+     -5.1e-05
+    ]
+   },
+   "seed_esli": {
+    "42": {
+     "fark_ort": -0.005614,
+     "fark_gecmis_le50": -0.009937,
+     "fark_gecmis_51_200": -0.004285,
+     "fark_gecmis_gt200": -0.00264,
+     "hit_kazanan_kullanici": 210,
+     "hit_kaybeden_kullanici": 252
+    },
+    "1234": {
+     "fark_ort": -0.005276,
+     "fark_gecmis_le50": -0.000381,
+     "fark_gecmis_51_200": -0.009227,
+     "fark_gecmis_gt200": -0.004559,
+     "hit_kazanan_kullanici": 241,
+     "hit_kaybeden_kullanici": 251
+    },
+    "2020": {
+     "fark_ort": -0.001392,
+     "fark_gecmis_le50": 0.007385,
+     "fark_gecmis_51_200": -0.005432,
+     "fark_gecmis_gt200": -0.005186,
+     "hit_kazanan_kullanici": 260,
+     "hit_kaybeden_kullanici": 238
+    }
+   }
+  },
+  "L200_eksi_ithal": {
+   "tum": {
+    "n": 6040,
+    "fark_ort": -0.004595,
+    "ga95": [
+     -0.007095,
+     -0.002075
+    ]
+   },
+   "gecmis_le50": {
+    "n": 1874,
+    "fark_ort": -0.000772,
+    "ga95": [
+     -0.004887,
+     0.003406
+    ]
+   },
+   "gecmis_51_200": {
+    "n": 2605,
+    "fark_ort": -0.007954,
+    "ga95": [
+     -0.012075,
+     -0.003822
+    ]
+   },
+   "gecmis_gt200": {
+    "n": 1561,
+    "fark_ort": -0.003579,
+    "ga95": [
+     -0.007549,
+     0.000381
+    ]
+   },
+   "seed_esli": {
+    "42": {
+     "fark_ort": -0.002875,
+     "fark_gecmis_le50": 0.001102,
+     "fark_gecmis_51_200": -0.007449,
+     "fark_gecmis_gt200": -1.7e-05,
+     "hit_kazanan_kullanici": 202,
+     "hit_kaybeden_kullanici": 249
+    },
+    "1234": {
+     "fark_ort": -0.006788,
+     "fark_gecmis_le50": -0.002347,
+     "fark_gecmis_51_200": -0.01006,
+     "fark_gecmis_gt200": -0.006659,
+     "hit_kazanan_kullanici": 217,
+     "hit_kaybeden_kullanici": 246
+    },
+    "2020": {
+     "fark_ort": -0.004122,
+     "fark_gecmis_le50": -0.001071,
+     "fark_gecmis_51_200": -0.006354,
+     "fark_gecmis_gt200": -0.00406,
+     "hit_kazanan_kullanici": 216,
+     "hit_kaybeden_kullanici": 258
+    }
+   }
+  },
+  "L50_eksi_ithal": {
+   "tum": {
+    "n": 6040,
+    "fark_ort": -0.000501,
+    "ga95": [
+     -0.002449,
+     0.001488
+    ]
+   },
+   "gecmis_le50": {
+    "n": 1874,
+    "fark_ort": 0.000206,
+    "ga95": [
+     -0.003618,
+     0.004229
+    ]
+   },
+   "gecmis_51_200": {
+    "n": 2605,
+    "fark_ort": -0.001639,
+    "ga95": [
+     -0.004666,
+     0.001437
+    ]
+   },
+   "gecmis_gt200": {
+    "n": 1561,
+    "fark_ort": 0.00055,
+    "ga95": [
+     -0.002715,
+     0.00378
+    ]
+   },
+   "seed_esli": {
+    "42": {
+     "fark_ort": 0.002739,
+     "fark_gecmis_le50": 0.01104,
+     "fark_gecmis_51_200": -0.003164,
+     "fark_gecmis_gt200": 0.002623,
+     "hit_kazanan_kullanici": 193,
+     "hit_kaybeden_kullanici": 198
+    },
+    "1234": {
+     "fark_ort": -0.001512,
+     "fark_gecmis_le50": -0.001966,
+     "fark_gecmis_51_200": -0.000833,
+     "fark_gecmis_gt200": -0.0021,
+     "hit_kazanan_kullanici": 188,
+     "hit_kaybeden_kullanici": 207
+    },
+    "2020": {
+     "fark_ort": -0.00273,
+     "fark_gecmis_le50": -0.008456,
+     "fark_gecmis_51_200": -0.000921,
+     "fark_gecmis_gt200": 0.001126,
+     "hit_kazanan_kullanici": 177,
+     "hit_kaybeden_kullanici": 241
+    }
+   }
+  },
+  "L200_eksi_L50_ince_kova": {
+   "0-50": {
+    "n": 1874,
+    "L50_ort": 0.176774,
+    "L200_ort": 0.175796,
+    "fark_ort": -0.000978
+   },
+   "51-100": {
+    "n": 1309,
+    "L50_ort": 0.155528,
+    "L200_ort": 0.14831,
+    "fark_ort": -0.007219
+   },
+   "101-200": {
+    "n": 1296,
+    "L50_ort": 0.132944,
+    "L200_ort": 0.127541,
+    "fark_ort": -0.005402
+   },
+   "201-400": {
+    "n": 967,
+    "L50_ort": 0.102255,
+    "L200_ort": 0.098727,
+    "fark_ort": -0.003528
+   },
+   "401-ust": {
+    "n": 594,
+    "L50_ort": 0.088286,
+    "L200_ort": 0.08318,
+    "fark_ort": -0.005106
+   }
+  }
+ },
+ "uni100": {
+  "kaynak": "runs/{baseline_L50,H03_len200}_uni100_s*/ (kosum.py damgalı, kuyruk h03-uni100, yerel CPU); ithal (T4 L=50) değerleri runs/h01a3_uni100_s*/metrics.json",
+  "kollar": {
+   "ithal": {
+    "run_id": [
+     "h01a3_uni100_s42",
+     "h01a3_uni100_s1234",
+     "h01a3_uni100_s2020"
+    ],
+    "seed": {
+     "42": {
+      "val_ndcg@10": 0.6088,
+      "val_hit@10": 0.8166,
+      "val_mrr@10": 0.5426,
+      "alt_grup": {
+       "val_ndcg@10_gecmis_51_200": 0.621808,
+       "val_ndcg@10_gecmis_gt200": 0.482479,
+       "val_ndcg@10_gecmis_le50": 0.695998,
+       "val_ndcg@10_hedefpop_q1": 0.501938,
+       "val_ndcg@10_hedefpop_q2": 0.601237,
+       "val_ndcg@10_hedefpop_q3": 0.644416,
+       "val_ndcg@10_hedefpop_q4": 0.687309,
+       "n_gecmis_51_200": 2605,
+       "n_gecmis_gt200": 1561,
+       "n_gecmis_le50": 1874,
+       "n_hedefpop_q1": 1510,
+       "n_hedefpop_q2": 1501,
+       "n_hedefpop_q3": 1515,
+       "n_hedefpop_q4": 1514
+      }
+     },
+     "1234": {
+      "val_ndcg@10": 0.6111,
+      "val_hit@10": 0.8197,
+      "val_mrr@10": 0.5445,
+      "alt_grup": {
+       "val_ndcg@10_gecmis_51_200": 0.627285,
+       "val_ndcg@10_gecmis_gt200": 0.482355,
+       "val_ndcg@10_gecmis_le50": 0.695728,
+       "val_ndcg@10_hedefpop_q1": 0.508063,
+       "val_ndcg@10_hedefpop_q2": 0.600089,
+       "val_ndcg@10_hedefpop_q3": 0.648718,
+       "val_ndcg@10_hedefpop_q4": 0.686994,
+       "n_gecmis_51_200": 2605,
+       "n_gecmis_gt200": 1561,
+       "n_gecmis_le50": 1874,
+       "n_hedefpop_q1": 1510,
+       "n_hedefpop_q2": 1501,
+       "n_hedefpop_q3": 1515,
+       "n_hedefpop_q4": 1514
+      }
+     },
+     "2020": {
+      "val_ndcg@10": 0.6117,
+      "val_hit@10": 0.8202,
+      "val_mrr@10": 0.5455,
+      "alt_grup": {
+       "val_ndcg@10_gecmis_51_200": 0.628658,
+       "val_ndcg@10_gecmis_gt200": 0.486962,
+       "val_ndcg@10_gecmis_le50": 0.692167,
+       "val_ndcg@10_hedefpop_q1": 0.509528,
+       "val_ndcg@10_hedefpop_q2": 0.601515,
+       "val_ndcg@10_hedefpop_q3": 0.652828,
+       "val_ndcg@10_hedefpop_q4": 0.682714,
+       "n_gecmis_51_200": 2605,
+       "n_gecmis_gt200": 1561,
+       "n_gecmis_le50": 1874,
+       "n_hedefpop_q1": 1510,
+       "n_hedefpop_q2": 1501,
+       "n_hedefpop_q3": 1515,
+       "n_hedefpop_q4": 1514
+      }
+     }
+    },
+    "val_ndcg@10": {
+     "ort": 0.610533,
+     "std_ddof1": 0.001531
+    },
+    "val_hit@10": {
+     "ort": 0.818833,
+     "std_ddof1": 0.00195
+    },
+    "val_mrr@10": {
+     "ort": 0.5442,
+     "std_ddof1": 0.001473
+    }
+   },
+   "L50": {
+    "run_id": [
+     "baseline_L50_uni100_s42",
+     "baseline_L50_uni100_s1234",
+     "baseline_L50_uni100_s2020"
+    ],
+    "seed": {
+     "42": {
+      "val_ndcg@10": 0.6102,
+      "val_hit@10": 0.8184,
+      "val_mrr@10": 0.5439,
+      "negatif_sha256": "ec69245161fa340e2216810137e705bc28cadca4f9a633470624f18ecaa30c34",
+      "alt_grup": {
+       "val_ndcg@10_gecmis_51_200": 0.621376,
+       "val_ndcg@10_gecmis_gt200": 0.486791,
+       "val_ndcg@10_gecmis_le50": 0.697485,
+       "n_gecmis_51_200": 2605,
+       "n_gecmis_gt200": 1561,
+       "n_gecmis_le50": 1874
+      }
+     },
+     "1234": {
+      "val_ndcg@10": 0.6072,
+      "val_hit@10": 0.8159,
+      "val_mrr@10": 0.5409,
+      "negatif_sha256": "7e237c4e04edc88d4134c1dc1c7c3e993fcc1cca334c2c73a742675b50213ff4",
+      "alt_grup": {
+       "val_ndcg@10_gecmis_51_200": 0.621597,
+       "val_ndcg@10_gecmis_gt200": 0.485965,
+       "val_ndcg@10_gecmis_le50": 0.688232,
+       "n_gecmis_51_200": 2605,
+       "n_gecmis_gt200": 1561,
+       "n_gecmis_le50": 1874
+      }
+     },
+     "2020": {
+      "val_ndcg@10": 0.6047,
+      "val_hit@10": 0.8129,
+      "val_mrr@10": 0.5386,
+      "negatif_sha256": "e09c69e552bfce1813f228ad19c22fee8a4c20ae5c0c8c35dd955d61cb440575",
+      "alt_grup": {
+       "val_ndcg@10_gecmis_51_200": 0.622505,
+       "val_ndcg@10_gecmis_gt200": 0.480228,
+       "val_ndcg@10_gecmis_le50": 0.6837,
+       "n_gecmis_51_200": 2605,
+       "n_gecmis_gt200": 1561,
+       "n_gecmis_le50": 1874
+      }
+     }
+    },
+    "val_ndcg@10": {
+     "ort": 0.607367,
+     "std_ddof1": 0.002754
+    },
+    "val_hit@10": {
+     "ort": 0.815733,
+     "std_ddof1": 0.002754
+    },
+    "val_mrr@10": {
+     "ort": 0.541133,
+     "std_ddof1": 0.002658
+    }
+   },
+   "L200": {
+    "run_id": [
+     "H03_len200_uni100_s42",
+     "H03_len200_uni100_s1234",
+     "H03_len200_uni100_s2020"
+    ],
+    "seed": {
+     "42": {
+      "val_ndcg@10": 0.6105,
+      "val_hit@10": 0.823,
+      "val_mrr@10": 0.543,
+      "negatif_sha256": "ec69245161fa340e2216810137e705bc28cadca4f9a633470624f18ecaa30c34",
+      "alt_grup": {
+       "val_ndcg@10_gecmis_51_200": 0.618834,
+       "val_ndcg@10_gecmis_gt200": 0.484567,
+       "val_ndcg@10_gecmis_le50": 0.703957,
+       "n_gecmis_51_200": 2605,
+       "n_gecmis_gt200": 1561,
+       "n_gecmis_le50": 1874
+      }
+     },
+     "1234": {
+      "val_ndcg@10": 0.6053,
+      "val_hit@10": 0.8194,
+      "val_mrr@10": 0.5373,
+      "negatif_sha256": "7e237c4e04edc88d4134c1dc1c7c3e993fcc1cca334c2c73a742675b50213ff4",
+      "alt_grup": {
+       "val_ndcg@10_gecmis_51_200": 0.618844,
+       "val_ndcg@10_gecmis_gt200": 0.479209,
+       "val_ndcg@10_gecmis_le50": 0.691494,
+       "n_gecmis_51_200": 2605,
+       "n_gecmis_gt200": 1561,
+       "n_gecmis_le50": 1874
+      }
+     },
+     "2020": {
+      "val_ndcg@10": 0.6077,
+      "val_hit@10": 0.8161,
+      "val_mrr@10": 0.5415,
+      "negatif_sha256": "e09c69e552bfce1813f228ad19c22fee8a4c20ae5c0c8c35dd955d61cb440575",
+      "alt_grup": {
+       "val_ndcg@10_gecmis_51_200": 0.618167,
+       "val_ndcg@10_gecmis_gt200": 0.483822,
+       "val_ndcg@10_gecmis_le50": 0.696295,
+       "n_gecmis_51_200": 2605,
+       "n_gecmis_gt200": 1561,
+       "n_gecmis_le50": 1874
+      }
+     }
+    },
+    "val_ndcg@10": {
+     "ort": 0.607833,
+     "std_ddof1": 0.002603
+    },
+    "val_hit@10": {
+     "ort": 0.8195,
+     "std_ddof1": 0.003451
+    },
+    "val_mrr@10": {
+     "ort": 0.5406,
+     "std_ddof1": 0.002955
+    }
+   }
+  },
+  "negatifler_ayni_L50_L200": {
+   "42": true,
+   "1234": true,
+   "2020": true
+  },
+  "delta": {
+   "L200_eksi_L50": {
+    "val_ndcg@10": {
+     "seed": {
+      "42": 0.0003,
+      "1234": -0.0019,
+      "2020": 0.003
+     },
+     "ort": 0.000467
+    },
+    "val_hit@10": {
+     "seed": {
+      "42": 0.0046,
+      "1234": 0.0035,
+      "2020": 0.0032
+     },
+     "ort": 0.003767
+    },
+    "val_mrr@10": {
+     "seed": {
+      "42": -0.0009,
+      "1234": -0.0036,
+      "2020": 0.0029
+     },
+     "ort": -0.000533
+    }
+   },
+   "L200_eksi_ithal": {
+    "val_ndcg@10": {
+     "seed": {
+      "42": 0.0017,
+      "1234": -0.0058,
+      "2020": -0.004
+     },
+     "ort": -0.0027
+    },
+    "val_hit@10": {
+     "seed": {
+      "42": 0.0064,
+      "1234": -0.0003,
+      "2020": -0.0041
+     },
+     "ort": 0.000667
+    },
+    "val_mrr@10": {
+     "seed": {
+      "42": 0.0004,
+      "1234": -0.0072,
+      "2020": -0.004
+     },
+     "ort": -0.0036
+    }
+   },
+   "L50_eksi_ithal": {
+    "val_ndcg@10": {
+     "seed": {
+      "42": 0.0014,
+      "1234": -0.0039,
+      "2020": -0.007
+     },
+     "ort": -0.003167
+    },
+    "val_hit@10": {
+     "seed": {
+      "42": 0.0018,
+      "1234": -0.0038,
+      "2020": -0.0073
+     },
+     "ort": -0.0031
+    },
+    "val_mrr@10": {
+     "seed": {
+      "42": 0.0013,
+      "1234": -0.0036,
+      "2020": -0.0069
+     },
+     "ort": -0.003067
+    }
+   }
+  },
+  "kullanici_esli": {
+   "yontem": "kullanıcı başına NDCG@10, her kolda 3 seed ortalaması; fark = kol A − kol B; %95 GA: kullanıcılar üzerinde yüzdelik bootstrap, B=10000, rng seed 20261012 (seed varyansı bu GA'ya girmez)",
+   "L200_eksi_L50": {
+    "tum": {
+     "fark_ort": 0.00046,
+     "ga95": [
+      -0.001956,
+      0.002943
+     ]
+    },
+    "gecmis_le50": {
+     "n": 1874,
+     "fark_ort": 0.007443,
+     "ga95": [
+      0.003682,
+      0.011318
+     ]
+    },
+    "gecmis_51_200": {
+     "n": 2605,
+     "fark_ort": -0.003211,
+     "ga95": [
+      -0.00736,
+      0.000865
+     ]
+    },
+    "gecmis_gt200": {
+     "n": 1561,
+     "fark_ort": -0.001796,
+     "ga95": [
+      -0.006606,
+      0.002929
+     ]
+    }
+   },
+   "L200_eksi_ithal": {
+    "tum": {
+     "fark_ort": -0.002699,
+     "ga95": [
+      -0.005246,
+      -0.000223
+     ]
+    },
+    "gecmis_le50": {
+     "n": 1874,
+     "fark_ort": 0.002617,
+     "ga95": [
+      -0.001164,
+      0.00637
+     ]
+    },
+    "gecmis_51_200": {
+     "n": 2605,
+     "fark_ort": -0.007302,
+     "ga95": [
+      -0.01152,
+      -0.003075
+     ]
+    },
+    "gecmis_gt200": {
+     "n": 1561,
+     "fark_ort": -0.001399,
+     "ga95": [
+      -0.006047,
+      0.003422
+     ]
+    }
+   }
+  },
+  "kang_T5_referans": {
+   "uni100_n50": 0.557,
+   "uni100_n200": 0.587,
+   "fark": 0.03,
+   "kaynak": "hipotezler/H03.md Kaynak satırı (Kang & McAuley 2018 T5)"
+  }
+ },
+ "sure_onucus_sirali": {
+  "not": "Yalnız sıralı (paralel=1) duman ve ön-uçuş koşumları; tam aşamada 6 koşum aynı A100'de eşzamanlıydı.",
+  "kosumlar": {
+   "baseline_L50_duman_s2020": {
+    "epoch_egitim_sn": [
+     52.78
+    ],
+    "epoch_sure_sn": 52.92,
+    "epoch_egitim_sn_ort": 52.78,
+    "tepe_bellek_mb": 1917,
+    "paralel": 1,
+    "done_sure_sn": 94.2,
+    "veri_kurulum_sn": 24.5,
+    "val_ndcg@10": 0.0716
+   },
+   "H03_len200_duman_s2020": {
+    "epoch_egitim_sn": [
+     85.11
+    ],
+    "epoch_sure_sn": 85.34,
+    "epoch_egitim_sn_ort": 85.11,
+    "tepe_bellek_mb": 9507,
+    "paralel": 1,
+    "done_sure_sn": 125.8,
+    "veri_kurulum_sn": 27.3,
+    "val_ndcg@10": 0.0691
+   },
+   "baseline_kisa_onucus_s42": {
+    "epoch_egitim_sn": [
+     52.39,
+     51.3,
+     51.23
+    ],
+    "epoch_sure_sn": 51.73,
+    "epoch_egitim_sn_ort": 51.64,
+    "tepe_bellek_mb": 1917,
+    "paralel": 1,
+    "done_sure_sn": 193.2,
+    "veri_kurulum_sn": 25.0,
+    "val_ndcg@10": 0.1092
+   },
+   "baseline_kisa_onucus_s1234": {
+    "epoch_egitim_sn": [
+     51.82,
+     52.49,
+     51.56
+    ],
+    "epoch_sure_sn": 52.05,
+    "epoch_egitim_sn_ort": 51.96,
+    "tepe_bellek_mb": 1917,
+    "paralel": 1,
+    "done_sure_sn": 194.7,
+    "veri_kurulum_sn": 25.5,
+    "val_ndcg@10": 0.1097
+   },
+   "H03_len200_onucus_s42": {
+    "epoch_egitim_sn": [
+     85.97,
+     86.09,
+     85.57
+    ],
+    "epoch_sure_sn": 86.08,
+    "epoch_egitim_sn_ort": 85.88,
+    "tepe_bellek_mb": 9507,
+    "paralel": 1,
+    "done_sure_sn": 299.2,
+    "veri_kurulum_sn": 27.7,
+    "val_ndcg@10": 0.107
+   },
+   "H03_len200_onucus_s1234": {
+    "epoch_egitim_sn": [
+     86.22,
+     85.35,
+     84.91
+    ],
+    "epoch_sure_sn": 85.7,
+    "epoch_egitim_sn_ort": 85.49,
+    "tepe_bellek_mb": 9507,
+    "paralel": 1,
+    "done_sure_sn": 298.0,
+    "veri_kurulum_sn": 27.5,
+    "val_ndcg@10": 0.1055
+   }
+  },
+  "oran_L200_L50_epoch_egitim_onucus_A100": 1.654,
+  "oran_L200_L50_epoch_egitim_duman_A100": 1.613,
+  "oran_L200_L50_epoch_train_T4_duman": 4.563,
+  "kart_FLOP_modeli_oran": 5.4,
+  "kart_Kang_T5_oran": 3.4
+ },
+ "tam_asama_denetim": {
+  "kosumlar": {
+   "baseline_L50_tam_s42": {
+    "epoch_bitisik": true,
+    "toplam_epoch": 67,
+    "en_iyi_epoch_metrics": 55,
+    "en_iyi_epoch_kayittan": 55,
+    "en_iyi_valid_kayittan": 0.1447,
+    "val_ndcg@10": 0.1447,
+    "devam_sayisi": 3,
+    "kesik_oturum_sayisi": 4,
+    "oturumlar": [
+     {
+      "dizin": "baseline_L50_tam_s42_kesik1",
+      "baslangic": "2026-10-10T18:57:25",
+      "son_heartbeat": "2026-10-10T21:35:51",
+      "kaydedilen_epoch": 27,
+      "makine": "7def17f1d4d0"
+     },
+     {
+      "dizin": "baseline_L50_tam_s42_kesik2",
+      "baslangic": "2026-10-12T10:11:49",
+      "son_heartbeat": "2026-10-12T10:17:49",
+      "kaydedilen_epoch": 0,
+      "makine": "3db50992c2b8"
+     },
+     {
+      "dizin": "baseline_L50_tam_s42_kesik3",
+      "baslangic": "2026-10-12T10:20:04",
+      "son_heartbeat": "2026-10-12T11:25:08",
+      "kaydedilen_epoch": 11,
+      "makine": "3db50992c2b8"
+     },
+     {
+      "dizin": "baseline_L50_tam_s42_kesik4",
+      "baslangic": "2026-10-12T11:27:23",
+      "son_heartbeat": "2026-10-12T12:52:14",
+      "kaydedilen_epoch": 17,
+      "makine": "3db50992c2b8"
+     },
+     {
+      "dizin": "runs/baseline_L50_tam_s42",
+      "baslangic": "2026-10-12T12:54:07",
+      "bitis": "2026-10-12T13:23:15",
+      "kaydedilen_epoch": 12,
+      "makine": "3db50992c2b8"
+     }
+    ],
+    "cihazlar": [
+     "NVIDIA A100-SXM4-80GB"
+    ],
+    "tf32": {
+     "matmul": false,
+     "cudnn": false
+    },
+    "config_dict_yol_haric": {
+     "reproducibility": true,
+     "load_col": {
+      "inter": [
+       "user_id",
+       "item_id",
+       "timestamp"
+      ]
+     },
+     "train_neg_sample_args": null,
+     "epochs": 300,
+     "stopping_step": 10,
+     "metrics": [
+      "Recall",
+      "MRR",
+      "NDCG",
+      "Hit",
+      "Precision"
+     ],
+     "topk": [
+      10
+     ],
+     "valid_metric": "NDCG@10",
+     "MAX_ITEM_LIST_LENGTH": 50,
+     "train_batch_size": 2048,
+     "enable_amp": false,
+     "seed": 42,
+     "show_progress": false
+    }
+   },
+   "baseline_L50_tam_s1234": {
+    "epoch_bitisik": true,
+    "toplam_epoch": 51,
+    "en_iyi_epoch_metrics": 39,
+    "en_iyi_epoch_kayittan": 39,
+    "en_iyi_valid_kayittan": 0.1424,
+    "val_ndcg@10": 0.1424,
+    "devam_sayisi": 2,
+    "kesik_oturum_sayisi": 3,
+    "oturumlar": [
+     {
+      "dizin": "baseline_L50_tam_s1234_kesik1",
+      "baslangic": "2026-10-10T18:57:25",
+      "son_heartbeat": "2026-10-10T21:35:51",
+      "kaydedilen_epoch": 27,
+      "makine": "7def17f1d4d0"
+     },
+     {
+      "dizin": "baseline_L50_tam_s1234_kesik2",
+      "baslangic": "2026-10-12T10:11:48",
+      "son_heartbeat": "2026-10-12T10:17:49",
+      "kaydedilen_epoch": 0,
+      "makine": "3db50992c2b8"
+     },
+     {
+      "dizin": "baseline_L50_tam_s1234_kesik3",
+      "baslangic": "2026-10-12T10:20:04",
+      "son_heartbeat": "2026-10-12T11:25:08",
+      "kaydedilen_epoch": 11,
+      "makine": "3db50992c2b8"
+     },
+     {
+      "dizin": "runs/baseline_L50_tam_s1234",
+      "baslangic": "2026-10-12T11:27:23",
+      "bitis": "2026-10-12T12:37:12",
+      "kaydedilen_epoch": 13,
+      "makine": "3db50992c2b8"
+     }
+    ],
+    "cihazlar": [
+     "NVIDIA A100-SXM4-80GB"
+    ],
+    "tf32": {
+     "matmul": false,
+     "cudnn": false
+    },
+    "config_dict_yol_haric": {
+     "reproducibility": true,
+     "load_col": {
+      "inter": [
+       "user_id",
+       "item_id",
+       "timestamp"
+      ]
+     },
+     "train_neg_sample_args": null,
+     "epochs": 300,
+     "stopping_step": 10,
+     "metrics": [
+      "Recall",
+      "MRR",
+      "NDCG",
+      "Hit",
+      "Precision"
+     ],
+     "topk": [
+      10
+     ],
+     "valid_metric": "NDCG@10",
+     "MAX_ITEM_LIST_LENGTH": 50,
+     "train_batch_size": 2048,
+     "enable_amp": false,
+     "seed": 1234,
+     "show_progress": false
+    }
+   },
+   "baseline_L50_tam_s2020": {
+    "epoch_bitisik": true,
+    "toplam_epoch": 34,
+    "en_iyi_epoch_metrics": 22,
+    "en_iyi_epoch_kayittan": 22,
+    "en_iyi_valid_kayittan": 0.1393,
+    "val_ndcg@10": 0.1393,
+    "devam_sayisi": 1,
+    "kesik_oturum_sayisi": 2,
+    "oturumlar": [
+     {
+      "dizin": "baseline_L50_tam_s2020_kesik1",
+      "baslangic": "2026-10-10T18:57:25",
+      "son_heartbeat": "2026-10-10T21:35:51",
+      "kaydedilen_epoch": 27,
+      "makine": "7def17f1d4d0"
+     },
+     {
+      "dizin": "baseline_L50_tam_s2020_kesik2",
+      "baslangic": "2026-10-12T10:11:49",
+      "son_heartbeat": "2026-10-12T10:17:50",
+      "kaydedilen_epoch": 0,
+      "makine": "3db50992c2b8"
+     },
+     {
+      "dizin": "runs/baseline_L50_tam_s2020",
+      "baslangic": "2026-10-12T10:20:04",
+      "bitis": "2026-10-12T11:00:32",
+      "kaydedilen_epoch": 7,
+      "makine": "3db50992c2b8"
+     }
+    ],
+    "cihazlar": [
+     "NVIDIA A100-SXM4-80GB"
+    ],
+    "tf32": {
+     "matmul": false,
+     "cudnn": false
+    },
+    "config_dict_yol_haric": {
+     "reproducibility": true,
+     "load_col": {
+      "inter": [
+       "user_id",
+       "item_id",
+       "timestamp"
+      ]
+     },
+     "train_neg_sample_args": null,
+     "epochs": 300,
+     "stopping_step": 10,
+     "metrics": [
+      "Recall",
+      "MRR",
+      "NDCG",
+      "Hit",
+      "Precision"
+     ],
+     "topk": [
+      10
+     ],
+     "valid_metric": "NDCG@10",
+     "MAX_ITEM_LIST_LENGTH": 50,
+     "train_batch_size": 2048,
+     "enable_amp": false,
+     "seed": 2020,
+     "show_progress": false
+    }
+   },
+   "H03_len200_tam_s42": {
+    "epoch_bitisik": true,
+    "toplam_epoch": 61,
+    "en_iyi_epoch_metrics": 49,
+    "en_iyi_epoch_kayittan": 49,
+    "en_iyi_valid_kayittan": 0.1391,
+    "val_ndcg@10": 0.1391,
+    "devam_sayisi": 3,
+    "kesik_oturum_sayisi": 4,
+    "oturumlar": [
+     {
+      "dizin": "H03_len200_tam_s42_kesik1",
+      "baslangic": "2026-10-10T18:57:25",
+      "son_heartbeat": "2026-10-10T21:35:51",
+      "kaydedilen_epoch": 26,
+      "makine": "7def17f1d4d0"
+     },
+     {
+      "dizin": "H03_len200_tam_s42_kesik2",
+      "baslangic": "2026-10-12T10:11:49",
+      "son_heartbeat": "2026-10-12T10:17:49",
+      "kaydedilen_epoch": 0,
+      "makine": "3db50992c2b8"
+     },
+     {
+      "dizin": "H03_len200_tam_s42_kesik3",
+      "baslangic": "2026-10-12T10:20:04",
+      "son_heartbeat": "2026-10-12T11:25:08",
+      "kaydedilen_epoch": 11,
+      "makine": "3db50992c2b8"
+     },
+     {
+      "dizin": "H03_len200_tam_s42_kesik4",
+      "baslangic": "2026-10-12T11:27:23",
+      "son_heartbeat": "2026-10-12T12:52:14",
+      "kaydedilen_epoch": 16,
+      "makine": "3db50992c2b8"
+     },
+     {
+      "dizin": "runs/H03_len200_tam_s42",
+      "baslangic": "2026-10-12T12:54:07",
+      "bitis": "2026-10-12T13:19:48",
+      "kaydedilen_epoch": 8,
+      "makine": "3db50992c2b8"
+     }
+    ],
+    "cihazlar": [
+     "NVIDIA A100-SXM4-80GB"
+    ],
+    "tf32": {
+     "matmul": false,
+     "cudnn": false
+    },
+    "config_dict_yol_haric": {
+     "reproducibility": true,
+     "load_col": {
+      "inter": [
+       "user_id",
+       "item_id",
+       "timestamp"
+      ]
+     },
+     "train_neg_sample_args": null,
+     "epochs": 300,
+     "stopping_step": 10,
+     "metrics": [
+      "Recall",
+      "MRR",
+      "NDCG",
+      "Hit",
+      "Precision"
+     ],
+     "topk": [
+      10
+     ],
+     "valid_metric": "NDCG@10",
+     "MAX_ITEM_LIST_LENGTH": 200,
+     "train_batch_size": 2048,
+     "enable_amp": false,
+     "seed": 42,
+     "show_progress": false
+    }
+   },
+   "H03_len200_tam_s1234": {
+    "epoch_bitisik": true,
+    "toplam_epoch": 50,
+    "en_iyi_epoch_metrics": 38,
+    "en_iyi_epoch_kayittan": 38,
+    "en_iyi_valid_kayittan": 0.1372,
+    "val_ndcg@10": 0.1372,
+    "devam_sayisi": 2,
+    "kesik_oturum_sayisi": 3,
+    "oturumlar": [
+     {
+      "dizin": "H03_len200_tam_s1234_kesik1",
+      "baslangic": "2026-10-10T18:57:25",
+      "son_heartbeat": "2026-10-10T21:35:51",
+      "kaydedilen_epoch": 26,
+      "makine": "7def17f1d4d0"
+     },
+     {
+      "dizin": "H03_len200_tam_s1234_kesik2",
+      "baslangic": "2026-10-12T10:11:48",
+      "son_heartbeat": "2026-10-12T10:17:49",
+      "kaydedilen_epoch": 0,
+      "makine": "3db50992c2b8"
+     },
+     {
+      "dizin": "H03_len200_tam_s1234_kesik3",
+      "baslangic": "2026-10-12T10:20:04",
+      "son_heartbeat": "2026-10-12T11:25:08",
+      "kaydedilen_epoch": 11,
+      "makine": "3db50992c2b8"
+     },
+     {
+      "dizin": "runs/H03_len200_tam_s1234",
+      "baslangic": "2026-10-12T11:27:23",
+      "bitis": "2026-10-12T12:38:40",
+      "kaydedilen_epoch": 13,
+      "makine": "3db50992c2b8"
+     }
+    ],
+    "cihazlar": [
+     "NVIDIA A100-SXM4-80GB"
+    ],
+    "tf32": {
+     "matmul": false,
+     "cudnn": false
+    },
+    "config_dict_yol_haric": {
+     "reproducibility": true,
+     "load_col": {
+      "inter": [
+       "user_id",
+       "item_id",
+       "timestamp"
+      ]
+     },
+     "train_neg_sample_args": null,
+     "epochs": 300,
+     "stopping_step": 10,
+     "metrics": [
+      "Recall",
+      "MRR",
+      "NDCG",
+      "Hit",
+      "Precision"
+     ],
+     "topk": [
+      10
+     ],
+     "valid_metric": "NDCG@10",
+     "MAX_ITEM_LIST_LENGTH": 200,
+     "train_batch_size": 2048,
+     "enable_amp": false,
+     "seed": 1234,
+     "show_progress": false
+    }
+   },
+   "H03_len200_tam_s2020": {
+    "epoch_bitisik": true,
+    "toplam_epoch": 59,
+    "en_iyi_epoch_metrics": 47,
+    "en_iyi_epoch_kayittan": 47,
+    "en_iyi_valid_kayittan": 0.1379,
+    "val_ndcg@10": 0.1379,
+    "devam_sayisi": 3,
+    "kesik_oturum_sayisi": 4,
+    "oturumlar": [
+     {
+      "dizin": "H03_len200_tam_s2020_kesik1",
+      "baslangic": "2026-10-10T18:57:25",
+      "son_heartbeat": "2026-10-10T21:35:51",
+      "kaydedilen_epoch": 26,
+      "makine": "7def17f1d4d0"
+     },
+     {
+      "dizin": "H03_len200_tam_s2020_kesik2",
+      "baslangic": "2026-10-12T10:11:49",
+      "son_heartbeat": "2026-10-12T10:17:50",
+      "kaydedilen_epoch": 0,
+      "makine": "3db50992c2b8"
+     },
+     {
+      "dizin": "H03_len200_tam_s2020_kesik3",
+      "baslangic": "2026-10-12T10:20:04",
+      "son_heartbeat": "2026-10-12T11:25:08",
+      "kaydedilen_epoch": 11,
+      "makine": "3db50992c2b8"
+     },
+     {
+      "dizin": "H03_len200_tam_s2020_kesik4",
+      "baslangic": "2026-10-12T11:27:23",
+      "son_heartbeat": "2026-10-12T12:52:14",
+      "kaydedilen_epoch": 16,
+      "makine": "3db50992c2b8"
+     },
+     {
+      "dizin": "runs/H03_len200_tam_s2020",
+      "baslangic": "2026-10-12T12:54:07",
+      "bitis": "2026-10-12T13:15:41",
+      "kaydedilen_epoch": 6,
+      "makine": "3db50992c2b8"
+     }
+    ],
+    "cihazlar": [
+     "NVIDIA A100-SXM4-80GB"
+    ],
+    "tf32": {
+     "matmul": false,
+     "cudnn": false
+    },
+    "config_dict_yol_haric": {
+     "reproducibility": true,
+     "load_col": {
+      "inter": [
+       "user_id",
+       "item_id",
+       "timestamp"
+      ]
+     },
+     "train_neg_sample_args": null,
+     "epochs": 300,
+     "stopping_step": 10,
+     "metrics": [
+      "Recall",
+      "MRR",
+      "NDCG",
+      "Hit",
+      "Precision"
+     ],
+     "topk": [
+      10
+     ],
+     "valid_metric": "NDCG@10",
+     "MAX_ITEM_LIST_LENGTH": 200,
+     "train_batch_size": 2048,
+     "enable_amp": false,
+     "seed": 2020,
+     "show_progress": false
+    }
+   }
+  },
+  "config_farki_L50_L200_seed_basina": {
+   "42": [
+    "MAX_ITEM_LIST_LENGTH"
+   ],
+   "1234": [
+    "MAX_ITEM_LIST_LENGTH"
+   ],
+   "2020": [
+    "MAX_ITEM_LIST_LENGTH"
+   ]
+  }
+ },
+ "cpu_yeniden_degerlendirme_full": {
+  "aciklama": "6 A100 checkpoint'i yerel CPU'da P1 valid full ile yeniden değerlendirildi (varyantlar/H03_ortak/uni100_degerlendir.py, override baseline_full_reeval); damgasız denetim",
+  "kosumlar": {
+   "baseline_L50_tam_s42": {
+    "cpu_val_ndcg@10": 0.1447,
+    "colab_val_ndcg@10": 0.1447,
+    "cpu_hit@10": 0.2707,
+    "colab_hit@10": 0.2707,
+    "sira_farkli_kullanici": 0
+   },
+   "baseline_L50_tam_s1234": {
+    "cpu_val_ndcg@10": 0.1424,
+    "colab_val_ndcg@10": 0.1424,
+    "cpu_hit@10": 0.2689,
+    "colab_hit@10": 0.2689,
+    "sira_farkli_kullanici": 0
+   },
+   "baseline_L50_tam_s2020": {
+    "cpu_val_ndcg@10": 0.1393,
+    "colab_val_ndcg@10": 0.1393,
+    "cpu_hit@10": 0.2611,
+    "colab_hit@10": 0.2611,
+    "sira_farkli_kullanici": 0
+   },
+   "H03_len200_tam_s42": {
+    "cpu_val_ndcg@10": 0.1391,
+    "colab_val_ndcg@10": 0.1391,
+    "cpu_hit@10": 0.2637,
+    "colab_hit@10": 0.2637,
+    "sira_farkli_kullanici": 1
+   },
+   "H03_len200_tam_s1234": {
+    "cpu_val_ndcg@10": 0.1372,
+    "colab_val_ndcg@10": 0.1372,
+    "cpu_hit@10": 0.2672,
+    "colab_hit@10": 0.2672,
+    "sira_farkli_kullanici": 1
+   },
+   "H03_len200_tam_s2020": {
+    "cpu_val_ndcg@10": 0.1379,
+    "colab_val_ndcg@10": 0.1379,
+    "cpu_hit@10": 0.2647,
+    "colab_hit@10": 0.2647,
+    "sira_farkli_kullanici": 0
+   }
+  }
+ },
+ "kopru_dogrulama": {
+  "aciklama": "Köprü, K3 checkpoint'i seed 42 ile uni100'de H01 sonucunu birebir üretti",
+  "val_ndcg@10": 0.6088,
+  "val_hit@10": 0.8166,
+  "val_mrr@10": 0.5426,
+  "h01a3_uni100_s42": 0.6088,
+  "kullanici_siralari_h01_ile_ayni": true
+ }
+}

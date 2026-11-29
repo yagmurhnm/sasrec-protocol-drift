@@ -1,0 +1,162 @@
+{
+  "zaman_utc": "2026-10-13T08:58:35+00:00",
+  "seed": 42,
+  "protokol": "pop100",
+  "mod": "pop100",
+  "eval_args": {
+    "split": {
+      "RS": [
+        0.8,
+        0.1,
+        0.1
+      ]
+    },
+    "order": "TO",
+    "group_by": null,
+    "mode": {
+      "valid": "pop100",
+      "test": "pop100"
+    }
+  },
+  "maske_tanimi": null,
+  "orneklenmis_not": "ana değer örnek başına: hedef kendi girdi dizisiyle, RecBole'un o örnek için çektiği 100 negatife karşı (yalnız hedef dışlanır). RecBole 1.2.1 resmî çıktısı (recbole_valid/recbole_test) kullanıcının tüm örneklerini tek satırda birleştirir (çok pozitifli, farklı girdi dizilerinden gelen skorlar aynı satıra yazılır).",
+  "checkpoint": {
+    "yol": "ckpt/H02_P2_tam_s42/SASRec-best.pth",
+    "sha256": "ebf8748267079be09cec5cda71763b3b2d53d835a1fca5f2e3f0a459f509e7c1",
+    "cfg_kaynagi": "ckpt/H02_P2_tam_s42/SASRec-last.pth",
+    "cfg_sha256": "8a35de71553e881329733110cfb0a001b9ee091b257cbfca6f8177652a90e87f",
+    "muhur": "sonuclar/muhurlu/H02_MUHUR.json",
+    "en_iyi_epoch": 91,
+    "best_valid_score_ckpt": 0.1466
+  },
+  "config_farki_yol_cihaz_haric": {
+    "eval_args": {
+      "egitim": {
+        "split": {
+          "RS": [
+            0.8,
+            0.1,
+            0.1
+          ]
+        },
+        "order": "TO",
+        "group_by": null,
+        "mode": {
+          "valid": "full",
+          "test": "full"
+        }
+      },
+      "simdi": {
+        "split": {
+          "RS": [
+            0.8,
+            0.1,
+            0.1
+          ]
+        },
+        "order": "TO",
+        "group_by": null,
+        "mode": {
+          "valid": "pop100",
+          "test": "pop100"
+        }
+      }
+    },
+    "test_neg_sample_args": {
+      "egitim": {
+        "distribution": "uniform",
+        "sample_num": "none"
+      },
+      "simdi": {
+        "distribution": "popularity",
+        "sample_num": 100
+      }
+    },
+    "valid_neg_sample_args": {
+      "egitim": {
+        "distribution": "uniform",
+        "sample_num": "none"
+      },
+      "simdi": {
+        "distribution": "popularity",
+        "sample_num": 100
+      }
+    }
+  },
+  "kimlik_kapisi": {
+    "kaynak": "runs/H02_P2_tam_s42/metrics.json + valid_per_sample.csv",
+    "uygulandi": false,
+    "not": "örneklenmiş protokolde full valid yok; kimlik sha256 (mühür) + ayrı kimlik kapısı koşumu (varyantlar/K5_test_H02/kapi/kimlik_kapisi_s<seed>.json) ile sağlanır",
+    "gecti": null
+  },
+  "recbole_valid": {
+    "recall@10": 0.1089,
+    "mrr@10": 0.5876,
+    "ndcg@10": 0.3706,
+    "hit@10": 0.8546,
+    "precision@10": 0.3293
+  },
+  "recbole_test": {
+    "recall@10": 0.1054,
+    "mrr@10": 0.5426,
+    "ndcg@10": 0.3132,
+    "hit@10": 0.8574,
+    "precision@10": 0.2758
+  },
+  "ornek_bazli": {
+    "valid": {
+      "n_ornek": 99416,
+      "n_kullanici": 1135,
+      "ndcg@10": 0.4956218778988161,
+      "ndcg@10_kullanici_ort": 0.40980565993112433,
+      "hit@10": 0.7436730506155951,
+      "hit@10_kullanici_ort": 0.6235308696462312,
+      "mrr@10": 0.41810833202410014,
+      "mrr@10_kullanici_ort": 0.3430727559272838,
+      "recbole_birlesik_minus_ornek": {
+        "ndcg@10": -0.12502187789881614,
+        "hit@10": 0.11092694938440495,
+        "mrr@10": 0.16949166797589987
+      }
+    },
+    "test": {
+      "n_ornek": 99416,
+      "n_kullanici": 1206,
+      "ndcg@10": 0.3632958911761509,
+      "ndcg@10_kullanici_ort": 0.3294507648645994,
+      "hit@10": 0.5693952683672648,
+      "hit@10_kullanici_ort": 0.5212930700487849,
+      "mrr@10": 0.2993237610821803,
+      "mrr@10_kullanici_ort": 0.26989567781036355,
+      "recbole_birlesik_minus_ornek": {
+        "ndcg@10": -0.05009589117615093,
+        "hit@10": 0.2880047316327352,
+        "mrr@10": 0.2432762389178197
+      }
+    }
+  },
+  "negatif_sha256": {
+    "valid": "2a6a45571ba1d36ab9d6df71977375dd848569b6602d698d6a7489b06efd6f5d",
+    "test": "2916153c09e0e3cc6cfe0727d9504c716425e718a5fd24045cdab269712874e3"
+  },
+  "veri": {
+    "user_num": 6041,
+    "item_num": 3707,
+    "veri_hazirlama_sn": 6.1
+  },
+  "ortam": {
+    "python": "3.9.6",
+    "torch": "2.8.0",
+    "recbole": "1.2.1",
+    "numpy": "1.26.4",
+    "platform": "macOS-26.6.2-arm64-arm-64bit",
+    "PYTHONHASHSEED": "42",
+    "deterministic": true,
+    "torch_threads": 5
+  },
+  "sure": {
+    "toplam_sn": 1487.0,
+    "valid_sn": 738.04,
+    "test_sn": 740.44
+  }
+}

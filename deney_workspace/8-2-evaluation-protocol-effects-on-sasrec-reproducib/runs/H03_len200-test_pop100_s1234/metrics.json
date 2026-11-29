@@ -1,0 +1,31 @@
+{
+  "test_ndcg@10": 0.4452,
+  "test_hit@10": 0.6619,
+  "test_mrr@10": 0.3772,
+  "test_recall@10": 0.6619,
+  "test_precision@10": 0.0662,
+  "test_ndcg@10_kullanici_bazli": 0.445196,
+  "test_n_kullanici": 6040,
+  "kontrol_valid_ndcg@10": 0.4748,
+  "kontrol_valid_esit": 1,
+  "egitim_sure_sn": null,
+  "epoch_sure_sn": null,
+  "tepe_bellek_mb": null,
+  "cihaz": "cpu (arm64) — yalnız çıkarım (K5 test); eğitim: Colab A100 (H03 tam aşama)",
+  "param_sayisi": 350144,
+  "protokol": "pop100",
+  "degerlendirme_mod": "pop100",
+  "MAX_ITEM_LIST_LENGTH": 200,
+  "degerlendirme_sure_sn": 419.79,
+  "en_iyi_epoch": 38,
+  "ort_aday_sayisi": 97.192,
+  "alt_grup": {
+    "test_ndcg@10_gecmis_51_200": 0.443029,
+    "test_ndcg@10_gecmis_gt200": 0.373534,
+    "test_ndcg@10_gecmis_le50": 0.507901,
+    "n_gecmis_51_200": 2605,
+    "n_gecmis_gt200": 1561,
+    "n_gecmis_le50": 1874
+  },
+  "negatif_sha256": "c6a406aecb1d9d113a2806927c747a6f46cba70790c1a3ab3dae89081464fbc0"
+}

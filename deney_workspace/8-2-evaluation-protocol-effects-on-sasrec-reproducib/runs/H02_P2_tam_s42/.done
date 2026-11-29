@@ -1,0 +1,60 @@
+{
+  "rc": 0,
+  "sure_sn": 688.5,
+  "bitis": "2026-10-09T19:08:35",
+  "metrics_var": true,
+  "metrics": {
+    "val_recall@10": 0.2759,
+    "val_mrr@10": 0.1074,
+    "val_ndcg@10": 0.1466,
+    "val_hit@10": 0.2759,
+    "val_precision@10": 0.0276,
+    "val_ndcg@10_kullanici_ort": 0.126018,
+    "val_ornek_sayisi": 99416,
+    "val_kullanici_sayisi": 1135,
+    "ornek_ndcg_resmi_farki": -6e-06,
+    "en_iyi_epoch": 91,
+    "toplam_epoch": 103,
+    "epoch_sure_sn": 79.44,
+    "epoch_egitim_sn": 76.78,
+    "egitim_sure_sn": 8182.4,
+    "tepe_bellek_mb": 1918,
+    "cihaz": "Tesla T4",
+    "param_sayisi": 340544,
+    "devam_sayisi": 1,
+    "protokol": "P2",
+    "sizinti_valid": 0.0,
+    "sizinti_test": 0.0
+  },
+  "koken": {
+    "tur": "ŞEF YENİDEN DAMGASI — kosum.py damgası DEĞİL",
+    "not": "şef yeniden damgası — kaynak metrics.json, elle yazılmış .done'un yerine. Özgün kosum.py damgası (2026-10-09T19:08:35) Colab'da 19:23:46'da elle yazılmış 46 baytlık .done ile üzerine yazıldı ve kayıp; geri getirilemedi. Bu dosya özgün damgayı yeniden ÜRETMEZ, yalnız kosum.py'nin aynı koşumda yazdığı diğer çıktılardan derlenmiştir. kosum.py'de var olan .done'u yeniden damgalayan bir yol yok (--yetim-damgala yalnız .done'suz ölü koşum için rc=96 yazar).",
+    "alan_kaynaklari": {
+      "rc, sure_sn, bitis": "runs/BILDIRIM.log (kosum.py bildir() satırı, Colab; yerel kopya colab/h02-sonuc/BILDIRIM.log): '2026-10-09T19:08:35 BİTTİ H02_P2_tam_s42 rc=0 sure=688.5s ...'",
+      "metrics": "metrics.json (kosum.py metrik_sozlesmesi sonrası atomik yazım, Colab 19:08:34); eklenen_bos_anahtarlar yok (5 standart anahtar mevcut)",
+      "metrics_var": "metrics.json boş olmayan sözlük"
+    },
+    "tutarlilik_denetimi": {
+      "stdout_[h02]_metrics_satiri == metrics.json": true,
+      "BILDIRIM 6 metrik == metrics.json": true,
+      "valid_per_sample.csv ornek-ort 0.146594 vs resmi 0.1466 (fark -6e-06 = ornek_ndcg_resmi_farki)": true,
+      "valid_per_sample.csv kullanici-ort 0.126018 == metrics": true,
+      "h02_ayrinti epoch_kaydi toplam 8182.4 == egitim_sure_sn": true,
+      "elle .done degeri 0.1466 == metrics.json": true
+    },
+    "kaynak_sha256": {
+      "metrics.json": "0a2ffdbd64d7933ddb52ca204163014784115940b445c9b5a7e3f9ad6229a958",
+      "valid_per_sample.csv": "963b0ee1d432ac1d8b81f0e7c8776ae155efc4e4ed386d120d0421d7f6e2aa5e",
+      "stdout.log": "95f1dcf5fe4a34f391bda33b8f71fab86473073c088d0ae0dbd3e207cc4d8262",
+      "h02_ayrinti.json": "80455870d0125f58b4d3e6c4788d6ca4c1f7267d91d2b73fd46217988b5e56c1",
+      ".done.elle_yazilmis": "736fe0a8225eacb51e5e1ee2107dff1f19e6a20b9b698fada66988857061045c"
+    },
+    "yazan": "deney-yurutucu (şef talimatı), 2026-10-12T23:49:17",
+    "kullanim": "Özgün .done YERİNDE bırakıldı (silinmedi, değiştirilmedi; kopyası .done.elle_yazilmis). Bu dosyanın .done yerine geçmesi KULLANICI ONAYI BEKLİYOR. Onaya kadar kosum.py durum 'metrics=YOK' der ve leaderboard.py bu koşumu saymaz; H02 kural 5 kararı bu onaya koşulludur.",
+    "onay": {
+      "karar": "kullanıcı onayladı: .done.yeniden resmî .done yerine geçti",
+      "tarih": "2026-10-13",
+      "kaynak": "orkestrasyon_durumu.md 2026-10-13 satırı"
+    }
+  }
+}

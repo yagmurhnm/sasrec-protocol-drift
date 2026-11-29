@@ -1,0 +1,1508 @@
+{
+  "zaman_utc": "2026-10-14T19:37:56+00:00",
+  "kontrol": "SINIR_A1",
+  "etiket": "makale sonrası sınırlılık kontrolü; yalnız valid",
+  "onkayit": {
+    "dosya": "varyantlar/SINIR_A1/BEKLENTI.md",
+    "sha256": "9c3a475bd22062575736c3cbebf88b6207c7cfa833d1d2b99d53bf6b8eda7e79",
+    "muhurle_esit": true
+  },
+  "eksik_seed": [],
+  "betik_sha256": "176f875231cedeb05778c0fd5c94dce67aced80681a2196e670d97fbcb59ae6e",
+  "kosum": {
+    "42": {
+      "kimlik": {
+        "pop100": {
+          "K1_ebeveyn_R11_sira_farkli": {
+            "n42": 0,
+            "n101": 0,
+            "n202": 0,
+            "n303": 0,
+            "n404": 0
+          },
+          "K1_ebeveyn_4hane": [
+            true,
+            true
+          ],
+          "K2_L50": {
+            "sira_farkli": 0,
+            "4hane": [
+              true,
+              true
+            ],
+            "ref": [
+              0.4818,
+              0.7051
+            ],
+            "gecti": true
+          },
+          "K2_L200": {
+            "sira_farkli": 0,
+            "4hane": [
+              true,
+              true
+            ],
+            "ref": [
+              0.4726,
+              0.6998
+            ],
+            "gecti": true
+          },
+          "K3_negatif": {
+            "n42": {
+              "kollar_ayni": true,
+              "R11_ile_ayni": true
+            },
+            "n101": {
+              "kollar_ayni": true,
+              "R11_ile_ayni": true
+            },
+            "n202": {
+              "kollar_ayni": true,
+              "R11_ile_ayni": true
+            },
+            "n303": {
+              "kollar_ayni": true,
+              "R11_ile_ayni": true
+            },
+            "n404": {
+              "kollar_ayni": true,
+              "R11_ile_ayni": true
+            }
+          },
+          "gecti": true
+        },
+        "uni100": {
+          "K1_ebeveyn_R11_sira_farkli": {
+            "n42": 0,
+            "n101": 0,
+            "n202": 0,
+            "n303": 0,
+            "n404": 0
+          },
+          "K1_ebeveyn_4hane": [
+            true,
+            true
+          ],
+          "K2_L50": {
+            "sira_farkli": 0,
+            "4hane": [
+              true,
+              true
+            ],
+            "ref": [
+              0.6102,
+              0.8184
+            ],
+            "gecti": true
+          },
+          "K2_L200": {
+            "sira_farkli": 0,
+            "4hane": [
+              true,
+              true
+            ],
+            "ref": [
+              0.6105,
+              0.823
+            ],
+            "gecti": true
+          },
+          "K3_negatif": {
+            "n42": {
+              "kollar_ayni": true,
+              "R11_ile_ayni": true
+            },
+            "n101": {
+              "kollar_ayni": true,
+              "R11_ile_ayni": true
+            },
+            "n202": {
+              "kollar_ayni": true,
+              "R11_ile_ayni": true
+            },
+            "n303": {
+              "kollar_ayni": true,
+              "R11_ile_ayni": true
+            },
+            "n404": {
+              "kollar_ayni": true,
+              "R11_ile_ayni": true
+            }
+          },
+          "gecti": true
+        }
+      },
+      "duman": 0,
+      "onkayit": {
+        "dosya": "varyantlar/SINIR_A1/BEKLENTI.md",
+        "sha256": "9c3a475bd22062575736c3cbebf88b6207c7cfa833d1d2b99d53bf6b8eda7e79",
+        "muhurle_esit": true
+      }
+    },
+    "1234": {
+      "kimlik": {
+        "pop100": {
+          "K1_ebeveyn_R11_sira_farkli": {
+            "n1234": 0,
+            "n101": 0,
+            "n202": 0,
+            "n303": 0,
+            "n404": 0
+          },
+          "K1_ebeveyn_4hane": [
+            true,
+            true
+          ],
+          "K2_L50": {
+            "sira_farkli": 0,
+            "4hane": [
+              true,
+              true
+            ],
+            "ref": [
+              0.4826,
+              0.701
+            ],
+            "gecti": true
+          },
+          "K2_L200": {
+            "sira_farkli": 0,
+            "4hane": [
+              true,
+              true
+            ],
+            "ref": [
+              0.4748,
+              0.698
+            ],
+            "gecti": true
+          },
+          "K3_negatif": {
+            "n1234": {
+              "kollar_ayni": true,
+              "R11_ile_ayni": true
+            },
+            "n101": {
+              "kollar_ayni": true,
+              "R11_ile_ayni": true
+            },
+            "n202": {
+              "kollar_ayni": true,
+              "R11_ile_ayni": true
+            },
+            "n303": {
+              "kollar_ayni": true,
+              "R11_ile_ayni": true
+            },
+            "n404": {
+              "kollar_ayni": true,
+              "R11_ile_ayni": true
+            }
+          },
+          "gecti": true
+        },
+        "uni100": {
+          "K1_ebeveyn_R11_sira_farkli": {
+            "n1234": 0,
+            "n101": 0,
+            "n202": 0,
+            "n303": 0,
+            "n404": 0
+          },
+          "K1_ebeveyn_4hane": [
+            true,
+            true
+          ],
+          "K2_L50": {
+            "sira_farkli": 0,
+            "4hane": [
+              true,
+              true
+            ],
+            "ref": [
+              0.6072,
+              0.8159
+            ],
+            "gecti": true
+          },
+          "K2_L200": {
+            "sira_farkli": 0,
+            "4hane": [
+              true,
+              true
+            ],
+            "ref": [
+              0.6053,
+              0.8194
+            ],
+            "gecti": true
+          },
+          "K3_negatif": {
+            "n1234": {
+              "kollar_ayni": true,
+              "R11_ile_ayni": true
+            },
+            "n101": {
+              "kollar_ayni": true,
+              "R11_ile_ayni": true
+            },
+            "n202": {
+              "kollar_ayni": true,
+              "R11_ile_ayni": true
+            },
+            "n303": {
+              "kollar_ayni": true,
+              "R11_ile_ayni": true
+            },
+            "n404": {
+              "kollar_ayni": true,
+              "R11_ile_ayni": true
+            }
+          },
+          "gecti": true
+        }
+      },
+      "duman": 0,
+      "onkayit": {
+        "dosya": "varyantlar/SINIR_A1/BEKLENTI.md",
+        "sha256": "9c3a475bd22062575736c3cbebf88b6207c7cfa833d1d2b99d53bf6b8eda7e79",
+        "muhurle_esit": true
+      }
+    },
+    "2020": {
+      "kimlik": {
+        "pop100": {
+          "K1_ebeveyn_R11_sira_farkli": {
+            "n2020": 0,
+            "n101": 0,
+            "n202": 0,
+            "n303": 0,
+            "n404": 0
+          },
+          "K1_ebeveyn_4hane": [
+            true,
+            true
+          ],
+          "K2_L50": {
+            "sira_farkli": 0,
+            "4hane": [
+              true,
+              true
+            ],
+            "ref": [
+              0.4724,
+              0.696
+            ],
+            "gecti": true
+          },
+          "K2_L200": {
+            "sira_farkli": 0,
+            "4hane": [
+              true,
+              true
+            ],
+            "ref": [
+              0.4791,
+              0.7033
+            ],
+            "gecti": true
+          },
+          "K3_negatif": {
+            "n2020": {
+              "kollar_ayni": true,
+              "R11_ile_ayni": true
+            },
+            "n101": {
+              "kollar_ayni": true,
+              "R11_ile_ayni": true
+            },
+            "n202": {
+              "kollar_ayni": true,
+              "R11_ile_ayni": true
+            },
+            "n303": {
+              "kollar_ayni": true,
+              "R11_ile_ayni": true
+            },
+            "n404": {
+              "kollar_ayni": true,
+              "R11_ile_ayni": true
+            }
+          },
+          "gecti": true
+        },
+        "uni100": {
+          "K1_ebeveyn_R11_sira_farkli": {
+            "n2020": 0,
+            "n101": 0,
+            "n202": 0,
+            "n303": 0,
+            "n404": 0
+          },
+          "K1_ebeveyn_4hane": [
+            true,
+            true
+          ],
+          "K2_L50": {
+            "sira_farkli": 0,
+            "4hane": [
+              true,
+              true
+            ],
+            "ref": [
+              0.6047,
+              0.8129
+            ],
+            "gecti": true
+          },
+          "K2_L200": {
+            "sira_farkli": 0,
+            "4hane": [
+              true,
+              true
+            ],
+            "ref": [
+              0.6077,
+              0.8161
+            ],
+            "gecti": true
+          },
+          "K3_negatif": {
+            "n2020": {
+              "kollar_ayni": true,
+              "R11_ile_ayni": true
+            },
+            "n101": {
+              "kollar_ayni": true,
+              "R11_ile_ayni": true
+            },
+            "n202": {
+              "kollar_ayni": true,
+              "R11_ile_ayni": true
+            },
+            "n303": {
+              "kollar_ayni": true,
+              "R11_ile_ayni": true
+            },
+            "n404": {
+              "kollar_ayni": true,
+              "R11_ile_ayni": true
+            }
+          },
+          "gecti": true
+        }
+      },
+      "duman": 0,
+      "onkayit": {
+        "dosya": "varyantlar/SINIR_A1/BEKLENTI.md",
+        "sha256": "9c3a475bd22062575736c3cbebf88b6207c7cfa833d1d2b99d53bf6b8eda7e79",
+        "muhurle_esit": true
+      }
+    }
+  },
+  "seedler": [
+    42,
+    1234,
+    2020
+  ],
+  "protokol": {
+    "pop100": {
+      "duzey": {
+        "ndcg@10": {
+          "ebeveyn": {
+            "hucre": [
+              [
+                0.47985,
+                0.481469,
+                0.480477,
+                0.481165,
+                0.483299
+              ],
+              [
+                0.483695,
+                0.482026,
+                0.482898,
+                0.482261,
+                0.486336
+              ],
+              [
+                0.485925,
+                0.482535,
+                0.484678,
+                0.484116,
+                0.487133
+              ]
+            ],
+            "sd_neg": 0.001613351771032754,
+            "ort5": 0.4831909481831335,
+            "ana_ort": 0.48315688831751463,
+            "R11_sd_neg": 0.0016133519517534539,
+            "K4_R11_ile_esit_1e-9": true
+          },
+          "L50": {
+            "hucre": [
+              [
+                0.48178,
+                0.482781,
+                0.483136,
+                0.485953,
+                0.485592
+              ],
+              [
+                0.482595,
+                0.482835,
+                0.481689,
+                0.484105,
+                0.485837
+              ],
+              [
+                0.472388,
+                0.475223,
+                0.473022,
+                0.477218,
+                0.474746
+              ]
+            ],
+            "sd_neg": 0.001787423896970271,
+            "ort5": 0.48059320956306795,
+            "ana_ort": 0.4789208645837401
+          },
+          "L200": {
+            "hucre": [
+              [
+                0.472563,
+                0.474772,
+                0.474957,
+                0.477609,
+                0.477674
+              ],
+              [
+                0.474757,
+                0.472466,
+                0.473308,
+                0.474483,
+                0.476311
+              ],
+              [
+                0.479125,
+                0.475857,
+                0.476452,
+                0.479216,
+                0.477543
+              ]
+            ],
+            "sd_neg": 0.001744956201683646,
+            "ort5": 0.4758062396334054,
+            "ana_ort": 0.47548173992878157
+          }
+        },
+        "hit@10": {
+          "ebeveyn": {
+            "hucre": [
+              [
+                0.708113,
+                0.705132,
+                0.70447,
+                0.707285,
+                0.704139
+              ],
+              [
+                0.707781,
+                0.705464,
+                0.706126,
+                0.703477,
+                0.708113
+              ],
+              [
+                0.707781,
+                0.703974,
+                0.709437,
+                0.708444,
+                0.710265
+              ]
+            ],
+            "sd_neg": 0.0020472307873708167,
+            "ort5": 0.7066666666666667,
+            "ana_ort": 0.7078918322295805,
+            "R11_sd_neg": 0.002047230919212581,
+            "K4_R11_ile_esit_1e-9": true
+          },
+          "L50": {
+            "hucre": [
+              [
+                0.705132,
+                0.700993,
+                0.703311,
+                0.707616,
+                0.705464
+              ],
+              [
+                0.700993,
+                0.703311,
+                0.703642,
+                0.701325,
+                0.70596
+              ],
+              [
+                0.696026,
+                0.697848,
+                0.702483,
+                0.699503,
+                0.697517
+              ]
+            ],
+            "sd_neg": 0.0023286959918148013,
+            "ort5": 0.7020750551876378,
+            "ana_ort": 0.7007174392935983
+          },
+          "L200": {
+            "hucre": [
+              [
+                0.699834,
+                0.7,
+                0.699172,
+                0.701656,
+                0.70149
+              ],
+              [
+                0.698013,
+                0.698841,
+                0.699338,
+                0.70149,
+                0.7
+              ],
+              [
+                0.703311,
+                0.699007,
+                0.70149,
+                0.703974,
+                0.701325
+              ]
+            ],
+            "sd_neg": 0.0014931290572261146,
+            "ort5": 0.7005960264900662,
+            "ana_ort": 0.7003863134657836
+          }
+        }
+      },
+      "fark": {
+        "L200-L50|ndcg@10": {
+          "hucre": [
+            [
+              -0.009217,
+              -0.008009,
+              -0.008179,
+              -0.008344,
+              -0.007918
+            ],
+            [
+              -0.007838,
+              -0.010369,
+              -0.008381,
+              -0.009622,
+              -0.009525
+            ],
+            [
+              0.006738,
+              0.000634,
+              0.003431,
+              0.001997,
+              0.002798
+            ]
+          ],
+          "seed_ort5": [
+            -0.008333,
+            -0.009147,
+            0.003119
+          ],
+          "delta_ort5": -0.0047869699296625556,
+          "ga95": [
+            -0.00696206905520154,
+            -0.002666828385817752
+          ],
+          "delta_ana": -0.0034391246549585835,
+          "ana_eksi_ort5": 0.001347845274703972,
+          "sd_cekilis_arasi": 0.0014711961539423336,
+          "sd_cekilis_arasi_seed_ort": 0.0008493954955093485,
+          "sd_cekilis_ici(model)": 0.006417847969304533,
+          "iki_yonlu": {
+            "MS_model": 0.000163433058292316,
+            "MS_cekilis": 1.282439186750251e-06,
+            "MS_kalinti": 4.406773120364241e-07,
+            "var_model": 4.07480952450699e-05,
+            "var_cekilis_ortak": 2.805872915712757e-07,
+            "var_kalinti(model×cekilis)": 4.406773120364241e-07
+          },
+          "se_kullanici_tek_cekilis": 0.0020330941479443465,
+          "sd_neg_duzey_ebeveyn": 0.001613351771032754,
+          "oran_fark_duzey": 0.9118880211725789,
+          "isaret_ayni_hucre": "10/15",
+          "seed_ici_5_cekilis_isaret_ayni": {
+            "42": true,
+            "1234": true,
+            "2020": true
+          },
+          "okuma_E": "E2 eşli fark çekilişe dayanıklı değil (sd_arasi ≥ 0.5·sd_neg düzey)",
+          "ayirt": "ayırt edilebilir (2·sd_arasi < |Δ_ana|)",
+          "sinif": "belirgin"
+        },
+        "L200-ebeveyn|ndcg@10": {
+          "hucre": [
+            [
+              -0.007287,
+              -0.006696,
+              -0.00552,
+              -0.003556,
+              -0.005625
+            ],
+            [
+              -0.008939,
+              -0.00956,
+              -0.009591,
+              -0.007778,
+              -0.010024
+            ],
+            [
+              -0.0068,
+              -0.006678,
+              -0.008226,
+              -0.0049,
+              -0.00959
+            ]
+          ],
+          "seed_ort5": [
+            -0.005737,
+            -0.009178,
+            -0.007239
+          ],
+          "delta_ort5": -0.007384708549728129,
+          "ga95": [
+            -0.009568646398531264,
+            -0.005221336395352689
+          ],
+          "delta_ana": -0.007675148388733173,
+          "ana_eksi_ort5": -0.00029043983900504423,
+          "sd_cekilis_arasi": 0.0014043039879327237,
+          "sd_cekilis_arasi_seed_ort": 0.000810775285457023,
+          "sd_cekilis_ici(model)": 0.0020959897495706407,
+          "iki_yonlu": {
+            "MS_model": 1.5126897691243264e-05,
+            "MS_cekilis": 5.152727600812998e-06,
+            "MS_kalinti": 8.152648099925063e-07,
+            "var_model": 3.5779082203126892e-06,
+            "var_cekilis_ortak": 1.4458209302734975e-06,
+            "var_kalinti(model×cekilis)": 8.152648099925063e-07
+          },
+          "se_kullanici_tek_cekilis": 0.0020151039185791688,
+          "sd_neg_duzey_ebeveyn": 0.001613351771032754,
+          "oran_fark_duzey": 0.870426408639814,
+          "isaret_ayni_hucre": "15/15",
+          "seed_ici_5_cekilis_isaret_ayni": {
+            "42": true,
+            "1234": true,
+            "2020": true
+          },
+          "okuma_E": "E2 eşli fark çekilişe dayanıklı değil (sd_arasi ≥ 0.5·sd_neg düzey)",
+          "ayirt": "ayırt edilebilir (2·sd_arasi < |Δ_ana|)",
+          "sinif": "belirgin"
+        },
+        "L50-ebeveyn|ndcg@10": {
+          "hucre": [
+            [
+              0.00193,
+              0.001313,
+              0.002658,
+              0.004787,
+              0.002293
+            ],
+            [
+              -0.001101,
+              0.000809,
+              -0.00121,
+              0.001843,
+              -0.000499
+            ],
+            [
+              -0.013537,
+              -0.007312,
+              -0.011656,
+              -0.006897,
+              -0.012388
+            ]
+          ],
+          "seed_ort5": [
+            0.002596,
+            -3.1e-05,
+            -0.010358
+          ],
+          "delta_ort5": -0.002597738620065573,
+          "ga95": [
+            -0.004042896798678402,
+            -0.0011634255621776658
+          ],
+          "delta_ana": -0.004236023733774589,
+          "ana_eksi_ort5": -0.001638285113709016,
+          "sd_cekilis_arasi": 0.0020641627214483525,
+          "sd_cekilis_arasi_seed_ort": 0.001191744902879397,
+          "sd_cekilis_ici(model)": 0.006632829722933247,
+          "iki_yonlu": {
+            "MS_model": 0.0001695659740408459,
+            "MS_cekilis": 7.895618562921607e-06,
+            "MS_kalinti": 2.1372488309536684e-06,
+            "var_model": 4.1857181302473064e-05,
+            "var_cekilis_ortak": 1.9194565773226462e-06,
+            "var_kalinti(model×cekilis)": 2.1372488309536684e-06
+          },
+          "se_kullanici_tek_cekilis": 0.0017721530536286955,
+          "sd_neg_duzey_ebeveyn": 0.001613351771032754,
+          "oran_fark_duzey": 1.2794250816900403,
+          "isaret_ayni_hucre": "8/15",
+          "seed_ici_5_cekilis_isaret_ayni": {
+            "42": true,
+            "1234": false,
+            "2020": true
+          },
+          "okuma_E": "E2 eşli fark çekilişe dayanıklı değil (sd_arasi ≥ 0.5·sd_neg düzey)",
+          "ayirt": "ayırt edilebilir (2·sd_arasi < |Δ_ana|)",
+          "sinif": "belirsiz"
+        },
+        "L200-L50|hit@10": {
+          "hucre": [
+            [
+              -0.005298,
+              -0.000993,
+              -0.004139,
+              -0.00596,
+              -0.003974
+            ],
+            [
+              -0.00298,
+              -0.00447,
+              -0.004305,
+              0.000166,
+              -0.00596
+            ],
+            [
+              0.007285,
+              0.001159,
+              -0.000993,
+              0.00447,
+              0.003808
+            ]
+          ],
+          "seed_ort5": [
+            -0.004073,
+            -0.00351,
+            0.003146
+          ],
+          "delta_ort5": -0.001479028697571744,
+          "ga95": [
+            -0.00458057395143488,
+            0.0014903421633554045
+          ],
+          "delta_ana": -0.0003311258278145696,
+          "ana_eksi_ort5": 0.0011479028697571744,
+          "sd_cekilis_arasi": 0.002521779174127122,
+          "sd_cekilis_arasi_seed_ort": 0.0014559498850190862,
+          "sd_cekilis_ici(model)": 0.004052065645867688,
+          "iki_yonlu": {
+            "MS_model": 4.5107213864888974e-05,
+            "MS_cekilis": 3.843642335375155e-06,
+            "MS_kalinti": 6.856576709598507e-06,
+            "var_model": 9.562659288822616e-06,
+            "var_cekilis_ortak": 0.0,
+            "var_kalinti(model×cekilis)": 6.856576709598507e-06
+          },
+          "se_kullanici_tek_cekilis": 0.00299578313974433,
+          "sd_neg_duzey_ebeveyn": 0.0020472307873708167,
+          "oran_fark_duzey": 1.2318001417738302,
+          "isaret_ayni_hucre": "10/15",
+          "seed_ici_5_cekilis_isaret_ayni": {
+            "42": true,
+            "1234": false,
+            "2020": false
+          },
+          "okuma_E": "E2 eşli fark çekilişe dayanıklı değil (sd_arasi ≥ 0.5·sd_neg düzey)",
+          "ayirt": "tek çekiliş gürültüsünden ayırt edilemez (2·sd_arasi ≥ |Δ_ana|)",
+          "sinif": "belirsiz"
+        },
+        "L200-ebeveyn|hit@10": {
+          "hucre": [
+            [
+              -0.008278,
+              -0.005132,
+              -0.005298,
+              -0.005629,
+              -0.002649
+            ],
+            [
+              -0.009768,
+              -0.006623,
+              -0.006788,
+              -0.001987,
+              -0.008113
+            ],
+            [
+              -0.00447,
+              -0.004967,
+              -0.007947,
+              -0.00447,
+              -0.00894
+            ]
+          ],
+          "seed_ort5": [
+            -0.005397,
+            -0.006656,
+            -0.006159
+          ],
+          "delta_ort5": -0.006070640176600442,
+          "ga95": [
+            -0.009282560706401767,
+            -0.0029911699779249447
+          ],
+          "delta_ana": -0.0075055187637969095,
+          "ana_eksi_ort5": -0.0014348785871964673,
+          "sd_cekilis_arasi": 0.002374736310022644,
+          "sd_cekilis_arasi_seed_ort": 0.0013710546478459523,
+          "sd_cekilis_ici(model)": 0.00210618759793172,
+          "iki_yonlu": {
+            "MS_model": 3.7073483619139473e-06,
+            "MS_cekilis": 4.5167365953734985e-06,
+            "MS_kalinti": 4.678918809603868e-06,
+            "var_model": 0.0,
+            "var_cekilis_ortak": 0.0,
+            "var_kalinti(model×cekilis)": 4.678918809603868e-06
+          },
+          "se_kullanici_tek_cekilis": 0.0029403188647137775,
+          "sd_neg_duzey_ebeveyn": 0.0020472307873708167,
+          "oran_fark_duzey": 1.1599748912883587,
+          "isaret_ayni_hucre": "15/15",
+          "seed_ici_5_cekilis_isaret_ayni": {
+            "42": true,
+            "1234": true,
+            "2020": true
+          },
+          "okuma_E": "E2 eşli fark çekilişe dayanıklı değil (sd_arasi ≥ 0.5·sd_neg düzey)",
+          "ayirt": "ayırt edilebilir (2·sd_arasi < |Δ_ana|)",
+          "sinif": "belirgin"
+        },
+        "L50-ebeveyn|hit@10": {
+          "hucre": [
+            [
+              -0.00298,
+              -0.004139,
+              -0.001159,
+              0.000331,
+              0.001325
+            ],
+            [
+              -0.006788,
+              -0.002152,
+              -0.002483,
+              -0.002152,
+              -0.002152
+            ],
+            [
+              -0.011755,
+              -0.006126,
+              -0.006954,
+              -0.00894,
+              -0.012748
+            ]
+          ],
+          "seed_ort5": [
+            -0.001325,
+            -0.003146,
+            -0.009305
+          ],
+          "delta_ort5": -0.004591611479028698,
+          "ga95": [
+            -0.0066556291390728484,
+            -0.0025496688741721853
+          ],
+          "delta_ana": -0.007174392935982339,
+          "ana_eksi_ort5": -0.0025827814569536417,
+          "sd_cekilis_arasi": 0.0024280052047817003,
+          "sd_cekilis_arasi_seed_ort": 0.0014018094585745273,
+          "sd_cekilis_ici(model)": 0.004741723010470095,
+          "iki_yonlu": {
+            "MS_model": 6.933175445521394e-05,
+            "MS_cekilis": 6.730942599983438e-07,
+            "MS_kalinti": 6.867997992290787e-06,
+            "var_model": 1.5615939115730787e-05,
+            "var_cekilis_ortak": 0.0,
+            "var_kalinti(model×cekilis)": 6.867997992290787e-06
+          },
+          "se_kullanici_tek_cekilis": 0.002618207877780039,
+          "sd_neg_duzey_ebeveyn": 0.0020472307873708167,
+          "oran_fark_duzey": 1.1859948667047442,
+          "isaret_ayni_hucre": "13/15",
+          "seed_ici_5_cekilis_isaret_ayni": {
+            "42": false,
+            "1234": true,
+            "2020": true
+          },
+          "okuma_E": "E2 eşli fark çekilişe dayanıklı değil (sd_arasi ≥ 0.5·sd_neg düzey)",
+          "ayirt": "ayırt edilebilir (2·sd_arasi < |Δ_ana|)",
+          "sinif": "belirgin"
+        }
+      }
+    },
+    "uni100": {
+      "duzey": {
+        "ndcg@10": {
+          "ebeveyn": {
+            "hucre": [
+              [
+                0.608818,
+                0.614068,
+                0.608561,
+                0.611432,
+                0.608019
+              ],
+              [
+                0.611064,
+                0.616114,
+                0.613432,
+                0.613838,
+                0.613402
+              ],
+              [
+                0.611742,
+                0.613999,
+                0.610824,
+                0.610486,
+                0.610632
+              ]
+            ],
+            "sd_neg": 0.0019840834106357626,
+            "ort5": 0.6117621702026201,
+            "ana_ort": 0.6105414124752281,
+            "R11_sd_neg": 0.0019840831666229743,
+            "K4_R11_ile_esit_1e-9": true
+          },
+          "L50": {
+            "hucre": [
+              [
+                0.610207,
+                0.610946,
+                0.610627,
+                0.611685,
+                0.61096
+              ],
+              [
+                0.607218,
+                0.612454,
+                0.607968,
+                0.608016,
+                0.606692
+              ],
+              [
+                0.604721,
+                0.608201,
+                0.603061,
+                0.606322,
+                0.60582
+              ]
+            ],
+            "sd_neg": 0.0017508494026190716,
+            "ort5": 0.6083266719661862,
+            "ana_ort": 0.6073822772568023
+          },
+          "L200": {
+            "hucre": [
+              [
+                0.610544,
+                0.610364,
+                0.60791,
+                0.610103,
+                0.607065
+              ],
+              [
+                0.605297,
+                0.609053,
+                0.605081,
+                0.606686,
+                0.60424
+              ],
+              [
+                0.607687,
+                0.612367,
+                0.60668,
+                0.606763,
+                0.605851
+              ]
+            ],
+            "sd_neg": 0.0020690966600423626,
+            "ort5": 0.6077128542749773,
+            "ana_ort": 0.6078426603407856
+          }
+        },
+        "hit@10": {
+          "ebeveyn": {
+            "hucre": [
+              [
+                0.816556,
+                0.820861,
+                0.818046,
+                0.818874,
+                0.81755
+              ],
+              [
+                0.819702,
+                0.821026,
+                0.818543,
+                0.820199,
+                0.820695
+              ],
+              [
+                0.820199,
+                0.820695,
+                0.818543,
+                0.821026,
+                0.817881
+              ]
+            ],
+            "sd_neg": 0.0013524912702104666,
+            "ort5": 0.8193598233995586,
+            "ana_ort": 0.8188189845474613,
+            "R11_sd_neg": 0.0013524912961568403,
+            "K4_R11_ile_esit_1e-9": true
+          },
+          "L50": {
+            "hucre": [
+              [
+                0.818377,
+                0.817715,
+                0.817881,
+                0.819868,
+                0.820033
+              ],
+              [
+                0.815894,
+                0.819371,
+                0.816556,
+                0.815728,
+                0.818543
+              ],
+              [
+                0.812914,
+                0.815232,
+                0.812583,
+                0.814404,
+                0.812748
+              ]
+            ],
+            "sd_neg": 0.001328979742333976,
+            "ort5": 0.8165231788079471,
+            "ana_ort": 0.815728476821192
+          },
+          "L200": {
+            "hucre": [
+              [
+                0.823013,
+                0.823013,
+                0.816391,
+                0.821358,
+                0.818874
+              ],
+              [
+                0.819371,
+                0.817881,
+                0.816225,
+                0.818377,
+                0.81606
+              ],
+              [
+                0.81606,
+                0.821192,
+                0.815232,
+                0.817384,
+                0.815728
+              ]
+            ],
+            "sd_neg": 0.0023139354628296453,
+            "ort5": 0.8184105960264902,
+            "ana_ort": 0.8194812362030905
+          }
+        }
+      },
+      "fark": {
+        "L200-L50|ndcg@10": {
+          "hucre": [
+            [
+              0.000337,
+              -0.000582,
+              -0.002717,
+              -0.001581,
+              -0.003895
+            ],
+            [
+              -0.001921,
+              -0.003401,
+              -0.002886,
+              -0.00133,
+              -0.002452
+            ],
+            [
+              0.002966,
+              0.004166,
+              0.003619,
+              0.000441,
+              3.1e-05
+            ]
+          ],
+          "seed_ort5": [
+            -0.001688,
+            -0.002398,
+            0.002245
+          ],
+          "delta_ort5": -0.0006138176912086846,
+          "ga95": [
+            -0.0025560524847474905,
+            0.0013220932926274011
+          ],
+          "delta_ana": 0.0004603830839833014,
+          "ana_eksi_ort5": 0.001074200775191986,
+          "sd_cekilis_arasi": 0.0015311162238041507,
+          "sd_cekilis_arasi_seed_ort": 0.0008839903639739297,
+          "sd_cekilis_ici(model)": 0.002895432748951159,
+          "iki_yonlu": {
+            "MS_model": 2.6154480048638597e-05,
+            "MS_cekilis": 2.437949796009843e-06,
+            "MS_kalinti": 2.4598810553856244e-06,
+            "var_model": 5.923649748313243e-06,
+            "var_cekilis_ortak": 0.0,
+            "var_kalinti(model×cekilis)": 2.4598810553856244e-06
+          },
+          "se_kullanici_tek_cekilis": 0.0019692420991771504,
+          "sd_neg_duzey_ebeveyn": 0.0019840834106357626,
+          "oran_fark_duzey": 0.7716995241210817,
+          "isaret_ayni_hucre": "9/15",
+          "seed_ici_5_cekilis_isaret_ayni": {
+            "42": false,
+            "1234": true,
+            "2020": true
+          },
+          "okuma_E": "E2 eşli fark çekilişe dayanıklı değil (sd_arasi ≥ 0.5·sd_neg düzey)",
+          "ayirt": "tek çekiliş gürültüsünden ayırt edilemez (2·sd_arasi ≥ |Δ_ana|)",
+          "sinif": "fark yok"
+        },
+        "L200-ebeveyn|ndcg@10": {
+          "hucre": [
+            [
+              0.001726,
+              -0.003704,
+              -0.000651,
+              -0.001328,
+              -0.000954
+            ],
+            [
+              -0.005767,
+              -0.007061,
+              -0.008351,
+              -0.007151,
+              -0.009162
+            ],
+            [
+              -0.004055,
+              -0.001632,
+              -0.004144,
+              -0.003723,
+              -0.004781
+            ]
+          ],
+          "seed_ort5": [
+            -0.000982,
+            -0.007499,
+            -0.003667
+          ],
+          "delta_ort5": -0.004049315927642614,
+          "ga95": [
+            -0.006063474853864078,
+            -0.0020876073437833278
+          ],
+          "delta_ana": -0.0026987521344424593,
+          "ana_eksi_ort5": 0.0013505637932001548,
+          "sd_cekilis_arasi": 0.0015150104313621723,
+          "sd_cekilis_arasi_seed_ort": 0.0008746916803720413,
+          "sd_cekilis_ici(model)": 0.0034571654660293023,
+          "iki_yonlu": {
+            "MS_model": 4.1342216818770496e-05,
+            "MS_cekilis": 5.019015960623714e-07,
+            "MS_kalinti": 2.1552518064173084e-06,
+            "var_model": 9.796741253088297e-06,
+            "var_cekilis_ortak": 0.0,
+            "var_kalinti(model×cekilis)": 2.1552518064173084e-06
+          },
+          "se_kullanici_tek_cekilis": 0.0019451404455115642,
+          "sd_neg_duzey_ebeveyn": 0.0019840834106357626,
+          "oran_fark_duzey": 0.7635820264616372,
+          "isaret_ayni_hucre": "14/15",
+          "seed_ici_5_cekilis_isaret_ayni": {
+            "42": false,
+            "1234": true,
+            "2020": true
+          },
+          "okuma_E": "E2 eşli fark çekilişe dayanıklı değil (sd_arasi ≥ 0.5·sd_neg düzey)",
+          "ayirt": "tek çekiliş gürültüsünden ayırt edilemez (2·sd_arasi ≥ |Δ_ana|)",
+          "sinif": "belirgin"
+        },
+        "L50-ebeveyn|ndcg@10": {
+          "hucre": [
+            [
+              0.001389,
+              -0.003122,
+              0.002067,
+              0.000253,
+              0.002941
+            ],
+            [
+              -0.003846,
+              -0.00366,
+              -0.005465,
+              -0.005821,
+              -0.00671
+            ],
+            [
+              -0.007021,
+              -0.005798,
+              -0.007763,
+              -0.004164,
+              -0.004812
+            ]
+          ],
+          "seed_ort5": [
+            0.000706,
+            -0.0051,
+            -0.005912
+          ],
+          "delta_ort5": -0.0034354982364339292,
+          "ga95": [
+            -0.00474707335724335,
+            -0.002136542420554261
+          ],
+          "delta_ana": -0.00315913521842576,
+          "ana_eksi_ort5": 0.00027636301800816913,
+          "sd_cekilis_arasi": 0.0017795302170588996,
+          "sd_cekilis_arasi_seed_ort": 0.0010274122498500288,
+          "sd_cekilis_ici(model)": 0.004013862525109842,
+          "iki_yonlu": {
+            "MS_model": 4.8995062615540534e-05,
+            "MS_cekilis": 1.0040251675342757e-06,
+            "MS_kalinti": 5.1497689554613614e-06,
+            "var_model": 1.0961323415019794e-05,
+            "var_cekilis_ortak": 0.0,
+            "var_kalinti(model×cekilis)": 5.1497689554613614e-06
+          },
+          "se_kullanici_tek_cekilis": 0.0017221526965458577,
+          "sd_neg_duzey_ebeveyn": 0.0019840834106357626,
+          "oran_fark_duzey": 0.8969029263183458,
+          "isaret_ayni_hucre": "11/15",
+          "seed_ici_5_cekilis_isaret_ayni": {
+            "42": false,
+            "1234": true,
+            "2020": true
+          },
+          "okuma_E": "E2 eşli fark çekilişe dayanıklı değil (sd_arasi ≥ 0.5·sd_neg düzey)",
+          "ayirt": "tek çekiliş gürültüsünden ayırt edilemez (2·sd_arasi ≥ |Δ_ana|)",
+          "sinif": "belirgin"
+        },
+        "L200-L50|hit@10": {
+          "hucre": [
+            [
+              0.004636,
+              0.005298,
+              -0.00149,
+              0.00149,
+              -0.001159
+            ],
+            [
+              0.003477,
+              -0.00149,
+              -0.000331,
+              0.002649,
+              -0.002483
+            ],
+            [
+              0.003146,
+              0.00596,
+              0.002649,
+              0.00298,
+              0.00298
+            ]
+          ],
+          "seed_ort5": [
+            0.001755,
+            0.000364,
+            0.003543
+          ],
+          "delta_ort5": 0.0018874172185430467,
+          "ga95": [
+            -0.0009381898454746133,
+            0.0046799116997792494
+          ],
+          "delta_ana": 0.003752759381898455,
+          "ana_eksi_ort5": 0.0018653421633554085,
+          "sd_cekilis_arasi": 0.0024885892242517,
+          "sd_cekilis_arasi_seed_ort": 0.001436787658524121,
+          "sd_cekilis_ici(model)": 0.0027521981544794,
+          "iki_yonlu": {
+            "MS_model": 1.6901214128035323e-05,
+            "MS_cekilis": 8.280429951902696e-06,
+            "MS_kalinti": 4.465721532681316e-06,
+            "var_model": 3.108873148838502e-06,
+            "var_cekilis_ortak": 1.2715694730737932e-06,
+            "var_kalinti(model×cekilis)": 4.465721532681316e-06
+          },
+          "se_kullanici_tek_cekilis": 0.0026848867322710815,
+          "sd_neg_duzey_ebeveyn": 0.0013524912702104666,
+          "oran_fark_duzey": 1.8400039091301792,
+          "isaret_ayni_hucre": "10/15",
+          "seed_ici_5_cekilis_isaret_ayni": {
+            "42": false,
+            "1234": false,
+            "2020": true
+          },
+          "okuma_E": "E2 eşli fark çekilişe dayanıklı değil (sd_arasi ≥ 0.5·sd_neg düzey)",
+          "ayirt": "tek çekiliş gürültüsünden ayırt edilemez (2·sd_arasi ≥ |Δ_ana|)",
+          "sinif": "belirsiz"
+        },
+        "L200-ebeveyn|hit@10": {
+          "hucre": [
+            [
+              0.006457,
+              0.002152,
+              -0.001656,
+              0.002483,
+              0.001325
+            ],
+            [
+              -0.000331,
+              -0.003146,
+              -0.002318,
+              -0.001821,
+              -0.004636
+            ],
+            [
+              -0.004139,
+              0.000497,
+              -0.003311,
+              -0.003642,
+              -0.002152
+            ]
+          ],
+          "seed_ort5": [
+            0.002152,
+            -0.00245,
+            -0.00255
+          ],
+          "delta_ort5": -0.0009492273730684327,
+          "ga95": [
+            -0.003774834437086092,
+            0.0018214679911699742
+          ],
+          "delta_ana": 0.000662251655629139,
+          "ana_eksi_ort5": 0.0016114790286975715,
+          "sd_cekilis_arasi": 0.002193318095942346,
+          "sd_cekilis_arasi_seed_ort": 0.0012663127931107911,
+          "sd_cekilis_ici(model)": 0.0025932318155564528,
+          "iki_yonlu": {
+            "MS_model": 1.8374559595339387e-05,
+            "MS_cekilis": 2.914711343069749e-06,
+            "MS_kalinti": 2.8416151338391587e-06,
+            "var_model": 3.883236115375057e-06,
+            "var_cekilis_ortak": 2.4365403076863405e-08,
+            "var_kalinti(model×cekilis)": 2.8416151338391587e-06
+          },
+          "se_kullanici_tek_cekilis": 0.0026128018010534346,
+          "sd_neg_duzey_ebeveyn": 0.0013524912702104666,
+          "oran_fark_duzey": 1.6216874328519955,
+          "isaret_ayni_hucre": "10/15",
+          "seed_ici_5_cekilis_isaret_ayni": {
+            "42": false,
+            "1234": true,
+            "2020": false
+          },
+          "okuma_E": "E2 eşli fark çekilişe dayanıklı değil (sd_arasi ≥ 0.5·sd_neg düzey)",
+          "ayirt": "tek çekiliş gürültüsünden ayırt edilemez (2·sd_arasi ≥ |Δ_ana|)",
+          "sinif": "belirsiz"
+        },
+        "L50-ebeveyn|hit@10": {
+          "hucre": [
+            [
+              0.001821,
+              -0.003146,
+              -0.000166,
+              0.000993,
+              0.002483
+            ],
+            [
+              -0.003808,
+              -0.001656,
+              -0.001987,
+              -0.00447,
+              -0.002152
+            ],
+            [
+              -0.007285,
+              -0.005464,
+              -0.00596,
+              -0.006623,
+              -0.005132
+            ]
+          ],
+          "seed_ort5": [
+            0.000397,
+            -0.002815,
+            -0.006093
+          ],
+          "delta_ort5": -0.002836644591611479,
+          "ga95": [
+            -0.004757174392935983,
+            -0.0009602649006622517
+          ],
+          "delta_ana": -0.003090507726269316,
+          "ana_eksi_ort5": -0.00025386313465783697,
+          "sd_cekilis_arasi": 0.0015501734994688896,
+          "sd_cekilis_arasi_seed_ort": 0.0008949930872089876,
+          "sd_cekilis_ici(model)": 0.003263661783766807,
+          "iki_yonlu": {
+            "MS_model": 3.418846761106969e-05,
+            "MS_cekilis": 2.152531078071625e-06,
+            "MS_kalinti": 2.8058284480700168e-06,
+            "var_model": 7.845659790749918e-06,
+            "var_cekilis_ortak": 0.0,
+            "var_kalinti(model×cekilis)": 2.8058284480700168e-06
+          },
+          "se_kullanici_tek_cekilis": 0.0023367082466483453,
+          "sd_neg_duzey_ebeveyn": 0.0013524912702104666,
+          "oran_fark_duzey": 1.146161556538299,
+          "isaret_ayni_hucre": "12/15",
+          "seed_ici_5_cekilis_isaret_ayni": {
+            "42": false,
+            "1234": true,
+            "2020": true
+          },
+          "okuma_E": "E2 eşli fark çekilişe dayanıklı değil (sd_arasi ≥ 0.5·sd_neg düzey)",
+          "ayirt": "tek çekiliş gürültüsünden ayırt edilemez (2·sd_arasi ≥ |Δ_ana|)",
+          "sinif": "belirsiz"
+        }
+      }
+    }
+  },
+  "ozet_uni100_ndcg_L200-L50": {
+    "delta_ort5": -0.0006138176912086846,
+    "ga95": [
+      -0.0025560524847474905,
+      0.0013220932926274011
+    ],
+    "delta_ana": 0.0004603830839833014,
+    "sd_cekilis_arasi": 0.0015311162238041507,
+    "oran_fark_duzey": 0.7716995241210817,
+    "okuma_E": "E2 eşli fark çekilişe dayanıklı değil (sd_arasi ≥ 0.5·sd_neg düzey)",
+    "ayirt": "tek çekiliş gürültüsünden ayırt edilemez (2·sd_arasi ≥ |Δ_ana|)",
+    "sinif": "fark yok"
+  }
+}

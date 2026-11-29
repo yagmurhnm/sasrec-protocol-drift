@@ -1,0 +1,158 @@
+# 2026-10-10T18:57:25 $ /usr/bin/python3 '/content/drive/MyDrive/Colab Notebooks/yzl516_h03/ws/scripts/h03_egit.py' --ws '/content/drive/MyDrive/Colab Notebooks/yzl516_h03/ws' --L 200 --seed 2020 --epochs 300 --ckpt-dir '/content/drive/MyDrive/Colab Notebooks/yzl516_h03/ws/ckpt/H03_len200_tam_s2020' --out-dir '/content/drive/MyDrive/Colab Notebooks/yzl516_h03/ws/runs/H03_len200_tam_s2020' --gpu-zorunlu --paralel 6
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1791658649.127312   10677 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+I0000 00:00:1791658649.200295   10677 cpu_feature_guard.cc:227] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.
+To enable the following instructions: AVX2 AVX512F AVX512_VNNI FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags.
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1791658652.333511   10677 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+I0000 00:00:1791658652.334571   10677 cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+command line args [--ws /content/drive/MyDrive/Colab Notebooks/yzl516_h03/ws --L 200 --seed 2020 --epochs 300 --ckpt-dir /content/drive/MyDrive/Colab Notebooks/yzl516_h03/ws/ckpt/H03_len200_tam_s2020 --out-dir /content/drive/MyDrive/Colab Notebooks/yzl516_h03/ws/runs/H03_len200_tam_s2020 --gpu-zorunlu --paralel 6] will not be used in RecBole
+/usr/local/lib/python3.13/dist-packages/recbole/data/dataset/dataset.py:648: FutureWarning: A value is trying to be set on a copy of a DataFrame or Series through chained assignment using an inplace method.
+The behavior will change in pandas 3.0. This inplace method will never work because the intermediate object on which we are setting values always behaves as a copy.
+
+For example, when doing 'df[col].method(value, inplace=True)', try using 'df.method({col: value}, inplace=True)' or df[col] = df[col].method(value) instead, to perform the operation inplace on the original object.
+
+
+  feat[field].fillna(value=0, inplace=True)
+/usr/local/lib/python3.13/dist-packages/recbole/data/dataset/dataset.py:650: FutureWarning: A value is trying to be set on a copy of a DataFrame or Series through chained assignment using an inplace method.
+The behavior will change in pandas 3.0. This inplace method will never work because the intermediate object on which we are setting values always behaves as a copy.
+
+For example, when doing 'df[col].method(value, inplace=True)', try using 'df.method({col: value}, inplace=True)' or df[col] = df[col].method(value) instead, to perform the operation inplace on the original object.
+
+
+  feat[field].fillna(value=feat[field].mean(), inplace=True)
+10 Oct 18:58    INFO  [Training]: train_batch_size = [2048] train_neg_sample_args: [{'distribution': 'none', 'sample_num': 'none', 'alpha': 'none', 'dynamic': False, 'candidate_num': 0}]
+10 Oct 18:58    INFO  [Evaluation]: eval_batch_size = [4096] eval_args: [{'split': {'LS': 'valid_and_test'}, 'order': 'TO', 'group_by': 'user', 'mode': {'valid': 'full', 'test': 'full'}}]
+[h03] L=200 | train/valid/test hedef: 982089/6040/6040 | sızıntı {'valid': 0.0, 'test': 0.0} | NVIDIA A100-SXM4-80GB | paralel 6
+/usr/local/lib/python3.13/dist-packages/recbole/trainer/trainer.py:235: FutureWarning: `torch.cuda.amp.GradScaler(args...)` is deprecated. Please use `torch.amp.GradScaler('cuda', args...)` instead.
+  scaler = amp.GradScaler(enabled=self.enable_scaler)
+10 Oct 19:04    INFO  epoch 0 training [time: 359.57s, train loss: 3385.8638]
+10 Oct 19:04    INFO  epoch 0 evaluating [time: 0.56s, valid_score: 0.069100]
+10 Oct 19:04    INFO  valid result: 
+recall@10 : 0.1399    mrr@10 : 0.0478    ndcg@10 : 0.0691    hit@10 : 0.1399    precision@10 : 0.014
+[h03] epoch {"epoch": 0, "egitim_sn": 359.57, "kayip": 3385.8638, "paralel": 6, "valid_sn": 0.56, "valid_ndcg@10": 0.0691}
+10 Oct 19:10    INFO  epoch 1 training [time: 358.88s, train loss: 2980.8867]
+10 Oct 19:10    INFO  epoch 1 evaluating [time: 0.49s, valid_score: 0.098300]
+10 Oct 19:10    INFO  valid result: 
+recall@10 : 0.1985    mrr@10 : 0.068    ndcg@10 : 0.0983    hit@10 : 0.1985    precision@10 : 0.0199
+[h03] epoch {"epoch": 1, "egitim_sn": 358.88, "kayip": 2980.8867, "paralel": 6, "valid_sn": 0.49, "valid_ndcg@10": 0.0983}
+10 Oct 19:16    INFO  epoch 2 training [time: 358.99s, train loss: 2886.1756]
+10 Oct 19:16    INFO  epoch 2 evaluating [time: 0.49s, valid_score: 0.108200]
+10 Oct 19:16    INFO  valid result: 
+recall@10 : 0.2152    mrr@10 : 0.0758    ndcg@10 : 0.1082    hit@10 : 0.2152    precision@10 : 0.0215
+[h03] epoch {"epoch": 2, "egitim_sn": 358.99, "kayip": 2886.1756, "paralel": 6, "valid_sn": 0.49, "valid_ndcg@10": 0.1082}
+10 Oct 19:22    INFO  epoch 3 training [time: 359.36s, train loss: 2844.6616]
+10 Oct 19:22    INFO  epoch 3 evaluating [time: 0.49s, valid_score: 0.112500]
+10 Oct 19:22    INFO  valid result: 
+recall@10 : 0.2222    mrr@10 : 0.0791    ndcg@10 : 0.1125    hit@10 : 0.2222    precision@10 : 0.0222
+[h03] epoch {"epoch": 3, "egitim_sn": 359.36, "kayip": 2844.6616, "paralel": 6, "valid_sn": 0.49, "valid_ndcg@10": 0.1125}
+10 Oct 19:28    INFO  epoch 4 training [time: 359.36s, train loss: 2818.7923]
+10 Oct 19:28    INFO  epoch 4 evaluating [time: 0.51s, valid_score: 0.115900]
+10 Oct 19:28    INFO  valid result: 
+recall@10 : 0.23    mrr@10 : 0.0812    ndcg@10 : 0.1159    hit@10 : 0.23    precision@10 : 0.023
+[h03] epoch {"epoch": 4, "egitim_sn": 359.36, "kayip": 2818.7923, "paralel": 6, "valid_sn": 0.51, "valid_ndcg@10": 0.1159}
+10 Oct 19:34    INFO  epoch 5 training [time: 359.09s, train loss: 2800.1518]
+10 Oct 19:34    INFO  epoch 5 evaluating [time: 0.48s, valid_score: 0.119100]
+10 Oct 19:34    INFO  valid result: 
+recall@10 : 0.2349    mrr@10 : 0.0839    ndcg@10 : 0.1191    hit@10 : 0.2349    precision@10 : 0.0235
+[h03] epoch {"epoch": 5, "egitim_sn": 359.09, "kayip": 2800.1518, "paralel": 6, "valid_sn": 0.48, "valid_ndcg@10": 0.1191}
+10 Oct 19:40    INFO  epoch 6 training [time: 359.35s, train loss: 2785.6556]
+10 Oct 19:40    INFO  epoch 6 evaluating [time: 0.48s, valid_score: 0.124800]
+10 Oct 19:40    INFO  valid result: 
+recall@10 : 0.2435    mrr@10 : 0.0887    ndcg@10 : 0.1248    hit@10 : 0.2435    precision@10 : 0.0244
+[h03] epoch {"epoch": 6, "egitim_sn": 359.35, "kayip": 2785.6556, "paralel": 6, "valid_sn": 0.48, "valid_ndcg@10": 0.1248}
+10 Oct 19:46    INFO  epoch 7 training [time: 358.77s, train loss: 2774.2667]
+10 Oct 19:46    INFO  epoch 7 evaluating [time: 0.45s, valid_score: 0.124200]
+10 Oct 19:46    INFO  valid result: 
+recall@10 : 0.2434    mrr@10 : 0.0879    ndcg@10 : 0.1242    hit@10 : 0.2434    precision@10 : 0.0243
+[h03] epoch {"epoch": 7, "egitim_sn": 358.77, "kayip": 2774.2667, "paralel": 6, "valid_sn": 0.45, "valid_ndcg@10": 0.1242}
+10 Oct 19:52    INFO  epoch 8 training [time: 359.20s, train loss: 2766.2746]
+10 Oct 19:52    INFO  epoch 8 evaluating [time: 0.47s, valid_score: 0.128100]
+10 Oct 19:52    INFO  valid result: 
+recall@10 : 0.2502    mrr@10 : 0.0911    ndcg@10 : 0.1281    hit@10 : 0.2502    precision@10 : 0.025
+[h03] epoch {"epoch": 8, "egitim_sn": 359.2, "kayip": 2766.2746, "paralel": 6, "valid_sn": 0.47, "valid_ndcg@10": 0.1281}
+10 Oct 19:58    INFO  epoch 9 training [time: 359.70s, train loss: 2757.4910]
+10 Oct 19:58    INFO  epoch 9 evaluating [time: 0.49s, valid_score: 0.126600]
+10 Oct 19:58    INFO  valid result: 
+recall@10 : 0.25    mrr@10 : 0.0892    ndcg@10 : 0.1266    hit@10 : 0.25    precision@10 : 0.025
+[h03] epoch {"epoch": 9, "egitim_sn": 359.7, "kayip": 2757.491, "paralel": 6, "valid_sn": 0.49, "valid_ndcg@10": 0.1266}
+10 Oct 20:04    INFO  epoch 10 training [time: 359.59s, train loss: 2750.7298]
+10 Oct 20:04    INFO  epoch 10 evaluating [time: 0.49s, valid_score: 0.128100]
+10 Oct 20:04    INFO  valid result: 
+recall@10 : 0.2518    mrr@10 : 0.0906    ndcg@10 : 0.1281    hit@10 : 0.2518    precision@10 : 0.0252
+[h03] epoch {"epoch": 10, "egitim_sn": 359.59, "kayip": 2750.7298, "paralel": 6, "valid_sn": 0.49, "valid_ndcg@10": 0.1281}
+10 Oct 20:10    INFO  epoch 11 training [time: 359.46s, train loss: 2746.4130]
+10 Oct 20:10    INFO  epoch 11 evaluating [time: 0.59s, valid_score: 0.129300]
+10 Oct 20:10    INFO  valid result: 
+recall@10 : 0.2531    mrr@10 : 0.0917    ndcg@10 : 0.1293    hit@10 : 0.2531    precision@10 : 0.0253
+[h03] epoch {"epoch": 11, "egitim_sn": 359.46, "kayip": 2746.413, "paralel": 6, "valid_sn": 0.59, "valid_ndcg@10": 0.1293}
+10 Oct 20:16    INFO  epoch 12 training [time: 358.92s, train loss: 2742.2543]
+10 Oct 20:16    INFO  epoch 12 evaluating [time: 0.60s, valid_score: 0.128400]
+10 Oct 20:16    INFO  valid result: 
+recall@10 : 0.2538    mrr@10 : 0.0903    ndcg@10 : 0.1284    hit@10 : 0.2538    precision@10 : 0.0254
+[h03] epoch {"epoch": 12, "egitim_sn": 358.92, "kayip": 2742.2543, "paralel": 6, "valid_sn": 0.6, "valid_ndcg@10": 0.1284}
+10 Oct 20:22    INFO  epoch 13 training [time: 359.14s, train loss: 2738.1960]
+10 Oct 20:22    INFO  epoch 13 evaluating [time: 0.61s, valid_score: 0.130200]
+10 Oct 20:22    INFO  valid result: 
+recall@10 : 0.253    mrr@10 : 0.0929    ndcg@10 : 0.1302    hit@10 : 0.253    precision@10 : 0.0253
+[h03] epoch {"epoch": 13, "egitim_sn": 359.14, "kayip": 2738.196, "paralel": 6, "valid_sn": 0.61, "valid_ndcg@10": 0.1302}
+10 Oct 20:28    INFO  epoch 14 training [time: 358.76s, train loss: 2735.1268]
+10 Oct 20:28    INFO  epoch 14 evaluating [time: 0.58s, valid_score: 0.129000]
+10 Oct 20:28    INFO  valid result: 
+recall@10 : 0.2528    mrr@10 : 0.0915    ndcg@10 : 0.129    hit@10 : 0.2528    precision@10 : 0.0253
+[h03] epoch {"epoch": 14, "egitim_sn": 358.76, "kayip": 2735.1268, "paralel": 6, "valid_sn": 0.58, "valid_ndcg@10": 0.129}
+10 Oct 20:34    INFO  epoch 15 training [time: 358.95s, train loss: 2731.5289]
+10 Oct 20:34    INFO  epoch 15 evaluating [time: 0.56s, valid_score: 0.131900]
+10 Oct 20:34    INFO  valid result: 
+recall@10 : 0.2579    mrr@10 : 0.0937    ndcg@10 : 0.1319    hit@10 : 0.2579    precision@10 : 0.0258
+[h03] epoch {"epoch": 15, "egitim_sn": 358.95, "kayip": 2731.5289, "paralel": 6, "valid_sn": 0.56, "valid_ndcg@10": 0.1319}
+10 Oct 20:40    INFO  epoch 16 training [time: 359.23s, train loss: 2728.5077]
+10 Oct 20:40    INFO  epoch 16 evaluating [time: 0.61s, valid_score: 0.130400]
+10 Oct 20:40    INFO  valid result: 
+recall@10 : 0.2573    mrr@10 : 0.0919    ndcg@10 : 0.1304    hit@10 : 0.2573    precision@10 : 0.0257
+[h03] epoch {"epoch": 16, "egitim_sn": 359.23, "kayip": 2728.5077, "paralel": 6, "valid_sn": 0.61, "valid_ndcg@10": 0.1304}
+10 Oct 20:46    INFO  epoch 17 training [time: 358.69s, train loss: 2726.1406]
+10 Oct 20:46    INFO  epoch 17 evaluating [time: 0.60s, valid_score: 0.131500]
+10 Oct 20:46    INFO  valid result: 
+recall@10 : 0.2576    mrr@10 : 0.0932    ndcg@10 : 0.1315    hit@10 : 0.2576    precision@10 : 0.0258
+[h03] epoch {"epoch": 17, "egitim_sn": 358.69, "kayip": 2726.1406, "paralel": 6, "valid_sn": 0.6, "valid_ndcg@10": 0.1315}
+10 Oct 20:52    INFO  epoch 18 training [time: 358.97s, train loss: 2724.2128]
+10 Oct 20:52    INFO  epoch 18 evaluating [time: 0.60s, valid_score: 0.132700]
+10 Oct 20:52    INFO  valid result: 
+recall@10 : 0.2588    mrr@10 : 0.0943    ndcg@10 : 0.1327    hit@10 : 0.2588    precision@10 : 0.0259
+[h03] epoch {"epoch": 18, "egitim_sn": 358.97, "kayip": 2724.2128, "paralel": 6, "valid_sn": 0.6, "valid_ndcg@10": 0.1327}
+10 Oct 20:58    INFO  epoch 19 training [time: 358.99s, train loss: 2722.6891]
+10 Oct 20:58    INFO  epoch 19 evaluating [time: 0.61s, valid_score: 0.132100]
+10 Oct 20:58    INFO  valid result: 
+recall@10 : 0.2579    mrr@10 : 0.0937    ndcg@10 : 0.1321    hit@10 : 0.2579    precision@10 : 0.0258
+[h03] epoch {"epoch": 19, "egitim_sn": 358.99, "kayip": 2722.6891, "paralel": 6, "valid_sn": 0.61, "valid_ndcg@10": 0.1321}
+10 Oct 21:04    INFO  epoch 20 training [time: 359.06s, train loss: 2719.7032]
+10 Oct 21:04    INFO  epoch 20 evaluating [time: 0.60s, valid_score: 0.132100]
+10 Oct 21:04    INFO  valid result: 
+recall@10 : 0.2548    mrr@10 : 0.0947    ndcg@10 : 0.1321    hit@10 : 0.2548    precision@10 : 0.0255
+[h03] epoch {"epoch": 20, "egitim_sn": 359.06, "kayip": 2719.7032, "paralel": 6, "valid_sn": 0.6, "valid_ndcg@10": 0.1321}
+10 Oct 21:10    INFO  epoch 21 training [time: 359.06s, train loss: 2717.5408]
+10 Oct 21:10    INFO  epoch 21 evaluating [time: 0.60s, valid_score: 0.133100]
+10 Oct 21:10    INFO  valid result: 
+recall@10 : 0.2579    mrr@10 : 0.0952    ndcg@10 : 0.1331    hit@10 : 0.2579    precision@10 : 0.0258
+[h03] epoch {"epoch": 21, "egitim_sn": 359.06, "kayip": 2717.5408, "paralel": 6, "valid_sn": 0.6, "valid_ndcg@10": 0.1331}
+10 Oct 21:16    INFO  epoch 22 training [time: 359.01s, train loss: 2716.2232]
+10 Oct 21:16    INFO  epoch 22 evaluating [time: 0.62s, valid_score: 0.134700]
+10 Oct 21:16    INFO  valid result: 
+recall@10 : 0.2594    mrr@10 : 0.0968    ndcg@10 : 0.1347    hit@10 : 0.2594    precision@10 : 0.0259
+[h03] epoch {"epoch": 22, "egitim_sn": 359.01, "kayip": 2716.2232, "paralel": 6, "valid_sn": 0.62, "valid_ndcg@10": 0.1347}
+10 Oct 21:22    INFO  epoch 23 training [time: 358.84s, train loss: 2714.5378]
+10 Oct 21:22    INFO  epoch 23 evaluating [time: 0.61s, valid_score: 0.132400]
+10 Oct 21:22    INFO  valid result: 
+recall@10 : 0.2591    mrr@10 : 0.0938    ndcg@10 : 0.1324    hit@10 : 0.2591    precision@10 : 0.0259
+[h03] epoch {"epoch": 23, "egitim_sn": 358.84, "kayip": 2714.5378, "paralel": 6, "valid_sn": 0.61, "valid_ndcg@10": 0.1324}
+10 Oct 21:28    INFO  epoch 24 training [time: 359.04s, train loss: 2713.1358]
+10 Oct 21:28    INFO  epoch 24 evaluating [time: 0.61s, valid_score: 0.133100]
+10 Oct 21:28    INFO  valid result: 
+recall@10 : 0.2588    mrr@10 : 0.0948    ndcg@10 : 0.1331    hit@10 : 0.2588    precision@10 : 0.0259
+[h03] epoch {"epoch": 24, "egitim_sn": 359.04, "kayip": 2713.1358, "paralel": 6, "valid_sn": 0.61, "valid_ndcg@10": 0.1331}
+10 Oct 21:34    INFO  epoch 25 training [time: 359.07s, train loss: 2710.9237]
+10 Oct 21:34    INFO  epoch 25 evaluating [time: 0.63s, valid_score: 0.135100]
+10 Oct 21:34    INFO  valid result: 
+recall@10 : 0.2601    mrr@10 : 0.0971    ndcg@10 : 0.1351    hit@10 : 0.2601    precision@10 : 0.026
+[h03] epoch {"epoch": 25, "egitim_sn": 359.07, "kayip": 2710.9237, "paralel": 6, "valid_sn": 0.63, "valid_ndcg@10": 0.1351}

@@ -1,0 +1,3 @@
+[kosum] torch 2.11.0+cu130 cuda_available=True
+[kosum] başladı run=H04ref_SASRec_onucus_s42 pid=4790
+[kosum] bitti run=H04ref_SASRec_onucus_s42 rc=0 sure=208.4s  val_recall@10=0.2172, val_mrr@10=0.0766, val_ndcg@10=0.1092, val_hit@10=0.2172, val_precision@10=0.0217, val_ndcg@10_kullanici_ort=0.109239

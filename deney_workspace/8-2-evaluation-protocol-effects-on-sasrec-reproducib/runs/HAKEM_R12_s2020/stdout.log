@@ -1,0 +1,22 @@
+# 2026-10-14T10:42:02 $ /Users/yagmurbetultugcu/Desktop/ostimtech/YZL516-YapayZeka/.venv/bin/python varyantlar/HAKEM_ortak/revizyon_kontrol.py r12 --seed 2020 --cihaz cpu --out /Users/yagmurbetultugcu/Desktop/ostimtech/YZL516-YapayZeka/yzmakaleuretimskill/deney_workspace/8-2-evaluation-protocol-effects-on-sasrec-reproducib/runs/HAKEM_R12_s2020/metrics.json
+command line args [r12 --seed 2020 --cihaz cpu --out /Users/yagmurbetultugcu/Desktop/ostimtech/YZL516-YapayZeka/yzmakaleuretimskill/deney_workspace/8-2-evaluation-protocol-effects-on-sasrec-reproducib/runs/HAKEM_R12_s2020/metrics.json] will not be used in RecBole
+/Users/yagmurbetultugcu/Desktop/ostimtech/YZL516-YapayZeka/.venv/lib/python3.9/site-packages/recbole/data/dataset/dataset.py:648: FutureWarning: A value is trying to be set on a copy of a DataFrame or Series through chained assignment using an inplace method.
+The behavior will change in pandas 3.0. This inplace method will never work because the intermediate object on which we are setting values always behaves as a copy.
+
+For example, when doing 'df[col].method(value, inplace=True)', try using 'df.method({col: value}, inplace=True)' or df[col] = df[col].method(value) instead, to perform the operation inplace on the original object.
+
+
+  feat[field].fillna(value=0, inplace=True)
+/Users/yagmurbetultugcu/Desktop/ostimtech/YZL516-YapayZeka/.venv/lib/python3.9/site-packages/recbole/data/dataset/dataset.py:650: FutureWarning: A value is trying to be set on a copy of a DataFrame or Series through chained assignment using an inplace method.
+The behavior will change in pandas 3.0. This inplace method will never work because the intermediate object on which we are setting values always behaves as a copy.
+
+For example, when doing 'df[col].method(value, inplace=True)', try using 'df.method({col: value}, inplace=True)' or df[col] = df[col].method(value) instead, to perform the operation inplace on the original object.
+
+
+  feat[field].fillna(value=feat[field].mean(), inplace=True)
+[r12] kimlik: full sıra farkı 0, maskeli sıra farkı 0 → GEÇTİ
+[r12] s2020 neg_seed 2020: Kang NDCG 0.6383 HR 0.8280 (kötümser 0.6326)
+[r12] s2020 neg_seed 101: Kang NDCG 0.6401 HR 0.8310 (kötümser 0.6337)
+[r12] s2020 neg_seed 202: Kang NDCG 0.6402 HR 0.8343 (kötümser 0.6352)
+[r12] s2020 neg_seed 303: Kang NDCG 0.6404 HR 0.8326 (kötümser 0.6350)
+[r12] s2020 neg_seed 404: Kang NDCG 0.6425 HR 0.8323 (kötümser 0.6359)

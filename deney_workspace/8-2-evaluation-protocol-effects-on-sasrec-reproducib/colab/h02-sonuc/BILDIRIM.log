@@ -1,0 +1,25 @@
+2026-10-09T10:10:01 BAŞLADI H02_P2_onucus_s42 pid=4104 varyant=H02_P2 seed=42
+2026-10-09T10:14:50 BİTTİ H02_P2_onucus_s42 rc=0 sure=289.3s val_recall@10=0.2158, val_mrr@10=0.0767, val_ndcg@10=0.1089, val_hit@10=0.2158, val_precision@10=0.0216, val_ndcg@10_kullanici_ort=0.098713
+2026-10-09T10:14:52 BAŞLADI baseline_kisa_onucus_s42 pid=5381 varyant=baseline_kisa seed=42
+2026-10-09T10:20:16 BİTTİ baseline_kisa_onucus_s42 rc=0 sure=323.6s val_recall@10=0.218, val_mrr@10=0.0772, val_ndcg@10=0.1099, val_hit@10=0.218, val_precision@10=0.0218, val_ndcg@10_kullanici_ort=0.109915
+2026-10-09T10:20:18 BAŞLADI H02_P2_onucus_s1234 pid=6744 varyant=H02_P2 seed=1234
+2026-10-09T10:25:01 BİTTİ H02_P2_onucus_s1234 rc=0 sure=283.3s val_recall@10=0.214, val_mrr@10=0.0756, val_ndcg@10=0.1077, val_hit@10=0.214, val_precision@10=0.0214, val_ndcg@10_kullanici_ort=0.097674
+2026-10-09T10:25:04 BAŞLADI baseline_kisa_onucus_s1234 pid=7937 varyant=baseline_kisa seed=1234
+2026-10-09T10:30:25 BİTTİ baseline_kisa_onucus_s1234 rc=0 sure=321.0s val_recall@10=0.2175, val_mrr@10=0.0753, val_ndcg@10=0.1083, val_hit@10=0.2175, val_precision@10=0.0218, val_ndcg@10_kullanici_ort=0.108348
+2026-10-09T10:30:27 BAŞLADI H02_P2_tam_s42 pid=9332 varyant=H02_P2 seed=42
+2026-10-09T12:49:25 DURDU H02_P2_tam_s42 rc=97 GPU yok
+2026-10-09T12:49:28 DURDU H02_P2_tam_s1234 rc=97 GPU yok
+2026-10-09T12:49:30 DURDU H02_P2_tam_s2020 rc=97 GPU yok
+2026-10-09T12:50:38 DURDU H02_P2_tam_s42 rc=97 GPU yok
+2026-10-09T12:50:42 DURDU H02_P2_tam_s1234 rc=97 GPU yok
+2026-10-09T12:50:45 DURDU H02_P2_tam_s2020 rc=97 GPU yok
+2026-10-09T18:57:06 BAŞLADI H02_P2_tam_s42 pid=1772 varyant=H02_P2 seed=42
+2026-10-09T19:08:35 BİTTİ H02_P2_tam_s42 rc=0 sure=688.5s val_recall@10=0.2759, val_mrr@10=0.1074, val_ndcg@10=0.1466, val_hit@10=0.2759, val_precision@10=0.0276, val_ndcg@10_kullanici_ort=0.126018
+2026-10-09T19:08:37 BAŞLADI H02_P2_tam_s1234 pid=4804 varyant=H02_P2 seed=1234
+2026-10-09T19:23:11 BAŞLADI H02_P2_tam_s1234 pid=8466 varyant=H02_P2 seed=1234
+2026-10-09T19:23:44 BAŞLADI H02_P2_tam_s2020 pid=8620 varyant=H02_P2 seed=2020
+2026-10-09T19:24:04 BAŞLADI H02_P2_tam_s2020 pid=8722 varyant=H02_P2 seed=2020
+2026-10-10T12:33:41 BAŞLADI H02_P2_tam_s2020 pid=16344 varyant=H02_P2 seed=2020
+2026-10-10T13:00:32 BAŞLADI H02_P2_tam_s2020 pid=23396 varyant=H02_P2 seed=2020
+2026-10-10T13:18:55 BAŞLADI H02_P2_tam_s2020 pid=28045 varyant=H02_P2 seed=2020
+2026-10-10T13:31:01 BİTTİ H02_P2_tam_s2020 rc=0 sure=726.5s val_recall@10=0.2778, val_mrr@10=0.1089, val_ndcg@10=0.1482, val_hit@10=0.2778, val_precision@10=0.0278, val_ndcg@10_kullanici_ort=0.125662

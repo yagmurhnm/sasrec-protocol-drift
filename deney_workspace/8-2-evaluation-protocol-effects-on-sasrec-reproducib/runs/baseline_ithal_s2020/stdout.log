@@ -1,0 +1,20 @@
+# 2026-10-09T11:52:55 $ /Users/yagmurbetultugcu/Desktop/ostimtech/YZL516-YapayZeka/.venv/bin/python scripts/ithal_et.py --seed 2020 --out /Users/yagmurbetultugcu/Desktop/ostimtech/YZL516-YapayZeka/yzmakaleuretimskill/deney_workspace/8-2-evaluation-protocol-effects-on-sasrec-reproducib/runs/baseline_ithal_s2020/metrics.json
+[ithal] sha256 {"best": ["63c054fc5bd7", true], "last": ["075a56ffaf0a", true], "kaynak": ["e45f9ed5be3d", true]}
+command line args [--seed 2020 --out /Users/yagmurbetultugcu/Desktop/ostimtech/YZL516-YapayZeka/yzmakaleuretimskill/deney_workspace/8-2-evaluation-protocol-effects-on-sasrec-reproducib/runs/baseline_ithal_s2020/metrics.json] will not be used in RecBole
+[ithal] config farkı (yol/cihaz hariç): []
+/Users/yagmurbetultugcu/Desktop/ostimtech/YZL516-YapayZeka/.venv/lib/python3.9/site-packages/recbole/data/dataset/dataset.py:648: FutureWarning: A value is trying to be set on a copy of a DataFrame or Series through chained assignment using an inplace method.
+The behavior will change in pandas 3.0. This inplace method will never work because the intermediate object on which we are setting values always behaves as a copy.
+
+For example, when doing 'df[col].method(value, inplace=True)', try using 'df.method({col: value}, inplace=True)' or df[col] = df[col].method(value) instead, to perform the operation inplace on the original object.
+
+
+  feat[field].fillna(value=0, inplace=True)
+/Users/yagmurbetultugcu/Desktop/ostimtech/YZL516-YapayZeka/.venv/lib/python3.9/site-packages/recbole/data/dataset/dataset.py:650: FutureWarning: A value is trying to be set on a copy of a DataFrame or Series through chained assignment using an inplace method.
+The behavior will change in pandas 3.0. This inplace method will never work because the intermediate object on which we are setting values always behaves as a copy.
+
+For example, when doing 'df[col].method(value, inplace=True)', try using 'df.method({col: value}, inplace=True)' or df[col] = df[col].method(value) instead, to perform the operation inplace on the original object.
+
+
+  feat[field].fillna(value=feat[field].mean(), inplace=True)
+[ithal] valid(full) {'recall@10': 0.2717, 'mrr@10': 0.1026, 'ndcg@10': 0.142, 'hit@10': 0.2717, 'precision@10': 0.0272}  (0.6s)
+[ithal] seed 2020: kayıtlı 0.1420  yeniden 0.1420  |fark| 0.000000  → UYUMLU  (kullanıcı-bazlı 0.141998)

@@ -1,0 +1,124 @@
+# 2026-10-12T10:20:04 $ /usr/bin/python3 '/content/drive/MyDrive/Colab Notebooks/yzl516_h03/ws/scripts/h03_egit.py' --ws '/content/drive/MyDrive/Colab Notebooks/yzl516_h03/ws' --L 50 --seed 1234 --epochs 300 --ckpt-dir '/content/drive/MyDrive/Colab Notebooks/yzl516_h03/ws/ckpt/baseline_L50_tam_s1234' --out-dir '/content/drive/MyDrive/Colab Notebooks/yzl516_h03/ws/runs/baseline_L50_tam_s1234' --gpu-zorunlu --paralel 6
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1791800408.590531    4437 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+I0000 00:00:1791800408.661740    4437 cpu_feature_guard.cc:227] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.
+To enable the following instructions: AVX2 AVX512F AVX512_VNNI FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags.
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1791800411.351773    4437 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+I0000 00:00:1791800411.352523    4437 cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+command line args [--ws /content/drive/MyDrive/Colab Notebooks/yzl516_h03/ws --L 50 --seed 1234 --epochs 300 --ckpt-dir /content/drive/MyDrive/Colab Notebooks/yzl516_h03/ws/ckpt/baseline_L50_tam_s1234 --out-dir /content/drive/MyDrive/Colab Notebooks/yzl516_h03/ws/runs/baseline_L50_tam_s1234 --gpu-zorunlu --paralel 6] will not be used in RecBole
+/usr/local/lib/python3.13/dist-packages/recbole/data/dataset/dataset.py:648: FutureWarning: A value is trying to be set on a copy of a DataFrame or Series through chained assignment using an inplace method.
+The behavior will change in pandas 3.0. This inplace method will never work because the intermediate object on which we are setting values always behaves as a copy.
+
+For example, when doing 'df[col].method(value, inplace=True)', try using 'df.method({col: value}, inplace=True)' or df[col] = df[col].method(value) instead, to perform the operation inplace on the original object.
+
+
+  feat[field].fillna(value=0, inplace=True)
+/usr/local/lib/python3.13/dist-packages/recbole/data/dataset/dataset.py:650: FutureWarning: A value is trying to be set on a copy of a DataFrame or Series through chained assignment using an inplace method.
+The behavior will change in pandas 3.0. This inplace method will never work because the intermediate object on which we are setting values always behaves as a copy.
+
+For example, when doing 'df[col].method(value, inplace=True)', try using 'df.method({col: value}, inplace=True)' or df[col] = df[col].method(value) instead, to perform the operation inplace on the original object.
+
+
+  feat[field].fillna(value=feat[field].mean(), inplace=True)
+12 Oct 10:20    INFO  [Training]: train_batch_size = [2048] train_neg_sample_args: [{'distribution': 'none', 'sample_num': 'none', 'alpha': 'none', 'dynamic': False, 'candidate_num': 0}]
+12 Oct 10:20    INFO  [Evaluation]: eval_batch_size = [4096] eval_args: [{'split': {'LS': 'valid_and_test'}, 'order': 'TO', 'group_by': 'user', 'mode': {'valid': 'full', 'test': 'full'}}]
+[h03] L=50 | train/valid/test hedef: 982089/6040/6040 | sızıntı {'valid': 0.0, 'test': 0.0} | NVIDIA A100-SXM4-80GB | paralel 6
+[h03] devam: /content/drive/MyDrive/Colab Notebooks/yzl516_h03/ws/ckpt/baseline_L50_tam_s1234/SASRec-last.pth epoch 27 (sürüyor) | cihazlar ['NVIDIA A100-SXM4-80GB']
+/usr/local/lib/python3.13/dist-packages/recbole/trainer/trainer.py:235: FutureWarning: `torch.cuda.amp.GradScaler(args...)` is deprecated. Please use `torch.amp.GradScaler('cuda', args...)` instead.
+  scaler = amp.GradScaler(enabled=self.enable_scaler)
+12 Oct 10:26    INFO  epoch 27 training [time: 332.06s, train loss: 2679.8402]
+12 Oct 10:26    INFO  epoch 27 evaluating [time: 0.26s, valid_score: 0.138900]
+12 Oct 10:26    INFO  valid result: 
+recall@10 : 0.2641    mrr@10 : 0.1007    ndcg@10 : 0.1389    hit@10 : 0.2641    precision@10 : 0.0264
+[h03] epoch {"epoch": 27, "egitim_sn": 332.06, "kayip": 2679.8402, "paralel": 6, "valid_sn": 0.26, "valid_ndcg@10": 0.1389}
+12 Oct 10:31    INFO  epoch 28 training [time: 343.00s, train loss: 2679.2339]
+12 Oct 10:31    INFO  epoch 28 evaluating [time: 0.26s, valid_score: 0.138200]
+12 Oct 10:31    INFO  valid result: 
+recall@10 : 0.2646    mrr@10 : 0.0998    ndcg@10 : 0.1382    hit@10 : 0.2646    precision@10 : 0.0265
+[h03] epoch {"epoch": 28, "egitim_sn": 343.0, "kayip": 2679.2339, "paralel": 6, "valid_sn": 0.26, "valid_ndcg@10": 0.1382}
+12 Oct 10:37    INFO  epoch 29 training [time: 342.50s, train loss: 2678.6906]
+12 Oct 10:37    INFO  epoch 29 evaluating [time: 0.16s, valid_score: 0.135200]
+12 Oct 10:37    INFO  valid result: 
+recall@10 : 0.2626    mrr@10 : 0.0964    ndcg@10 : 0.1352    hit@10 : 0.2626    precision@10 : 0.0263
+[h03] epoch {"epoch": 29, "egitim_sn": 342.5, "kayip": 2678.6906, "paralel": 6, "valid_sn": 0.16, "valid_ndcg@10": 0.1352}
+12 Oct 10:43    INFO  epoch 30 training [time: 339.46s, train loss: 2676.6406]
+12 Oct 10:43    INFO  epoch 30 evaluating [time: 0.17s, valid_score: 0.137700]
+12 Oct 10:43    INFO  valid result: 
+recall@10 : 0.2656    mrr@10 : 0.0988    ndcg@10 : 0.1377    hit@10 : 0.2656    precision@10 : 0.0266
+[h03] epoch {"epoch": 30, "egitim_sn": 339.46, "kayip": 2676.6406, "paralel": 6, "valid_sn": 0.17, "valid_ndcg@10": 0.1377}
+12 Oct 10:49    INFO  epoch 31 training [time: 341.84s, train loss: 2675.7742]
+12 Oct 10:49    INFO  epoch 31 evaluating [time: 0.15s, valid_score: 0.137800]
+12 Oct 10:49    INFO  valid result: 
+recall@10 : 0.2636    mrr@10 : 0.0996    ndcg@10 : 0.1378    hit@10 : 0.2636    precision@10 : 0.0264
+[h03] epoch {"epoch": 31, "egitim_sn": 341.84, "kayip": 2675.7742, "paralel": 6, "valid_sn": 0.14, "valid_ndcg@10": 0.1378}
+12 Oct 10:54    INFO  epoch 32 training [time: 341.70s, train loss: 2675.1412]
+12 Oct 10:54    INFO  epoch 32 evaluating [time: 0.19s, valid_score: 0.140200]
+12 Oct 10:54    INFO  valid result: 
+recall@10 : 0.2684    mrr@10 : 0.1014    ndcg@10 : 0.1402    hit@10 : 0.2684    precision@10 : 0.0268
+[h03] epoch {"epoch": 32, "egitim_sn": 341.7, "kayip": 2675.1412, "paralel": 6, "valid_sn": 0.19, "valid_ndcg@10": 0.1402}
+12 Oct 11:00    INFO  epoch 33 training [time: 342.76s, train loss: 2673.8789]
+12 Oct 11:00    INFO  epoch 33 evaluating [time: 0.12s, valid_score: 0.139800]
+12 Oct 11:00    INFO  valid result: 
+recall@10 : 0.27    mrr@10 : 0.1003    ndcg@10 : 0.1398    hit@10 : 0.27    precision@10 : 0.027
+[h03] epoch {"epoch": 33, "egitim_sn": 342.76, "kayip": 2673.8789, "paralel": 6, "valid_sn": 0.12, "valid_ndcg@10": 0.1398}
+12 Oct 11:05    INFO  epoch 34 training [time: 316.50s, train loss: 2673.6453]
+12 Oct 11:05    INFO  epoch 34 evaluating [time: 0.18s, valid_score: 0.137200]
+12 Oct 11:05    INFO  valid result: 
+recall@10 : 0.2627    mrr@10 : 0.099    ndcg@10 : 0.1372    hit@10 : 0.2627    precision@10 : 0.0263
+[h03] epoch {"epoch": 34, "egitim_sn": 316.5, "kayip": 2673.6453, "paralel": 6, "valid_sn": 0.18, "valid_ndcg@10": 0.1372}
+12 Oct 11:10    INFO  epoch 35 training [time: 315.38s, train loss: 2672.2780]
+12 Oct 11:10    INFO  epoch 35 evaluating [time: 0.13s, valid_score: 0.140300]
+12 Oct 11:10    INFO  valid result: 
+recall@10 : 0.2674    mrr@10 : 0.1017    ndcg@10 : 0.1403    hit@10 : 0.2674    precision@10 : 0.0267
+[h03] epoch {"epoch": 35, "egitim_sn": 315.38, "kayip": 2672.278, "paralel": 6, "valid_sn": 0.13, "valid_ndcg@10": 0.1403}
+12 Oct 11:16    INFO  epoch 36 training [time: 315.94s, train loss: 2671.5362]
+12 Oct 11:16    INFO  epoch 36 evaluating [time: 0.22s, valid_score: 0.138300]
+12 Oct 11:16    INFO  valid result: 
+recall@10 : 0.2677    mrr@10 : 0.099    ndcg@10 : 0.1383    hit@10 : 0.2677    precision@10 : 0.0268
+[h03] epoch {"epoch": 36, "egitim_sn": 315.94, "kayip": 2671.5362, "paralel": 6, "valid_sn": 0.22, "valid_ndcg@10": 0.1383}
+12 Oct 11:21    INFO  epoch 37 training [time: 314.53s, train loss: 2670.8832]
+12 Oct 11:21    INFO  epoch 37 evaluating [time: 0.16s, valid_score: 0.140700]
+12 Oct 11:21    INFO  valid result: 
+recall@10 : 0.2704    mrr@10 : 0.1013    ndcg@10 : 0.1407    hit@10 : 0.2704    precision@10 : 0.027
+[h03] epoch {"epoch": 37, "egitim_sn": 314.53, "kayip": 2670.8832, "paralel": 6, "valid_sn": 0.16, "valid_ndcg@10": 0.1407}
+Traceback (most recent call last):
+  File "/content/drive/MyDrive/Colab Notebooks/yzl516_h03/ws/scripts/h03_egit.py", line 257, in <module>
+    trainer.fit(train_data, valid_data, saved=True, show_progress=False,
+    ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                callback_fn=lambda epoch_idx, valid_score: trainer.save_last(epoch_idx))
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.13/dist-packages/recbole/trainer/trainer.py", line 439, in fit
+    train_loss = self._train_epoch(
+        train_data, epoch_idx, show_progress=show_progress
+    )
+  File "/content/drive/MyDrive/Colab Notebooks/yzl516_h03/ws/scripts/h03_egit.py", line 138, in _train_epoch
+    loss = super()._train_epoch(train_data, epoch_idx, loss_func=loss_func, show_progress=show_progress)
+  File "/usr/local/lib/python3.13/dist-packages/recbole/trainer/trainer.py", line 261, in _train_epoch
+    scaler.scale(loss + sync_loss).backward()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/usr/local/lib/python3.13/dist-packages/torch/_tensor.py", line 631, in backward
+    torch.autograd.backward(
+    ~~~~~~~~~~~~~~~~~~~~~~~^
+        self, gradient, retain_graph, create_graph, inputs=inputs
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/usr/local/lib/python3.13/dist-packages/torch/autograd/__init__.py", line 381, in backward
+    _engine_run_backward(
+    ~~~~~~~~~~~~~~~~~~~~^
+        tensors,
+        ^^^^^^^^
+    ...<5 lines>...
+        accumulate_grad=True,
+        ^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/usr/local/lib/python3.13/dist-packages/torch/autograd/graph.py", line 869, in _engine_run_backward
+    return Variable._execution_engine.run_backward(  # Calls into the C++ engine to run the backward pass
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        t_outputs, *args, **kwargs
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )  # Calls into the C++ engine to run the backward pass
+    ^
+KeyboardInterrupt

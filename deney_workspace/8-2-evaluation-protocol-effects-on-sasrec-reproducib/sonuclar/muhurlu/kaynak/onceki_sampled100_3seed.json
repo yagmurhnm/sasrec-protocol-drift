@@ -1,0 +1,106 @@
+{
+  "aciklama": "LOO + sampled-100 (uni100) değerlendirmesi; Drive zip'indeki son best checkpoint'ler, yeniden eğitim yok. Notebook Bölüm 8 ile aynı ayarlar.",
+  "tarih": "2026-10-06",
+  "donanim": "Mac, CPU (değerlendirme); modeller Colab T4'te eğitildi",
+  "komut": "PYTHONHASHSEED=0 .venv/bin/python -I sonuclar/sampled100_degerlendirme.py <dataset_dizini>/ <zip_acilmis_dizin> <cikti.json> 1234 42 2020",
+  "dogrulama": {
+    "42": "Colab sonucu (screenshots 20.55.33) ile 5 metrikte birebir aynı",
+    "2020": "ilkegitim.pdf Bölüm 8 sonucu ile 5 metrikte birebir aynı",
+    "1234": "ilk kez hesaplandı"
+  },
+  "seedler": {
+    "1234": {
+      "checkpoint": "drive-download-20261006T192724Z-1-001.zip içindeki seed_1234/SASRec-best.pth",
+      "device": "cpu",
+      "sampled_valid": {
+        "recall@10": 0.8197,
+        "mrr@10": 0.5445,
+        "ndcg@10": 0.6111,
+        "hit@10": 0.8197,
+        "precision@10": 0.082
+      },
+      "sampled_test": {
+        "recall@10": 0.7853,
+        "mrr@10": 0.5137,
+        "ndcg@10": 0.5791,
+        "hit@10": 0.7853,
+        "precision@10": 0.0785
+      }
+    },
+    "42": {
+      "checkpoint": "drive-download-20261006T192724Z-1-001.zip içindeki seed_42/SASRec-best.pth",
+      "device": "cpu",
+      "sampled_valid": {
+        "recall@10": 0.8166,
+        "mrr@10": 0.5426,
+        "ndcg@10": 0.6088,
+        "hit@10": 0.8166,
+        "precision@10": 0.0817
+      },
+      "sampled_test": {
+        "recall@10": 0.7829,
+        "mrr@10": 0.5099,
+        "ndcg@10": 0.5756,
+        "hit@10": 0.7829,
+        "precision@10": 0.0783
+      }
+    },
+    "2020": {
+      "checkpoint": "drive-download-20261006T192724Z-1-001.zip içindeki seed_2020/SASRec-best.pth",
+      "device": "cpu",
+      "sampled_valid": {
+        "recall@10": 0.8202,
+        "mrr@10": 0.5455,
+        "ndcg@10": 0.6117,
+        "hit@10": 0.8202,
+        "precision@10": 0.082
+      },
+      "sampled_test": {
+        "recall@10": 0.7858,
+        "mrr@10": 0.5137,
+        "ndcg@10": 0.5793,
+        "hit@10": 0.7858,
+        "precision@10": 0.0786
+      }
+    }
+  },
+  "ozet": {
+    "sampled_valid": {
+      "ndcg@10": {
+        "ort": 0.6105,
+        "std": 0.0015
+      },
+      "recall@10": {
+        "ort": 0.8188,
+        "std": 0.002
+      },
+      "mrr@10": {
+        "ort": 0.5442,
+        "std": 0.0015
+      },
+      "precision@10": {
+        "ort": 0.0819,
+        "std": 0.0002
+      }
+    },
+    "sampled_test": {
+      "ndcg@10": {
+        "ort": 0.578,
+        "std": 0.0021
+      },
+      "recall@10": {
+        "ort": 0.7847,
+        "std": 0.0016
+      },
+      "mrr@10": {
+        "ort": 0.5124,
+        "std": 0.0022
+      },
+      "precision@10": {
+        "ort": 0.0785,
+        "std": 0.0002
+      }
+    },
+    "std_tanimi": "ddof=1, n=3"
+  }
+}

@@ -1,0 +1,26 @@
+[kos] başlangıç 2026-10-13T11:33:46 satır       12
+[kos] 11:33:46 --run-id H02_P2-test_full_s42
+[kos]   rc=2
+[kos] 11:33:46 --run-id H02_P2-test_maskeli_s42
+[kos]   rc=2
+[kos] 11:33:46 --run-id H02_P2-test_pop100_s42
+[kos]   rc=0
+[kos] 11:58:35 --run-id H02_P2-test_uni100_s42
+[kos]   rc=0
+[kos] 12:23:28 --run-id H02_P2-test_full_s1234
+[kos]   rc=0
+[kos] 12:24:02 --run-id H02_P2-test_maskeli_s1234
+[kos]   rc=0
+[kos] 12:24:35 --run-id H02_P2-test_pop100_s1234
+[kos]   rc=0
+[kos] 12:49:27 --run-id H02_P2-test_uni100_s1234
+[kos]   rc=0
+[kos] 13:14:13 --run-id H02_P2-test_full_s2020
+[kos]   rc=0
+[kos] 13:14:47 --run-id H02_P2-test_maskeli_s2020
+[kos]   rc=0
+[kos] 13:15:20 --run-id H02_P2-test_pop100_s2020
+[kos]   rc=0
+[kos] 13:40:07 --run-id H02_P2-test_uni100_s2020
+[kos]   rc=0
+[kos] bitiş 2026-10-13T21:22:29

@@ -1,0 +1,64 @@
+{
+  "zaman_utc": "2026-10-09T09:14:44+00:00",
+  "seed": 1234,
+  "mod": "full",
+  "override": {
+    "dosya": "varyantlar/baseline_full_reeval/override.yaml",
+    "sha256": "4c124d9dc4cafd428ff85cbca24aea4afb168b2eb6817f40c5d62ec894e5745d",
+    "icerik": {
+      "eval_args": {
+        "split": {
+          "LS": "valid_and_test"
+        },
+        "order": "TO",
+        "group_by": "user",
+        "mode": {
+          "valid": "full",
+          "test": "full"
+        }
+      }
+    }
+  },
+  "checkpoint": {
+    "best_sha256": "2a973105d36641d54374d78542559abd5d5bf2f8438c06bf10bd029d090f5e82",
+    "last_sha256": "43a9c73511ec020d0c41e1bc9bc47ca45dcaf40d444f1ef57b517bbe92af26f3",
+    "en_iyi_epoch": 49,
+    "best_valid_score_ckpt": 0.144
+  },
+  "config_farki_yol_cihaz_haric": {},
+  "test_degerlendirmesi": "ÇAĞRILMADI (M4)",
+  "ornekleyici": null,
+  "negatif_tanisi": null,
+  "full_gecmis_maskesi": "YOK — RecBole 1.2.1 sıralı full ranking history_index=None (replikasyon-kapisi.md §5)",
+  "kullanici_bazli_kontrol": {
+    "ndcg@10": 0.1439521201818353,
+    "hit@10": 0.2720198675496689,
+    "mrr@10": 0.10517600914538001,
+    "max_abs_fark_recbole": 4.787981816467557e-05,
+    "top10_icinde_esit_skorlu": 0
+  },
+  "hedefpop_ceyrek_sinirlari_train_pop": [
+    275.75,
+    602.0,
+    1104.0
+  ],
+  "veri": {
+    "user_num": 6041,
+    "item_num": 3707,
+    "n_valid": 6040,
+    "veri_hazirlama_sn": 6.7
+  },
+  "ortam": {
+    "python": "3.9.6",
+    "torch": "2.8.0",
+    "recbole": "1.2.1",
+    "numpy": "1.26.4",
+    "platform": "macOS-26.6.2-arm64-arm-64bit",
+    "PYTHONHASHSEED": "0",
+    "deterministic": true
+  },
+  "sure": {
+    "toplam_sn": 8.9,
+    "valid_eval_sn": 1.39
+  }
+}

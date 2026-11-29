@@ -1,0 +1,11 @@
+[h03u] mod=pop100 seed=42 ckpt=rakip/checkpoints/seed_42/SASRec-best.pth sha256 eşleşme: True
+command line args [--ckpt rakip/checkpoints/seed_42/SASRec-best.pth --cfg rakip/checkpoints/seed_42/SASRec-last.pth --override varyantlar/H01_pop100/override.yaml --muhur sonuclar/muhurlu/MUHUR.json --seed 42 --out /private/tmp/claude-501/-Users-yagmurbetultugcu-Desktop-ostimtech-YZL516-YapayZeka-yzmakaleuretimskill/1e82fe5b-0c1a-44b4-b8a7-a7f7ee39d491/scratchpad/g1_sinama/metrics.json] will not be used in RecBole
+[h03u] config farkı (yol/cihaz hariç): ['eval_args', 'test_neg_sample_args', 'valid_neg_sample_args']
+
+
+
+
+
+
+[h03u] valid(pop100) {'recall@10': 0.7081, 'mrr@10': 0.408, 'ndcg@10': 0.4799, 'hit@10': 0.7081, 'precision@10': 0.0708}  (62.1s)
+[h03u] seed 42 pop100 L=50: NDCG@10 0.4799 HR@10 0.7081 MRR@10 0.4080 (kullanıcı-bazlı 0.479850, |fark|max 5.00e-05)

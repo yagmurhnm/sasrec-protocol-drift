@@ -1,0 +1,46 @@
+# 2026-10-14T20:03:13 $ /usr/bin/python3 '/content/drive/MyDrive/Colab Notebooks/yzl516_h04/ws/scripts/h04_egit.py' --ws '/content/drive/MyDrive/Colab Notebooks/yzl516_h04/ws' --model GRU4Rec --seed 42 --epochs 3 --ckpt-dir '/content/drive/MyDrive/Colab Notebooks/yzl516_h04/ws/ckpt/H04_gru4rec_onucus_s42' --out-dir '/content/drive/MyDrive/Colab Notebooks/yzl516_h04/ws/runs/H04_gru4rec_onucus_s42' --gpu-zorunlu --paralel 1
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1792008200.187894    3912 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+I0000 00:00:1792008200.252903    3912 cpu_feature_guard.cc:227] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.
+To enable the following instructions: AVX2 AVX512F AVX512_VNNI FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags.
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1792008202.677557    3912 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+I0000 00:00:1792008202.678311    3912 cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+command line args [--ws /content/drive/MyDrive/Colab Notebooks/yzl516_h04/ws --model GRU4Rec --seed 42 --epochs 3 --ckpt-dir /content/drive/MyDrive/Colab Notebooks/yzl516_h04/ws/ckpt/H04_gru4rec_onucus_s42 --out-dir /content/drive/MyDrive/Colab Notebooks/yzl516_h04/ws/runs/H04_gru4rec_onucus_s42 --gpu-zorunlu --paralel 1] will not be used in RecBole
+/usr/local/lib/python3.13/dist-packages/recbole/data/dataset/dataset.py:648: FutureWarning: A value is trying to be set on a copy of a DataFrame or Series through chained assignment using an inplace method.
+The behavior will change in pandas 3.0. This inplace method will never work because the intermediate object on which we are setting values always behaves as a copy.
+
+For example, when doing 'df[col].method(value, inplace=True)', try using 'df.method({col: value}, inplace=True)' or df[col] = df[col].method(value) instead, to perform the operation inplace on the original object.
+
+
+  feat[field].fillna(value=0, inplace=True)
+/usr/local/lib/python3.13/dist-packages/recbole/data/dataset/dataset.py:650: FutureWarning: A value is trying to be set on a copy of a DataFrame or Series through chained assignment using an inplace method.
+The behavior will change in pandas 3.0. This inplace method will never work because the intermediate object on which we are setting values always behaves as a copy.
+
+For example, when doing 'df[col].method(value, inplace=True)', try using 'df.method({col: value}, inplace=True)' or df[col] = df[col].method(value) instead, to perform the operation inplace on the original object.
+
+
+  feat[field].fillna(value=feat[field].mean(), inplace=True)
+14 Oct 20:03    INFO  [Training]: train_batch_size = [2048] train_neg_sample_args: [{'distribution': 'none', 'sample_num': 'none', 'alpha': 'none', 'dynamic': False, 'candidate_num': 0}]
+14 Oct 20:03    INFO  [Evaluation]: eval_batch_size = [4096] eval_args: [{'split': {'LS': 'valid_and_test'}, 'order': 'TO', 'group_by': 'user', 'mode': {'valid': 'full', 'test': 'full'}}]
+[h04] model=GRU4Rec L=50 | hedef {'train': 982089, 'valid': 6040, 'test': 6040} | sızıntı {'valid': 0.0, 'test': 0.0} | NVIDIA A100-SXM4-40GB | paralel 1
+[h04] param_sayisi 319,232 (beklenen 319,232: EŞİT)
+/usr/local/lib/python3.13/dist-packages/recbole/trainer/trainer.py:235: FutureWarning: `torch.cuda.amp.GradScaler(args...)` is deprecated. Please use `torch.amp.GradScaler('cuda', args...)` instead.
+  scaler = amp.GradScaler(enabled=self.enable_scaler)
+14 Oct 20:04    INFO  epoch 0 training [time: 11.55s, train loss: 3497.8297]
+14 Oct 20:04    INFO  epoch 0 evaluating [time: 0.13s, valid_score: 0.021200]
+14 Oct 20:04    INFO  valid result: 
+recall@10 : 0.0454    mrr@10 : 0.014    ndcg@10 : 0.0212    hit@10 : 0.0454    precision@10 : 0.0045
+[h04] epoch {"epoch": 0, "egitim_sn": 11.55, "kayip": 3497.8297, "paralel": 1, "valid_sn": 0.13, "valid_ndcg@10": 0.0212}
+14 Oct 20:04    INFO  epoch 1 training [time: 10.21s, train loss: 3212.7751]
+14 Oct 20:04    INFO  epoch 1 evaluating [time: 0.05s, valid_score: 0.049400]
+14 Oct 20:04    INFO  valid result: 
+recall@10 : 0.0998    mrr@10 : 0.0342    ndcg@10 : 0.0494    hit@10 : 0.0998    precision@10 : 0.01
+[h04] epoch {"epoch": 1, "egitim_sn": 10.21, "kayip": 3212.7751, "paralel": 1, "valid_sn": 0.05, "valid_ndcg@10": 0.0494}
+14 Oct 20:04    INFO  epoch 2 training [time: 9.98s, train loss: 3034.8479]
+14 Oct 20:04    INFO  epoch 2 evaluating [time: 0.05s, valid_score: 0.069400]
+14 Oct 20:04    INFO  valid result: 
+recall@10 : 0.1412    mrr@10 : 0.0477    ndcg@10 : 0.0694    hit@10 : 0.1412    precision@10 : 0.0141
+[h04] epoch {"epoch": 2, "egitim_sn": 9.98, "kayip": 3034.8479, "paralel": 1, "valid_sn": 0.05, "valid_ndcg@10": 0.0694}
+14 Oct 20:04    INFO  Loading model structure and parameters from /content/drive/MyDrive/Colab Notebooks/yzl516_h04/ws/ckpt/H04_gru4rec_onucus_s42/GRU4Rec-best.pth
+[h04] metrics {"val_recall@10": 0.1412, "val_mrr@10": 0.0477, "val_ndcg@10": 0.0694, "val_hit@10": 0.1412, "val_precision@10": 0.0141, "val_ndcg@10_kullanici_ort": 0.069387, "val_ornek_sayisi": 6040, "ornek_ndcg_resmi_farki": -1.3e-05, "alt_grup": {"val_ndcg@10_gecmis_51_200": 0.074448, "val_ndcg@10_gecmis_gt200": 0.044347, "val_ndcg@10_gecmis_le50": 0.083209, "n_gecmis_51_200": 2605, "n_gecmis_gt200": 1561, "n_gecmis_le50": 1874}, "uzunluk_tutarsiz": 0, "model": "GRU4Rec", "MAX_ITEM_LIST_LENGTH": 50, "embedding_size": 64, "hidden_size": 128, "num_layers": 1, "dropout_prob": 0.3, "loss_type": "CE", "model_hiper": {"embedding_size": 64, "hidden_size": 128, "num_layers": 1, "dropout_prob": 0.3, "loss_type": "CE"}, "en_iyi_epoch": 2, "toplam_epoch": 3, "epoch_sure_sn": 10.66, "epoch_egitim_sn": 10.58, "egitim_sure_sn": 32.0, "tepe_bellek_mb": 871, "cihaz": "NVIDIA A100-SXM4-40GB", "gpu_adi": "NVIDIA A100-SXM4-40GB", "torch_surum": "2.11.0+cu130", "cuda_surum": "13.0", "cudnn_surum": 92700, "paralel_kosum": 1, "tf32": false, "tf32_matmul": false, "tf32_cudnn": false, "amp": false, "param_sayisi": 319232, "param_beklenen": 319232, "param_esit": true, "devam_sayisi": 0, "sizinti_valid": 0.0, "sizinti_test": 0.0}

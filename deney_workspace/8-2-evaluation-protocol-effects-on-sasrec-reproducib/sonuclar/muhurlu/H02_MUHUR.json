@@ -1,0 +1,1213 @@
+{
+  "olusturma_utc": "2026-10-12T16:38:51+00:00",
+  "aciklama": "H02 içe aktarım mührü (Colab, kısmi). Kaynak zip kullanıcıdan; açılmış içerik ile yerel kopyalar bayt bayt karşılaştırıldı. Zip içindeki hiçbir şey çalıştırılmadı. Checkpoint (ckpt/) defterin paketleme hücresi gereği zip'te yok. Çakışmalar: runs/baseline_kisa_onucus_s{42,1234} (H03 aynı adı kullanıyor) ve runs/BILDIRIM.log -> colab/h02-sonuc/. runs/H02_P2_tam_s1234 KARANTİNA -> runs_kesik/H02_P2_tam_s1234_kesik4: koşum veri hazırlığında KeyboardInterrupt ile kesildi (.pid duruyor, metrics.json yok), ama .done kosum.py biçiminde değil (46 bayt, sure_sn/bitis/metrics_var yok) ve rc=0 + val_ndcg@10=0.1452 içeriyor; kapıya/leaderboard'a girmez.",
+  "kaynak_zip": {
+    "yol": "sonuclar/h02-sonuc.zip",
+    "sha256": "c17809f533fe607c5ccb3ee374b8d1dce9dc67a2a92fa9e1b2e75b7850f7ff7c",
+    "bayt": 2499728,
+    "girdi_sayisi": 94
+  },
+  "bayt_karsilastirma": "TAM",
+  "kart_onkayit": {
+    "yol": "sonuclar/muhurlu/H02_kart_onkayit.md",
+    "kaynak": "hipotezler/H02.md (Sonuç doldurulmadan önce)",
+    "sha256": "15f7226092eae5f1b614cb876a9ba7268d962c1ab1fd6f35cd6947f5239b54dc",
+    "mtime": "2026-10-09T11:55:25",
+    "mtime_utc": "2026-10-09T08:55:25+00:00"
+  },
+  "standart_disi_damgalar": {
+    "runs/H02_P2_tam_s1234/.done": {
+      "icerik": "{\"rc\": 0, \"metrics\": {\"val_ndcg@10\": 0.1452}}",
+      "yazilma_tahmini": "2026-10-09T19:24:04 (Colab saati; zip DOS mtime 09:24:04 + makine kayması 10 sa)",
+      "durum": "DESTEKSİZ: bu koşumun hiçbir log/metrics dosyası 0.1452 üretmiyor; s1234 en fazla epoch 0-9 eğitildi (kesik3, en iyi valid 0.1300 epoch 8)"
+    },
+    "runs/H02_P2_tam_s42/.done": {
+      "icerik": "{\"rc\": 0, \"metrics\": {\"val_ndcg@10\": 0.1466}}",
+      "yazilma_tahmini": "2026-10-09T19:23:46 (kosum.py damgası 19:08:35 üzerine yazılmış)",
+      "durum": "DEĞER TUTARLI (metrics.json, stdout [h02] metrics satırı ve BILDIRIM BİTTİ rc=0 sure=688.5s ile aynı), damga biçimi standart dışı: kosum.py durum -> metrics=YOK; leaderboard.py bu koşumu saymaz"
+    }
+  },
+  "dosyalar": {
+    "runs/BILDIRIM.log": {
+      "yerel": "colab/h02-sonuc/BILDIRIM.log",
+      "sha256": "08aba41c9e264aac00f408f02a86ffff31f18c38e989ce8cfc42472f8d2d0136",
+      "bayt": 2633
+    },
+    "runs/H02_P2_onucus_s1234/config.json": {
+      "yerel": "runs/H02_P2_onucus_s1234/config.json",
+      "sha256": "1bf5e93918ce94960deae6fc87354fa0a54dd0ab2986d505a283a50773b8fbf3",
+      "bayt": 1065
+    },
+    "runs/H02_P2_onucus_s1234/valid_per_sample.csv": {
+      "yerel": "runs/H02_P2_onucus_s1234/valid_per_sample.csv",
+      "sha256": "11877de3886d6c6333949b3bdc684c55abaed6c3e95a8fb8d6991afa4503d9fd",
+      "bayt": 2623506
+    },
+    "runs/H02_P2_onucus_s1234/h02_ayrinti.json": {
+      "yerel": "runs/H02_P2_onucus_s1234/h02_ayrinti.json",
+      "sha256": "ae186be05f09a15ba41fa71d65347aede28ff73349eb64e4f26b0b784d07834c",
+      "bayt": 1696
+    },
+    "runs/H02_P2_onucus_s1234/metrics.json": {
+      "yerel": "runs/H02_P2_onucus_s1234/metrics.json",
+      "sha256": "ba3bb4011ae23b56a6c45ea17197f146dfb700b5bb75ecc44c91184ce833c901",
+      "bayt": 553
+    },
+    "runs/H02_P2_onucus_s1234/stdout.log": {
+      "yerel": "runs/H02_P2_onucus_s1234/stdout.log",
+      "sha256": "a08fa0acd06c949fbbad7440c8f82cd55868345dd90b5331e7b2772f6c6c7a42",
+      "bayt": 5241
+    },
+    "runs/H02_P2_onucus_s1234/log/SASRec/SASRec-ml-1m-Oct-09-2026_10-20-25-b85162.log": {
+      "yerel": "runs/H02_P2_onucus_s1234/log/SASRec/SASRec-ml-1m-Oct-09-2026_10-20-25-b85162.log",
+      "sha256": "6b449cb20ffd31529fbf11a6c7d963edb98116d6562357c8a8b0351c70c97761",
+      "bayt": 1519
+    },
+    "runs/baseline_kisa_onucus_s1234/config.json": {
+      "yerel": "colab/h02-sonuc/runs/baseline_kisa_onucus_s1234/config.json",
+      "sha256": "4a2df60984d55dcdc7801a06203a5bc407db67a7596ae0d2683216054b84eb8d",
+      "bayt": 1093
+    },
+    "runs/baseline_kisa_onucus_s1234/h02_ayrinti.json": {
+      "yerel": "colab/h02-sonuc/runs/baseline_kisa_onucus_s1234/h02_ayrinti.json",
+      "sha256": "37e6b10b4ed5a01d4ecfcf0c3d3cfc24e99b82cf7647838364d1ed9f29e460cd",
+      "bayt": 1462
+    },
+    "runs/baseline_kisa_onucus_s1234/valid_per_sample.csv": {
+      "yerel": "colab/h02-sonuc/runs/baseline_kisa_onucus_s1234/valid_per_sample.csv",
+      "sha256": "1d5ca950c3f33cf3c2c92fc6491afbcbea1c469693ef0c45bfe189e7146f82fb",
+      "bayt": 165189
+    },
+    "runs/baseline_kisa_onucus_s1234/metrics.json": {
+      "yerel": "colab/h02-sonuc/runs/baseline_kisa_onucus_s1234/metrics.json",
+      "sha256": "0b2511e84e89a54cc58d000e6ac86771d8055adf9a4079a27baf3a9a2ff13536",
+      "bayt": 556
+    },
+    "runs/baseline_kisa_onucus_s1234/stdout.log": {
+      "yerel": "colab/h02-sonuc/runs/baseline_kisa_onucus_s1234/stdout.log",
+      "sha256": "9c1817c60ec6c099386512f4b537514b8df28aee42ee6a8dd6b2e8c54a644eed",
+      "bayt": 5281
+    },
+    "runs/baseline_kisa_onucus_s1234/log/SASRec/SASRec-ml-1m-Oct-09-2026_10-25-12-e12eb6.log": {
+      "yerel": "colab/h02-sonuc/runs/baseline_kisa_onucus_s1234/log/SASRec/SASRec-ml-1m-Oct-09-2026_10-25-12-e12eb6.log",
+      "sha256": "f2a09adb4e5f39e4456c59b54fb248fa2313b90d31ba2128233e398c2f39af0a",
+      "bayt": 1530
+    },
+    "runs/H02_P2_tam_s1234/config.json": {
+      "yerel": "runs_kesik/H02_P2_tam_s1234_kesik4/config.json",
+      "sha256": "0356ee2c70659107b366c0410945856e1e2b5eaca85011746803a6e40e372328",
+      "bayt": 1057
+    },
+    "runs/H02_P2_tam_s1234/stdout.log": {
+      "yerel": "runs_kesik/H02_P2_tam_s1234_kesik4/stdout.log",
+      "sha256": "151814fb7b0d09f63c06fc453a0984377db9ba080967361f9291d66ccda346bf",
+      "bayt": 3789
+    },
+    "runs/H02_P2_tam_s1234/log/SASRec/SASRec-ml-1m-Oct-09-2026_19-23-20-890b55.log": {
+      "yerel": "runs_kesik/H02_P2_tam_s1234_kesik4/log/SASRec/SASRec-ml-1m-Oct-09-2026_19-23-20-890b55.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bayt": 0
+    },
+    "runs/H02_P2_onucus_s42/config.json": {
+      "yerel": "runs/H02_P2_onucus_s42/config.json",
+      "sha256": "ccb2a431e1b736d2e5aeafefd746479eb2ca8415b74854b19d844f6d11af2513",
+      "bayt": 1055
+    },
+    "runs/H02_P2_onucus_s42/valid_per_sample.csv": {
+      "yerel": "runs/H02_P2_onucus_s42/valid_per_sample.csv",
+      "sha256": "3879e57fd19ad722dfe72e9a610b5291b837ae08cdb430ab4241eccaa9f73b99",
+      "bayt": 2626887
+    },
+    "runs/H02_P2_onucus_s42/h02_ayrinti.json": {
+      "yerel": "runs/H02_P2_onucus_s42/h02_ayrinti.json",
+      "sha256": "245c0f5b083ed50f145d648337566bd8fd72baa11e8abcf55e9b8934c2dcd179",
+      "bayt": 1692
+    },
+    "runs/H02_P2_onucus_s42/metrics.json": {
+      "yerel": "runs/H02_P2_onucus_s42/metrics.json",
+      "sha256": "caea86cf2a886fd4ab786516012533c66c4783b5430031ba1a7a4d15beaa34a3",
+      "bayt": 557
+    },
+    "runs/H02_P2_onucus_s42/stdout.log": {
+      "yerel": "runs/H02_P2_onucus_s42/stdout.log",
+      "sha256": "7a372c9fd6e75b219650cd4eb1d5c578e429917ae3862b84b6926877f3e053ae",
+      "bayt": 5233
+    },
+    "runs/H02_P2_onucus_s42/log/SASRec/SASRec-ml-1m-Oct-09-2026_10-10-13-995f40.log": {
+      "yerel": "runs/H02_P2_onucus_s42/log/SASRec/SASRec-ml-1m-Oct-09-2026_10-10-13-995f40.log",
+      "sha256": "58c5494761de35dc540141b45ca8d636947b28cac1d34ffe09c1afd27e41a984",
+      "bayt": 1519
+    },
+    "runs/H02_P2_tam_s42/config.json": {
+      "yerel": "runs/H02_P2_tam_s42/config.json",
+      "sha256": "73461a908926973a26a3cc944ed6d73a007ecd60a824c9fa3327d098eef8b5d3",
+      "bayt": 1047
+    },
+    "runs/H02_P2_tam_s42/h02_ayrinti.json": {
+      "yerel": "runs/H02_P2_tam_s42/h02_ayrinti.json",
+      "sha256": "80455870d0125f58b4d3e6c4788d6ca4c1f7267d91d2b73fd46217988b5e56c1",
+      "bayt": 15453
+    },
+    "runs/H02_P2_tam_s42/valid_per_sample.csv": {
+      "yerel": "runs/H02_P2_tam_s42/valid_per_sample.csv",
+      "sha256": "963b0ee1d432ac1d8b81f0e7c8776ae155efc4e4ed386d120d0421d7f6e2aa5e",
+      "bayt": 2661422
+    },
+    "runs/H02_P2_tam_s42/metrics.json": {
+      "yerel": "runs/H02_P2_tam_s42/metrics.json",
+      "sha256": "0a2ffdbd64d7933ddb52ca204163014784115940b445c9b5a7e3f9ad6229a958",
+      "bayt": 560
+    },
+    "runs/H02_P2_tam_s42/stdout.log": {
+      "yerel": "runs/H02_P2_tam_s42/stdout.log",
+      "sha256": "95f1dcf5fe4a34f391bda33b8f71fab86473073c088d0ae0dbd3e207cc4d8262",
+      "bayt": 7457
+    },
+    "runs/H02_P2_tam_s42/log/SASRec/SASRec-ml-1m-Oct-09-2026_18-57-19-80c573.log": {
+      "yerel": "runs/H02_P2_tam_s42/log/SASRec/SASRec-ml-1m-Oct-09-2026_18-57-19-80c573.log",
+      "sha256": "984c31f0488b47bb636b40636d4e07ce338fd3287099a0aae61f653eb2c23aa9",
+      "bayt": 3220
+    },
+    "runs/baseline_kisa_onucus_s42/config.json": {
+      "yerel": "colab/h02-sonuc/runs/baseline_kisa_onucus_s42/config.json",
+      "sha256": "9a48d940929347e1328b8401ed4293c5d88568b7c4d066c3310fceef87b68105",
+      "bayt": 1083
+    },
+    "runs/baseline_kisa_onucus_s42/valid_per_sample.csv": {
+      "yerel": "colab/h02-sonuc/runs/baseline_kisa_onucus_s42/valid_per_sample.csv",
+      "sha256": "192c4000c2ea6479948c7ba6204ca5b72197dc9c223d39aeb780e74a4bfbf997",
+      "bayt": 164716
+    },
+    "runs/baseline_kisa_onucus_s42/h02_ayrinti.json": {
+      "yerel": "colab/h02-sonuc/runs/baseline_kisa_onucus_s42/h02_ayrinti.json",
+      "sha256": "50beeefca11b7436262fc29b47a64e473d1a173ec4f77cbc235b31394471f049",
+      "bayt": 1459
+    },
+    "runs/baseline_kisa_onucus_s42/metrics.json": {
+      "yerel": "colab/h02-sonuc/runs/baseline_kisa_onucus_s42/metrics.json",
+      "sha256": "3f49773af13b8b09d2cf7cceb18b2077cd3dc48a711353b1f4022f26ce7ee55a",
+      "bayt": 554
+    },
+    "runs/baseline_kisa_onucus_s42/stdout.log": {
+      "yerel": "colab/h02-sonuc/runs/baseline_kisa_onucus_s42/stdout.log",
+      "sha256": "06e7f406ce3ce1aa64cc87a4bbe99b181400450116eda7abd067a3c168afb665",
+      "bayt": 5262
+    },
+    "runs/baseline_kisa_onucus_s42/log/SASRec/SASRec-ml-1m-Oct-09-2026_10-15-01-ed8f43.log": {
+      "yerel": "colab/h02-sonuc/runs/baseline_kisa_onucus_s42/log/SASRec/SASRec-ml-1m-Oct-09-2026_10-15-01-ed8f43.log",
+      "sha256": "687fe84c296c492f1564e8e5a3c020d590b77defca3d2cf74189ab3d40d1ae14",
+      "bayt": 1524
+    },
+    "runs/H02_P2_tam_s2020/config.json": {
+      "yerel": "runs/H02_P2_tam_s2020/config.json",
+      "sha256": "7dc096942870d31af727e5360ffdf56fb9e7a615cb7f21037d6e1b43f338e9ae",
+      "bayt": 1057
+    },
+    "runs/H02_P2_tam_s2020/stdout.log": {
+      "yerel": "runs/H02_P2_tam_s2020/stdout.log",
+      "sha256": "11c968251ef11f1c288c63da65fa52be3a6632ffd81beef28fe4f07cc06ee9e8",
+      "bayt": 10932
+    },
+    "runs/H02_P2_tam_s2020/valid_per_sample.csv": {
+      "yerel": "runs/H02_P2_tam_s2020/valid_per_sample.csv",
+      "sha256": "02de37242b6bc283272872fb04ba84bb8051d936d4b1e534f0dd1a029e6f7b17",
+      "bayt": 2663258
+    },
+    "runs/H02_P2_tam_s2020/h02_ayrinti.json": {
+      "yerel": "runs/H02_P2_tam_s2020/h02_ayrinti.json",
+      "sha256": "815fb38f767fe58306719a3200db2168cb8aba4de1555cf2a3b5d4a537fc0176",
+      "bayt": 21704
+    },
+    "runs/H02_P2_tam_s2020/metrics.json": {
+      "yerel": "runs/H02_P2_tam_s2020/metrics.json",
+      "sha256": "b8d4c34180f999f3ae75acad591f45470b446154b880d36bce1de00ff4c3474f",
+      "bayt": 573
+    },
+    "runs/H02_P2_tam_s2020/log/SASRec/SASRec-ml-1m-Oct-10-2026_13-19-02-966711.log": {
+      "yerel": "runs/H02_P2_tam_s2020/log/SASRec/SASRec-ml-1m-Oct-10-2026_13-19-02-966711.log",
+      "sha256": "fc971c86249e03296c235e0170ab2e57730335edc9fdaef0715f6eaf6f651d0b",
+      "bayt": 5507
+    },
+    "runs/H02_P2_onucus_s1234/.heartbeat": {
+      "yerel": "runs/H02_P2_onucus_s1234/.heartbeat",
+      "sha256": "301d69ad8b803c3248e35c243c7b9e7716056e035153310b82a77ef85a8fda01",
+      "bayt": 74
+    },
+    "runs/H02_P2_onucus_s1234/.done": {
+      "yerel": "runs/H02_P2_onucus_s1234/.done",
+      "sha256": "da5a881d5616d4442bca2ad3d06355efbffe4b3ec27eaa9f1f1e95027e4791c8",
+      "bayt": 702
+    },
+    "runs/baseline_kisa_onucus_s1234/.done": {
+      "yerel": "colab/h02-sonuc/runs/baseline_kisa_onucus_s1234/.done",
+      "sha256": "aa64a9e37696cbbc65be5abe8d01d74d5423eebcb65a2cccf42e38903db13f26",
+      "bayt": 705
+    },
+    "runs/baseline_kisa_onucus_s1234/.heartbeat": {
+      "yerel": "colab/h02-sonuc/runs/baseline_kisa_onucus_s1234/.heartbeat",
+      "sha256": "6e033efebbce8f9dcaa2f76f83b2b80617f4737f126237e2edef1a49eb501e41",
+      "bayt": 74
+    },
+    "runs/H02_P2_tam_s1234/.pid": {
+      "yerel": "runs_kesik/H02_P2_tam_s1234_kesik4/.pid",
+      "sha256": "5e6a68690ab43507b80c89c22f5d4f088ca87f7ee6617192a6c44944f2e4533f",
+      "bayt": 4
+    },
+    "runs/H02_P2_tam_s1234/.heartbeat": {
+      "yerel": "runs_kesik/H02_P2_tam_s1234_kesik4/.heartbeat",
+      "sha256": "735b404b1cea96725b02aa1033a246029b0090864ae272507f6303aa23edee90",
+      "bayt": 73
+    },
+    "runs/H02_P2_tam_s1234/.done": {
+      "yerel": "runs_kesik/H02_P2_tam_s1234_kesik4/.done",
+      "sha256": "3c067e03c5d12ebaf702f3c5c48832d269d6d326bcfc558b643d20053358b974",
+      "bayt": 46
+    },
+    "runs/H02_P2_onucus_s42/.done": {
+      "yerel": "runs/H02_P2_onucus_s42/.done",
+      "sha256": "5f6ed15640a28d8396d1900ae117f7da4fa112aeb64311dec92a8a776665d68a",
+      "bayt": 706
+    },
+    "runs/H02_P2_onucus_s42/.heartbeat": {
+      "yerel": "runs/H02_P2_onucus_s42/.heartbeat",
+      "sha256": "2adf1e9a815acc9c47a134e9a73d2a93f270b766e35eccf615322dc45ded7424",
+      "bayt": 74
+    },
+    "runs/H02_P2_tam_s42/.heartbeat": {
+      "yerel": "runs/H02_P2_tam_s42/.heartbeat",
+      "sha256": "b5dc15a7c82489014a506383bd1e68def1dfc7c96503692a5199e1ec02c23fdc",
+      "bayt": 74
+    },
+    "runs/H02_P2_tam_s42/.done": {
+      "yerel": "runs/H02_P2_tam_s42/.done",
+      "sha256": "736fe0a8225eacb51e5e1ee2107dff1f19e6a20b9b698fada66988857061045c",
+      "bayt": 46
+    },
+    "runs/baseline_kisa_onucus_s42/.done": {
+      "yerel": "colab/h02-sonuc/runs/baseline_kisa_onucus_s42/.done",
+      "sha256": "59ebe294cdfb7a67909a56b81c031b50bd68f88f849e4bbfc356b693f3d21254",
+      "bayt": 703
+    },
+    "runs/baseline_kisa_onucus_s42/.heartbeat": {
+      "yerel": "colab/h02-sonuc/runs/baseline_kisa_onucus_s42/.heartbeat",
+      "sha256": "8784631dc2c58b357a74a939bee05c22aa543cc1ec788566a86a06ec7e4161bb",
+      "bayt": 74
+    },
+    "runs/H02_P2_tam_s2020/.heartbeat": {
+      "yerel": "runs/H02_P2_tam_s2020/.heartbeat",
+      "sha256": "d513b897f37bc39c74f5e0ae92b0b986f650f5f9c7096e608fe0415cbc2b3e69",
+      "bayt": 75
+    },
+    "runs/H02_P2_tam_s2020/.done": {
+      "yerel": "runs/H02_P2_tam_s2020/.done",
+      "sha256": "5afc79d349b32cd7ac0dc1b43228a2ba85fec404217a2663896bd80a4133f687",
+      "bayt": 722
+    },
+    "runs_kesik/H02_P2_tam_s2020_kesik3/stdout.log": {
+      "yerel": "runs_kesik/H02_P2_tam_s2020_kesik3/stdout.log",
+      "sha256": "0e2f97ae66cd6714958ff830b0baa57ce3ca500eff9ef8fb66ec3d23ba8589ab",
+      "bayt": 3789
+    },
+    "runs_kesik/H02_P2_tam_s2020_kesik3/config.json": {
+      "yerel": "runs_kesik/H02_P2_tam_s2020_kesik3/config.json",
+      "sha256": "0967f67644abdb32aceaa05fffc3afc8d65d52da80947ea4ce1f9ddb300edd5d",
+      "bayt": 1057
+    },
+    "runs_kesik/H02_P2_tam_s2020_kesik3/log/SASRec/SASRec-ml-1m-Oct-09-2026_19-23-51-966711.log": {
+      "yerel": "runs_kesik/H02_P2_tam_s2020_kesik3/log/SASRec/SASRec-ml-1m-Oct-09-2026_19-23-51-966711.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bayt": 0
+    },
+    "runs_kesik/H02_P2_tam_s1234_kesik3/config.json": {
+      "yerel": "runs_kesik/H02_P2_tam_s1234_kesik3/config.json",
+      "sha256": "625dfc50c1ad3ce4cf7ac35d12af656ea9cbe979ccf8427af08c15fd2aac1071",
+      "bayt": 1057
+    },
+    "runs_kesik/H02_P2_tam_s1234_kesik3/stdout.log": {
+      "yerel": "runs_kesik/H02_P2_tam_s1234_kesik3/stdout.log",
+      "sha256": "188ec15c9290c6c3c670adfa3f98f854a5e0440244537ac2d8ae31879d6e3953",
+      "bayt": 9463
+    },
+    "runs_kesik/H02_P2_tam_s1234_kesik3/log/SASRec/SASRec-ml-1m-Oct-09-2026_19-08-45-890b55.log": {
+      "yerel": "runs_kesik/H02_P2_tam_s1234_kesik3/log/SASRec/SASRec-ml-1m-Oct-09-2026_19-08-45-890b55.log",
+      "sha256": "a342da92f36295b90ecdc71d58a15784486ba8b60283701fb7f83a7ee3a528e4",
+      "bayt": 3592
+    },
+    "runs_kesik/H02_P2_tam_s42_kesik1/config.json": {
+      "yerel": "runs_kesik/H02_P2_tam_s42_kesik1/config.json",
+      "sha256": "fa3333418f2972c86c57bb5647b6f18fe9060b949d8d08be0e3ec5bebd431bba",
+      "bayt": 1047
+    },
+    "runs_kesik/H02_P2_tam_s42_kesik1/stdout.log": {
+      "yerel": "runs_kesik/H02_P2_tam_s42_kesik1/stdout.log",
+      "sha256": "40647bd464c5d2be344e7e8f45924437c6c04da976407b42d7b1a509c890e68c",
+      "bayt": 43501
+    },
+    "runs_kesik/H02_P2_tam_s42_kesik1/log/SASRec/SASRec-ml-1m-Oct-09-2026_10-30-35-80c573.log": {
+      "yerel": "runs_kesik/H02_P2_tam_s42_kesik1/log/SASRec/SASRec-ml-1m-Oct-09-2026_10-30-35-80c573.log",
+      "sha256": "5df9318041f1fc263e573bc7ca35208c469d6730ffd62a235021a7a86f997323",
+      "bayt": 31325
+    },
+    "runs_kesik/H02_P2_tam_s2020_kesik4/config.json": {
+      "yerel": "runs_kesik/H02_P2_tam_s2020_kesik4/config.json",
+      "sha256": "f0ea1c7bc66ee9423e4f505c3d056056bf12bf5227cc4f995f5ae439046e483a",
+      "bayt": 1057
+    },
+    "runs_kesik/H02_P2_tam_s2020_kesik4/stdout.log": {
+      "yerel": "runs_kesik/H02_P2_tam_s2020_kesik4/stdout.log",
+      "sha256": "3cf47afc36db10328947767b36f49818bc0c8eab559b4c2966ffd7224948f9cd",
+      "bayt": 34031
+    },
+    "runs_kesik/H02_P2_tam_s2020_kesik4/log/SASRec/SASRec-ml-1m-Oct-09-2026_19-24-13-966711.log": {
+      "yerel": "runs_kesik/H02_P2_tam_s2020_kesik4/log/SASRec/SASRec-ml-1m-Oct-09-2026_19-24-13-966711.log",
+      "sha256": "19382927bba4523cf0c4d5a064a8b0b0d776cded80262b463ee9901c726d36e0",
+      "bayt": 24877
+    },
+    "runs_kesik/H02_P2_tam_s2020_kesik5/config.json": {
+      "yerel": "runs_kesik/H02_P2_tam_s2020_kesik5/config.json",
+      "sha256": "efd921ea29bed52e1c6f5a9f6c8df9f700ddd50e9052ab12346d3ea9bc02b92e",
+      "bayt": 1057
+    },
+    "runs_kesik/H02_P2_tam_s2020_kesik5/stdout.log": {
+      "yerel": "runs_kesik/H02_P2_tam_s2020_kesik5/stdout.log",
+      "sha256": "67d79ba655b8a028c96ac454fd468603da425647b296778383cfaa967284629f",
+      "bayt": 22312
+    },
+    "runs_kesik/H02_P2_tam_s2020_kesik5/log/SASRec/SASRec-ml-1m-Oct-10-2026_12-33-53-966711.log": {
+      "yerel": "runs_kesik/H02_P2_tam_s2020_kesik5/log/SASRec/SASRec-ml-1m-Oct-10-2026_12-33-53-966711.log",
+      "sha256": "c7629d4cb8759ee1ba3634a3d9bff03cd5a6c657319d9aac74d07f28897579bc",
+      "bayt": 11382
+    },
+    "runs_kesik/H02_P2_tam_s2020_kesik6/config.json": {
+      "yerel": "runs_kesik/H02_P2_tam_s2020_kesik6/config.json",
+      "sha256": "76ef30dd27994f2c0789964c1a11b2f6e89227d0e9217fa73191422b405d03f8",
+      "bayt": 1057
+    },
+    "runs_kesik/H02_P2_tam_s2020_kesik6/stdout.log": {
+      "yerel": "runs_kesik/H02_P2_tam_s2020_kesik6/stdout.log",
+      "sha256": "e9bdbfa6648d2a0c41e76401f75fb02c526be0141e34168dd74b1479d48e55f9",
+      "bayt": 15525
+    },
+    "runs_kesik/H02_P2_tam_s2020_kesik6/log/SASRec/SASRec-ml-1m-Oct-10-2026_13-00-40-966711.log": {
+      "yerel": "runs_kesik/H02_P2_tam_s2020_kesik6/log/SASRec/SASRec-ml-1m-Oct-10-2026_13-00-40-966711.log",
+      "sha256": "45f6e8b31ecc07de5a0fabac322fb2a948d94257b6a6d4bc1bcb8e635170ab8b",
+      "bayt": 7855
+    },
+    "runs_kesik/H02_P2_tam_s42_kesik2/.done": {
+      "yerel": "runs_kesik/H02_P2_tam_s42_kesik2/.done",
+      "sha256": "030c956b26162be6fb5752618eea1671c8d58e1bd9146110fb1a061c36d3f375",
+      "bayt": 129
+    },
+    "runs_kesik/H02_P2_tam_s1234_kesik2/.done": {
+      "yerel": "runs_kesik/H02_P2_tam_s1234_kesik2/.done",
+      "sha256": "abf6ecb7ce159628665b426077af71669575876e61ff1d0e3914000495532e09",
+      "bayt": 129
+    },
+    "runs_kesik/H02_P2_tam_s2020_kesik3/.pid": {
+      "yerel": "runs_kesik/H02_P2_tam_s2020_kesik3/.pid",
+      "sha256": "f2bf58e54f66ce38a5bb17261c4ceaaa9e5e41b9f0880fa670d2b14c20563768",
+      "bayt": 4
+    },
+    "runs_kesik/H02_P2_tam_s2020_kesik3/.heartbeat": {
+      "yerel": "runs_kesik/H02_P2_tam_s2020_kesik3/.heartbeat",
+      "sha256": "c46f5e84d865f2edd194ea33c2a34a9e9f63d7d2a448fe196fad4e3a96e8ca91",
+      "bayt": 73
+    },
+    "runs_kesik/H02_P2_tam_s2020_kesik2/.done": {
+      "yerel": "runs_kesik/H02_P2_tam_s2020_kesik2/.done",
+      "sha256": "cbcb7822ce9315d9a74f44b9af7821ad85908344cc8aa1f9900f5f19ec1d8b39",
+      "bayt": 129
+    },
+    "runs_kesik/H02_P2_tam_s42_kesik3/.done": {
+      "yerel": "runs_kesik/H02_P2_tam_s42_kesik3/.done",
+      "sha256": "c5f76fd04c03e7628e6a993588b672f2efe062af9853882fd6c1ad1a5aabfaaa",
+      "bayt": 129
+    },
+    "runs_kesik/H02_P2_tam_s2020_kesik1/.done": {
+      "yerel": "runs_kesik/H02_P2_tam_s2020_kesik1/.done",
+      "sha256": "59d5650ac353cfce62d2b70ab00ca4c262751a352d4157c6b07c9a6520fa7c07",
+      "bayt": 129
+    },
+    "runs_kesik/H02_P2_tam_s1234_kesik3/.pid": {
+      "yerel": "runs_kesik/H02_P2_tam_s1234_kesik3/.pid",
+      "sha256": "dcbff8f66de95d7c6148b3fbb3a9934d226ffb6dfd405c8394ae5454dc87d348",
+      "bayt": 4
+    },
+    "runs_kesik/H02_P2_tam_s1234_kesik3/.heartbeat": {
+      "yerel": "runs_kesik/H02_P2_tam_s1234_kesik3/.heartbeat",
+      "sha256": "0b044143e9639682de43600db808aa4417f7148c05548ceb17db78c55990a173",
+      "bayt": 74
+    },
+    "runs_kesik/H02_P2_tam_s1234_kesik1/.done": {
+      "yerel": "runs_kesik/H02_P2_tam_s1234_kesik1/.done",
+      "sha256": "e67f04cd5952dacb5e2e05cb5ba0c436ef2ab29ac3352eca729869452b4e668a",
+      "bayt": 129
+    },
+    "runs_kesik/H02_P2_tam_s42_kesik1/.pid": {
+      "yerel": "runs_kesik/H02_P2_tam_s42_kesik1/.pid",
+      "sha256": "659a82509c1304698010cc9cf059bb126f954f427e4a26af52cea051cd2eb850",
+      "bayt": 4
+    },
+    "runs_kesik/H02_P2_tam_s42_kesik1/.heartbeat": {
+      "yerel": "runs_kesik/H02_P2_tam_s42_kesik1/.heartbeat",
+      "sha256": "aba4c80a4fa7bd1784f4236d4109f6eb54830ecafd2e978b44dd78268302ad5c",
+      "bayt": 76
+    },
+    "runs_kesik/H02_P2_tam_s2020_kesik4/.pid": {
+      "yerel": "runs_kesik/H02_P2_tam_s2020_kesik4/.pid",
+      "sha256": "b35b291416984646240a337c00fc176246e4e7c02c2c0e6a7a28ab4f34b50f1d",
+      "bayt": 4
+    },
+    "runs_kesik/H02_P2_tam_s2020_kesik4/.heartbeat": {
+      "yerel": "runs_kesik/H02_P2_tam_s2020_kesik4/.heartbeat",
+      "sha256": "9e907e830cabed98449ce2cfbfd26da248648b7117a242650df9c095114fc2a4",
+      "bayt": 76
+    },
+    "runs_kesik/H02_P2_tam_s2020_kesik5/.pid": {
+      "yerel": "runs_kesik/H02_P2_tam_s2020_kesik5/.pid",
+      "sha256": "e441e53b58eb1adde9018e3e4359a417857cb3c9d0054de37af5a98b19099006",
+      "bayt": 5
+    },
+    "runs_kesik/H02_P2_tam_s2020_kesik5/.heartbeat": {
+      "yerel": "runs_kesik/H02_P2_tam_s2020_kesik5/.heartbeat",
+      "sha256": "e042080515779bc0d908aac547ec6eeeb45090c5d96450facf97bbf6744b8a9d",
+      "bayt": 76
+    },
+    "runs_kesik/H02_P2_tam_s2020_kesik6/.pid": {
+      "yerel": "runs_kesik/H02_P2_tam_s2020_kesik6/.pid",
+      "sha256": "a83765ada5ce2b941e05505c791d43904e25596b86ccb6446cbc13d069652ee8",
+      "bayt": 5
+    },
+    "runs_kesik/H02_P2_tam_s2020_kesik6/.heartbeat": {
+      "yerel": "runs_kesik/H02_P2_tam_s2020_kesik6/.heartbeat",
+      "sha256": "d96fdb515d09ed5a3cfedb9099c4ce5e3259425e68d9aa63b17a68c000123d08",
+      "bayt": 76
+    },
+    "sonuclar/beklenti-h02-p2-split-asama3.md": {
+      "yerel": "sonuclar/beklenti-h02-p2-split-asama3.colab.md",
+      "sha256": "f5f81b1e3378e9ff88ddd2738eb94cb3d9c4ffca1e54d9b2929f45938b2efba3",
+      "bayt": 1161
+    },
+    "sonuclar/beklenti-h02-p2-split-asama2.md": {
+      "yerel": "sonuclar/beklenti-h02-p2-split-asama2.colab.md",
+      "sha256": "d86d74c6b988efee3f3a9496c22e19dccbd8b6b6822142096524bd4d16be84cb",
+      "bayt": 1492
+    },
+    "env/requirements-colab-h02.lock": {
+      "yerel": "sonuclar/requirements-colab-h02.lock",
+      "sha256": "332b26227f2af5630d0479a0ff49c73dba660954b2ff2521f42d8aedb37a9c0b",
+      "bayt": 14306
+    }
+  },
+  "v2": {
+    "olusturma_utc": "2026-10-12T20:49:39+00:00",
+    "kaynak_zip": {
+      "yol": "sonuclar/h02-sonuc-ver2.zip",
+      "sha256": "0d8fce2d73780904c45e3ae31dcf184107051f4455eb8c0e89e0d86f2fc111fe",
+      "bayt": 3086523,
+      "girdi_sayisi": 96
+    },
+    "acilim": "koordinatör scratchpad/h02v2 ve bağımsız scratchpad/h02v2_kendi açılımı; diff -r aynı. İçerik çalıştırılmadı.",
+    "bayt_karsilastirma": "TAM",
+    "ozet": {
+      "v1_ile_ayni": 77,
+      "yeni_veya_degisen": 19,
+      "v1_de_olup_v2_de_olmayan": [
+        "runs/H02_P2_tam_s1234/.pid",
+        "runs/H02_P2_tam_s1234/log/SASRec/SASRec-ml-1m-Oct-09-2026_19-23-20-890b55.log",
+        "runs/H02_P2_tam_s2020/log/SASRec/SASRec-ml-1m-Oct-10-2026_13-19-02-966711.log"
+      ]
+    },
+    "yorum": "runs/H02_P2_tam_s1234 yeni kosum.py damgalı koşum (rc=0, 2026-10-12T18:13:34) -> runs/. Ilk turdaki sahte damgalı klasör Drive'da silinmiş (v2'de yok; defter taşısaydı runs_kesik/..._kesik4 olarak gelirdi); yerel karantina runs_kesik/H02_P2_tam_s1234_kesik4 aynen kalıyor. runs/H02_P2_tam_s2020 v2'de checkpoint'ten yalnız değerlendirme (3 kez, son damga 18:21:28; valid_per_sample.csv v1 ile bayt bayt aynı) -> v1 eğitim oturumu runs/'ta kalır, v2 colab/h02-sonuc-v2/runs/H02_P2_tam_s2020_yeniden_degerlendirme. s1234 için yeni kesik oturum yok (kesik1-3 v1 ile ayni).",
+    "s42_yeniden_damga": {
+      "yol": "runs/H02_P2_tam_s42/.done.yeniden",
+      "sha256": "77555fed6d2d718e4bfba73d27e5eed301360a6db239d67c644dff30d68bab77",
+      "elle_yazilmis_kopya": "runs/H02_P2_tam_s42/.done.elle_yazilmis",
+      "ozgun_.done": "yerinde, değişmedi",
+      "durum": "KULLANICI ONAYI BEKLİYOR (.done yerine geçmesi)"
+    },
+    "kart_onkayit_kontrol": {
+      "sha256": "15f7226092eae5f1b614cb876a9ba7268d962c1ab1fd6f35cd6947f5239b54dc",
+      "not": "v1 mührüyle aynı olmalı"
+    },
+    "dosyalar": {
+      "runs/BILDIRIM.log": {
+        "yerel": "colab/h02-sonuc-v2/BILDIRIM.log",
+        "sha256": "de1e5584774221726b3765f7d460327b622108e1d1e852e5a2a9e1e83d103ba3",
+        "bayt": 3759,
+        "durum": "v2 yeni/degisen"
+      },
+      "runs/H02_P2_onucus_s1234/config.json": {
+        "yerel": "runs/H02_P2_onucus_s1234/config.json",
+        "sha256": "1bf5e93918ce94960deae6fc87354fa0a54dd0ab2986d505a283a50773b8fbf3",
+        "bayt": 1065,
+        "durum": "v1 ile ayni (zaten ice aktarildi)"
+      },
+      "runs/H02_P2_onucus_s1234/valid_per_sample.csv": {
+        "yerel": "runs/H02_P2_onucus_s1234/valid_per_sample.csv",
+        "sha256": "11877de3886d6c6333949b3bdc684c55abaed6c3e95a8fb8d6991afa4503d9fd",
+        "bayt": 2623506,
+        "durum": "v1 ile ayni (zaten ice aktarildi)"
+      },
+      "runs/H02_P2_onucus_s1234/h02_ayrinti.json": {
+        "yerel": "runs/H02_P2_onucus_s1234/h02_ayrinti.json",
+        "sha256": "ae186be05f09a15ba41fa71d65347aede28ff73349eb64e4f26b0b784d07834c",
+        "bayt": 1696,
+        "durum": "v1 ile ayni (zaten ice aktarildi)"
+      },
+      "runs/H02_P2_onucus_s1234/metrics.json": {
+        "yerel": "runs/H02_P2_onucus_s1234/metrics.json",
+        "sha256": "ba3bb4011ae23b56a6c45ea17197f146dfb700b5bb75ecc44c91184ce833c901",
+        "bayt": 553,
+        "durum": "v1 ile ayni (zaten ice aktarildi)"
+      },
+      "runs/H02_P2_onucus_s1234/stdout.log": {
+        "yerel": "runs/H02_P2_onucus_s1234/stdout.log",
+        "sha256": "a08fa0acd06c949fbbad7440c8f82cd55868345dd90b5331e7b2772f6c6c7a42",
+        "bayt": 5241,
+        "durum": "v1 ile ayni (zaten ice aktarildi)"
+      },
+      "runs/H02_P2_onucus_s1234/log/SASRec/SASRec-ml-1m-Oct-09-2026_10-20-25-b85162.log": {
+        "yerel": "runs/H02_P2_onucus_s1234/log/SASRec/SASRec-ml-1m-Oct-09-2026_10-20-25-b85162.log",
+        "sha256": "6b449cb20ffd31529fbf11a6c7d963edb98116d6562357c8a8b0351c70c97761",
+        "bayt": 1519,
+        "durum": "v1 ile ayni (zaten ice aktarildi)"
+      },
+      "runs/baseline_kisa_onucus_s1234/config.json": {
+        "yerel": "colab/h02-sonuc/runs/baseline_kisa_onucus_s1234/config.json",
+        "sha256": "4a2df60984d55dcdc7801a06203a5bc407db67a7596ae0d2683216054b84eb8d",
+        "bayt": 1093,
+        "durum": "v1 ile ayni (zaten ice aktarildi)"
+      },
+      "runs/baseline_kisa_onucus_s1234/h02_ayrinti.json": {
+        "yerel": "colab/h02-sonuc/runs/baseline_kisa_onucus_s1234/h02_ayrinti.json",
+        "sha256": "37e6b10b4ed5a01d4ecfcf0c3d3cfc24e99b82cf7647838364d1ed9f29e460cd",
+        "bayt": 1462,
+        "durum": "v1 ile ayni (zaten ice aktarildi)"
+      },
+      "runs/baseline_kisa_onucus_s1234/valid_per_sample.csv": {
+        "yerel": "colab/h02-sonuc/runs/baseline_kisa_onucus_s1234/valid_per_sample.csv",
+        "sha256": "1d5ca950c3f33cf3c2c92fc6491afbcbea1c469693ef0c45bfe189e7146f82fb",
+        "bayt": 165189,
+        "durum": "v1 ile ayni (zaten ice aktarildi)"
+      },
+      "runs/baseline_kisa_onucus_s1234/metrics.json": {
+        "yerel": "colab/h02-sonuc/runs/baseline_kisa_onucus_s1234/metrics.json",
+        "sha256": "0b2511e84e89a54cc58d000e6ac86771d8055adf9a4079a27baf3a9a2ff13536",
+        "bayt": 556,
+        "durum": "v1 ile ayni (zaten ice aktarildi)"
+      },
+      "runs/baseline_kisa_onucus_s1234/stdout.log": {
+        "yerel": "colab/h02-sonuc/runs/baseline_kisa_onucus_s1234/stdout.log",
+        "sha256": "9c1817c60ec6c099386512f4b537514b8df28aee42ee6a8dd6b2e8c54a644eed",
+        "bayt": 5281,
+        "durum": "v1 ile ayni (zaten ice aktarildi)"
+      },
+      "runs/baseline_kisa_onucus_s1234/log/SASRec/SASRec-ml-1m-Oct-09-2026_10-25-12-e12eb6.log": {
+        "yerel": "colab/h02-sonuc/runs/baseline_kisa_onucus_s1234/log/SASRec/SASRec-ml-1m-Oct-09-2026_10-25-12-e12eb6.log",
+        "sha256": "f2a09adb4e5f39e4456c59b54fb248fa2313b90d31ba2128233e398c2f39af0a",
+        "bayt": 1530,
+        "durum": "v1 ile ayni (zaten ice aktarildi)"
+      },
+      "runs/H02_P2_onucus_s42/config.json": {
+        "yerel": "runs/H02_P2_onucus_s42/config.json",
+        "sha256": "ccb2a431e1b736d2e5aeafefd746479eb2ca8415b74854b19d844f6d11af2513",
+        "bayt": 1055,
+        "durum": "v1 ile ayni (zaten ice aktarildi)"
+      },
+      "runs/H02_P2_onucus_s42/valid_per_sample.csv": {
+        "yerel": "runs/H02_P2_onucus_s42/valid_per_sample.csv",
+        "sha256": "3879e57fd19ad722dfe72e9a610b5291b837ae08cdb430ab4241eccaa9f73b99",
+        "bayt": 2626887,
+        "durum": "v1 ile ayni (zaten ice aktarildi)"
+      },
+      "runs/H02_P2_onucus_s42/h02_ayrinti.json": {
+        "yerel": "runs/H02_P2_onucus_s42/h02_ayrinti.json",
+        "sha256": "245c0f5b083ed50f145d648337566bd8fd72baa11e8abcf55e9b8934c2dcd179",
+        "bayt": 1692,
+        "durum": "v1 ile ayni (zaten ice aktarildi)"
+      },
+      "runs/H02_P2_onucus_s42/metrics.json": {
+        "yerel": "runs/H02_P2_onucus_s42/metrics.json",
+        "sha256": "caea86cf2a886fd4ab786516012533c66c4783b5430031ba1a7a4d15beaa34a3",
+        "bayt": 557,
+        "durum": "v1 ile ayni (zaten ice aktarildi)"
+      },
+      "runs/H02_P2_onucus_s42/stdout.log": {
+        "yerel": "runs/H02_P2_onucus_s42/stdout.log",
+        "sha256": "7a372c9fd6e75b219650cd4eb1d5c578e429917ae3862b84b6926877f3e053ae",
+        "bayt": 5233,
+        "durum": "v1 ile ayni (zaten ice aktarildi)"
+      },
+      "runs/H02_P2_onucus_s42/log/SASRec/SASRec-ml-1m-Oct-09-2026_10-10-13-995f40.log": {
+        "yerel": "runs/H02_P2_onucus_s42/log/SASRec/SASRec-ml-1m-Oct-09-2026_10-10-13-995f40.log",
+        "sha256": "58c5494761de35dc540141b45ca8d636947b28cac1d34ffe09c1afd27e41a984",
+        "bayt": 1519,
+        "durum": "v1 ile ayni (zaten ice aktarildi)"
+      },
+      "runs/H02_P2_tam_s42/config.json": {
+        "yerel": "runs/H02_P2_tam_s42/config.json",
+        "sha256": "73461a908926973a26a3cc944ed6d73a007ecd60a824c9fa3327d098eef8b5d3",
+        "bayt": 1047,
+        "durum": "v1 ile ayni (zaten ice aktarildi)"
+      },
+      "runs/H02_P2_tam_s42/h02_ayrinti.json": {
+        "yerel": "runs/H02_P2_tam_s42/h02_ayrinti.json",
+        "sha256": "80455870d0125f58b4d3e6c4788d6ca4c1f7267d91d2b73fd46217988b5e56c1",
+        "bayt": 15453,
+        "durum": "v1 ile ayni (zaten ice aktarildi)"
+      },
+      "runs/H02_P2_tam_s42/valid_per_sample.csv": {
+        "yerel": "runs/H02_P2_tam_s42/valid_per_sample.csv",
+        "sha256": "963b0ee1d432ac1d8b81f0e7c8776ae155efc4e4ed386d120d0421d7f6e2aa5e",
+        "bayt": 2661422,
+        "durum": "v1 ile ayni (zaten ice aktarildi)"
+      },
+      "runs/H02_P2_tam_s42/metrics.json": {
+        "yerel": "runs/H02_P2_tam_s42/metrics.json",
+        "sha256": "0a2ffdbd64d7933ddb52ca204163014784115940b445c9b5a7e3f9ad6229a958",
+        "bayt": 560,
+        "durum": "v1 ile ayni (zaten ice aktarildi)"
+      },
+      "runs/H02_P2_tam_s42/stdout.log": {
+        "yerel": "runs/H02_P2_tam_s42/stdout.log",
+        "sha256": "95f1dcf5fe4a34f391bda33b8f71fab86473073c088d0ae0dbd3e207cc4d8262",
+        "bayt": 7457,
+        "durum": "v1 ile ayni (zaten ice aktarildi)"
+      },
+      "runs/H02_P2_tam_s42/log/SASRec/SASRec-ml-1m-Oct-09-2026_18-57-19-80c573.log": {
+        "yerel": "runs/H02_P2_tam_s42/log/SASRec/SASRec-ml-1m-Oct-09-2026_18-57-19-80c573.log",
+        "sha256": "984c31f0488b47bb636b40636d4e07ce338fd3287099a0aae61f653eb2c23aa9",
+        "bayt": 3220,
+        "durum": "v1 ile ayni (zaten ice aktarildi)"
+      },
+      "runs/baseline_kisa_onucus_s42/config.json": {
+        "yerel": "colab/h02-sonuc/runs/baseline_kisa_onucus_s42/config.json",
+        "sha256": "9a48d940929347e1328b8401ed4293c5d88568b7c4d066c3310fceef87b68105",
+        "bayt": 1083,
+        "durum": "v1 ile ayni (zaten ice aktarildi)"
+      },
+      "runs/baseline_kisa_onucus_s42/valid_per_sample.csv": {
+        "yerel": "colab/h02-sonuc/runs/baseline_kisa_onucus_s42/valid_per_sample.csv",
+        "sha256": "192c4000c2ea6479948c7ba6204ca5b72197dc9c223d39aeb780e74a4bfbf997",
+        "bayt": 164716,
+        "durum": "v1 ile ayni (zaten ice aktarildi)"
+      },
+      "runs/baseline_kisa_onucus_s42/h02_ayrinti.json": {
+        "yerel": "colab/h02-sonuc/runs/baseline_kisa_onucus_s42/h02_ayrinti.json",
+        "sha256": "50beeefca11b7436262fc29b47a64e473d1a173ec4f77cbc235b31394471f049",
+        "bayt": 1459,
+        "durum": "v1 ile ayni (zaten ice aktarildi)"
+      },
+      "runs/baseline_kisa_onucus_s42/metrics.json": {
+        "yerel": "colab/h02-sonuc/runs/baseline_kisa_onucus_s42/metrics.json",
+        "sha256": "3f49773af13b8b09d2cf7cceb18b2077cd3dc48a711353b1f4022f26ce7ee55a",
+        "bayt": 554,
+        "durum": "v1 ile ayni (zaten ice aktarildi)"
+      },
+      "runs/baseline_kisa_onucus_s42/stdout.log": {
+        "yerel": "colab/h02-sonuc/runs/baseline_kisa_onucus_s42/stdout.log",
+        "sha256": "06e7f406ce3ce1aa64cc87a4bbe99b181400450116eda7abd067a3c168afb665",
+        "bayt": 5262,
+        "durum": "v1 ile ayni (zaten ice aktarildi)"
+      },
+      "runs/baseline_kisa_onucus_s42/log/SASRec/SASRec-ml-1m-Oct-09-2026_10-15-01-ed8f43.log": {
+        "yerel": "colab/h02-sonuc/runs/baseline_kisa_onucus_s42/log/SASRec/SASRec-ml-1m-Oct-09-2026_10-15-01-ed8f43.log",
+        "sha256": "687fe84c296c492f1564e8e5a3c020d590b77defca3d2cf74189ab3d40d1ae14",
+        "bayt": 1524,
+        "durum": "v1 ile ayni (zaten ice aktarildi)"
+      },
+      "runs/H02_P2_tam_s1234/config.json": {
+        "yerel": "runs/H02_P2_tam_s1234/config.json",
+        "sha256": "97ed5176b2ae193dbdc28fa504998152fb09632fd0a9eabe1134584b617fdff9",
+        "bayt": 1057,
+        "durum": "v2 yeni/degisen"
+      },
+      "runs/H02_P2_tam_s1234/valid_per_sample.csv": {
+        "yerel": "runs/H02_P2_tam_s1234/valid_per_sample.csv",
+        "sha256": "8474fb91ef1b38053aad971c29e5bdd4f41d2508c8df7879abcf7724c525e5f1",
+        "bayt": 2665314,
+        "durum": "v2 yeni/degisen"
+      },
+      "runs/H02_P2_tam_s1234/h02_ayrinti.json": {
+        "yerel": "runs/H02_P2_tam_s1234/h02_ayrinti.json",
+        "sha256": "45e258d847cece79ead98ae12e9f08d760d9aca85710460ca6315fbd805db0a9",
+        "bayt": 15039,
+        "durum": "v2 yeni/degisen"
+      },
+      "runs/H02_P2_tam_s1234/metrics.json": {
+        "yerel": "runs/H02_P2_tam_s1234/metrics.json",
+        "sha256": "de876f739db024f0f0c841c3c30f291f9d5f220025c8a405cfa61b91c988e630",
+        "bayt": 572,
+        "durum": "v2 yeni/degisen"
+      },
+      "runs/H02_P2_tam_s1234/stdout.log": {
+        "yerel": "runs/H02_P2_tam_s1234/stdout.log",
+        "sha256": "27cfdbb77fe4ec901fdec75b9bde189c417f4b5d19611a8eb3c0a0e48d1c1b8f",
+        "bayt": 41203,
+        "durum": "v2 yeni/degisen"
+      },
+      "runs/H02_P2_tam_s1234/log/SASRec/SASRec-ml-1m-Oct-12-2026_17-03-54-890b55.log": {
+        "yerel": "runs/H02_P2_tam_s1234/log/SASRec/SASRec-ml-1m-Oct-12-2026_17-03-54-890b55.log",
+        "sha256": "e9c85d9b0c0f7f1c27a1cb4abaab25ebfc138c97165ee9a7c8247e2c4bd6d24b",
+        "bayt": 29673,
+        "durum": "v2 yeni/degisen"
+      },
+      "runs/H02_P2_tam_s2020/config.json": {
+        "yerel": "colab/h02-sonuc-v2/runs/H02_P2_tam_s2020_yeniden_degerlendirme/config.json",
+        "sha256": "a56f03790218292f22ba8555df367e0da85eb747bae5399296cd06bd96237b44",
+        "bayt": 1057,
+        "durum": "v2 yeni/degisen"
+      },
+      "runs/H02_P2_tam_s2020/valid_per_sample.csv": {
+        "yerel": "runs/H02_P2_tam_s2020/valid_per_sample.csv",
+        "sha256": "02de37242b6bc283272872fb04ba84bb8051d936d4b1e534f0dd1a029e6f7b17",
+        "bayt": 2663258,
+        "durum": "v1 ile ayni (zaten ice aktarildi)"
+      },
+      "runs/H02_P2_tam_s2020/h02_ayrinti.json": {
+        "yerel": "colab/h02-sonuc-v2/runs/H02_P2_tam_s2020_yeniden_degerlendirme/h02_ayrinti.json",
+        "sha256": "c4bc1ef0287dab00c6aeebef976aafca7de78969ed97e3a0588863a1edec1b33",
+        "bayt": 21702,
+        "durum": "v2 yeni/degisen"
+      },
+      "runs/H02_P2_tam_s2020/metrics.json": {
+        "yerel": "colab/h02-sonuc-v2/runs/H02_P2_tam_s2020_yeniden_degerlendirme/metrics.json",
+        "sha256": "c22a131ba81ec82b330fb33242a74b4c11b0a0e4fcd8c9574aeb6052bfb5f9f4",
+        "bayt": 573,
+        "durum": "v2 yeni/degisen"
+      },
+      "runs/H02_P2_tam_s2020/stdout.log": {
+        "yerel": "colab/h02-sonuc-v2/runs/H02_P2_tam_s2020_yeniden_degerlendirme/stdout.log",
+        "sha256": "f8e212ef8c16c77b293c5db1785986d793ae3f3553da6dcc5a4b6d6c63a4c71d",
+        "bayt": 4493,
+        "durum": "v2 yeni/degisen"
+      },
+      "runs/H02_P2_tam_s2020/log/SASRec/SASRec-ml-1m-Oct-12-2026_18-20-52-966711.log": {
+        "yerel": "colab/h02-sonuc-v2/runs/H02_P2_tam_s2020_yeniden_degerlendirme/log/SASRec/SASRec-ml-1m-Oct-12-2026_18-20-52-966711.log",
+        "sha256": "0be3705f3fc455af504f2438549f7d22412f27362c43dd34d147bdab77f16345",
+        "bayt": 556,
+        "durum": "v2 yeni/degisen"
+      },
+      "runs/H02_P2_onucus_s1234/.heartbeat": {
+        "yerel": "runs/H02_P2_onucus_s1234/.heartbeat",
+        "sha256": "301d69ad8b803c3248e35c243c7b9e7716056e035153310b82a77ef85a8fda01",
+        "bayt": 74,
+        "durum": "v1 ile ayni (zaten ice aktarildi)"
+      },
+      "runs/H02_P2_onucus_s1234/.done": {
+        "yerel": "runs/H02_P2_onucus_s1234/.done",
+        "sha256": "da5a881d5616d4442bca2ad3d06355efbffe4b3ec27eaa9f1f1e95027e4791c8",
+        "bayt": 702,
+        "durum": "v1 ile ayni (zaten ice aktarildi)"
+      },
+      "runs/baseline_kisa_onucus_s1234/.done": {
+        "yerel": "colab/h02-sonuc/runs/baseline_kisa_onucus_s1234/.done",
+        "sha256": "aa64a9e37696cbbc65be5abe8d01d74d5423eebcb65a2cccf42e38903db13f26",
+        "bayt": 705,
+        "durum": "v1 ile ayni (zaten ice aktarildi)"
+      },
+      "runs/baseline_kisa_onucus_s1234/.heartbeat": {
+        "yerel": "colab/h02-sonuc/runs/baseline_kisa_onucus_s1234/.heartbeat",
+        "sha256": "6e033efebbce8f9dcaa2f76f83b2b80617f4737f126237e2edef1a49eb501e41",
+        "bayt": 74,
+        "durum": "v1 ile ayni (zaten ice aktarildi)"
+      },
+      "runs/H02_P2_onucus_s42/.done": {
+        "yerel": "runs/H02_P2_onucus_s42/.done",
+        "sha256": "5f6ed15640a28d8396d1900ae117f7da4fa112aeb64311dec92a8a776665d68a",
+        "bayt": 706,
+        "durum": "v1 ile ayni (zaten ice aktarildi)"
+      },
+      "runs/H02_P2_onucus_s42/.heartbeat": {
+        "yerel": "runs/H02_P2_onucus_s42/.heartbeat",
+        "sha256": "2adf1e9a815acc9c47a134e9a73d2a93f270b766e35eccf615322dc45ded7424",
+        "bayt": 74,
+        "durum": "v1 ile ayni (zaten ice aktarildi)"
+      },
+      "runs/H02_P2_tam_s42/.heartbeat": {
+        "yerel": "runs/H02_P2_tam_s42/.heartbeat",
+        "sha256": "b5dc15a7c82489014a506383bd1e68def1dfc7c96503692a5199e1ec02c23fdc",
+        "bayt": 74,
+        "durum": "v1 ile ayni (zaten ice aktarildi)"
+      },
+      "runs/H02_P2_tam_s42/.done": {
+        "yerel": "runs/H02_P2_tam_s42/.done",
+        "sha256": "736fe0a8225eacb51e5e1ee2107dff1f19e6a20b9b698fada66988857061045c",
+        "bayt": 46,
+        "durum": "v1 ile ayni (zaten ice aktarildi)"
+      },
+      "runs/baseline_kisa_onucus_s42/.done": {
+        "yerel": "colab/h02-sonuc/runs/baseline_kisa_onucus_s42/.done",
+        "sha256": "59ebe294cdfb7a67909a56b81c031b50bd68f88f849e4bbfc356b693f3d21254",
+        "bayt": 703,
+        "durum": "v1 ile ayni (zaten ice aktarildi)"
+      },
+      "runs/baseline_kisa_onucus_s42/.heartbeat": {
+        "yerel": "colab/h02-sonuc/runs/baseline_kisa_onucus_s42/.heartbeat",
+        "sha256": "8784631dc2c58b357a74a939bee05c22aa543cc1ec788566a86a06ec7e4161bb",
+        "bayt": 74,
+        "durum": "v1 ile ayni (zaten ice aktarildi)"
+      },
+      "runs/H02_P2_tam_s1234/.done": {
+        "yerel": "runs/H02_P2_tam_s1234/.done",
+        "sha256": "be5b8183bd7074bf00ae36d04dcb790a43d0b90a0cd43d656aac17f1b6344d98",
+        "bayt": 722,
+        "durum": "v2 yeni/degisen"
+      },
+      "runs/H02_P2_tam_s1234/.heartbeat": {
+        "yerel": "runs/H02_P2_tam_s1234/.heartbeat",
+        "sha256": "70758ab8cd3bb0294245c6d2618f51bb52cc33442bc43b73ff4959c9774eb68e",
+        "bayt": 76,
+        "durum": "v2 yeni/degisen"
+      },
+      "runs/H02_P2_tam_s2020/.heartbeat": {
+        "yerel": "colab/h02-sonuc-v2/runs/H02_P2_tam_s2020_yeniden_degerlendirme/.heartbeat",
+        "sha256": "ac4e9c8229fbd52f0462aa03432b45b12f228022ced428c0a632064a528cc286",
+        "bayt": 73,
+        "durum": "v2 yeni/degisen"
+      },
+      "runs/H02_P2_tam_s2020/.done": {
+        "yerel": "colab/h02-sonuc-v2/runs/H02_P2_tam_s2020_yeniden_degerlendirme/.done",
+        "sha256": "f29d520ffcc1a29c84858c8afabde795ea167426e82ddd2e7d034d0852611506",
+        "bayt": 721,
+        "durum": "v2 yeni/degisen"
+      },
+      "runs_kesik/H02_P2_tam_s2020_kesik3/stdout.log": {
+        "yerel": "runs_kesik/H02_P2_tam_s2020_kesik3/stdout.log",
+        "sha256": "0e2f97ae66cd6714958ff830b0baa57ce3ca500eff9ef8fb66ec3d23ba8589ab",
+        "bayt": 3789,
+        "durum": "v1 ile ayni (zaten ice aktarildi)"
+      },
+      "runs_kesik/H02_P2_tam_s2020_kesik3/config.json": {
+        "yerel": "runs_kesik/H02_P2_tam_s2020_kesik3/config.json",
+        "sha256": "0967f67644abdb32aceaa05fffc3afc8d65d52da80947ea4ce1f9ddb300edd5d",
+        "bayt": 1057,
+        "durum": "v1 ile ayni (zaten ice aktarildi)"
+      },
+      "runs_kesik/H02_P2_tam_s2020_kesik3/log/SASRec/SASRec-ml-1m-Oct-09-2026_19-23-51-966711.log": {
+        "yerel": "runs_kesik/H02_P2_tam_s2020_kesik3/log/SASRec/SASRec-ml-1m-Oct-09-2026_19-23-51-966711.log",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "bayt": 0,
+        "durum": "v1 ile ayni (zaten ice aktarildi)"
+      },
+      "runs_kesik/H02_P2_tam_s1234_kesik3/config.json": {
+        "yerel": "runs_kesik/H02_P2_tam_s1234_kesik3/config.json",
+        "sha256": "625dfc50c1ad3ce4cf7ac35d12af656ea9cbe979ccf8427af08c15fd2aac1071",
+        "bayt": 1057,
+        "durum": "v1 ile ayni (zaten ice aktarildi)"
+      },
+      "runs_kesik/H02_P2_tam_s1234_kesik3/stdout.log": {
+        "yerel": "runs_kesik/H02_P2_tam_s1234_kesik3/stdout.log",
+        "sha256": "188ec15c9290c6c3c670adfa3f98f854a5e0440244537ac2d8ae31879d6e3953",
+        "bayt": 9463,
+        "durum": "v1 ile ayni (zaten ice aktarildi)"
+      },
+      "runs_kesik/H02_P2_tam_s1234_kesik3/log/SASRec/SASRec-ml-1m-Oct-09-2026_19-08-45-890b55.log": {
+        "yerel": "runs_kesik/H02_P2_tam_s1234_kesik3/log/SASRec/SASRec-ml-1m-Oct-09-2026_19-08-45-890b55.log",
+        "sha256": "a342da92f36295b90ecdc71d58a15784486ba8b60283701fb7f83a7ee3a528e4",
+        "bayt": 3592,
+        "durum": "v1 ile ayni (zaten ice aktarildi)"
+      },
+      "runs_kesik/H02_P2_tam_s42_kesik1/config.json": {
+        "yerel": "runs_kesik/H02_P2_tam_s42_kesik1/config.json",
+        "sha256": "fa3333418f2972c86c57bb5647b6f18fe9060b949d8d08be0e3ec5bebd431bba",
+        "bayt": 1047,
+        "durum": "v1 ile ayni (zaten ice aktarildi)"
+      },
+      "runs_kesik/H02_P2_tam_s42_kesik1/stdout.log": {
+        "yerel": "runs_kesik/H02_P2_tam_s42_kesik1/stdout.log",
+        "sha256": "40647bd464c5d2be344e7e8f45924437c6c04da976407b42d7b1a509c890e68c",
+        "bayt": 43501,
+        "durum": "v1 ile ayni (zaten ice aktarildi)"
+      },
+      "runs_kesik/H02_P2_tam_s42_kesik1/log/SASRec/SASRec-ml-1m-Oct-09-2026_10-30-35-80c573.log": {
+        "yerel": "runs_kesik/H02_P2_tam_s42_kesik1/log/SASRec/SASRec-ml-1m-Oct-09-2026_10-30-35-80c573.log",
+        "sha256": "5df9318041f1fc263e573bc7ca35208c469d6730ffd62a235021a7a86f997323",
+        "bayt": 31325,
+        "durum": "v1 ile ayni (zaten ice aktarildi)"
+      },
+      "runs_kesik/H02_P2_tam_s2020_kesik4/config.json": {
+        "yerel": "runs_kesik/H02_P2_tam_s2020_kesik4/config.json",
+        "sha256": "f0ea1c7bc66ee9423e4f505c3d056056bf12bf5227cc4f995f5ae439046e483a",
+        "bayt": 1057,
+        "durum": "v1 ile ayni (zaten ice aktarildi)"
+      },
+      "runs_kesik/H02_P2_tam_s2020_kesik4/stdout.log": {
+        "yerel": "runs_kesik/H02_P2_tam_s2020_kesik4/stdout.log",
+        "sha256": "3cf47afc36db10328947767b36f49818bc0c8eab559b4c2966ffd7224948f9cd",
+        "bayt": 34031,
+        "durum": "v1 ile ayni (zaten ice aktarildi)"
+      },
+      "runs_kesik/H02_P2_tam_s2020_kesik4/log/SASRec/SASRec-ml-1m-Oct-09-2026_19-24-13-966711.log": {
+        "yerel": "runs_kesik/H02_P2_tam_s2020_kesik4/log/SASRec/SASRec-ml-1m-Oct-09-2026_19-24-13-966711.log",
+        "sha256": "19382927bba4523cf0c4d5a064a8b0b0d776cded80262b463ee9901c726d36e0",
+        "bayt": 24877,
+        "durum": "v1 ile ayni (zaten ice aktarildi)"
+      },
+      "runs_kesik/H02_P2_tam_s2020_kesik5/config.json": {
+        "yerel": "runs_kesik/H02_P2_tam_s2020_kesik5/config.json",
+        "sha256": "efd921ea29bed52e1c6f5a9f6c8df9f700ddd50e9052ab12346d3ea9bc02b92e",
+        "bayt": 1057,
+        "durum": "v1 ile ayni (zaten ice aktarildi)"
+      },
+      "runs_kesik/H02_P2_tam_s2020_kesik5/stdout.log": {
+        "yerel": "runs_kesik/H02_P2_tam_s2020_kesik5/stdout.log",
+        "sha256": "67d79ba655b8a028c96ac454fd468603da425647b296778383cfaa967284629f",
+        "bayt": 22312,
+        "durum": "v1 ile ayni (zaten ice aktarildi)"
+      },
+      "runs_kesik/H02_P2_tam_s2020_kesik5/log/SASRec/SASRec-ml-1m-Oct-10-2026_12-33-53-966711.log": {
+        "yerel": "runs_kesik/H02_P2_tam_s2020_kesik5/log/SASRec/SASRec-ml-1m-Oct-10-2026_12-33-53-966711.log",
+        "sha256": "c7629d4cb8759ee1ba3634a3d9bff03cd5a6c657319d9aac74d07f28897579bc",
+        "bayt": 11382,
+        "durum": "v1 ile ayni (zaten ice aktarildi)"
+      },
+      "runs_kesik/H02_P2_tam_s2020_kesik6/config.json": {
+        "yerel": "runs_kesik/H02_P2_tam_s2020_kesik6/config.json",
+        "sha256": "76ef30dd27994f2c0789964c1a11b2f6e89227d0e9217fa73191422b405d03f8",
+        "bayt": 1057,
+        "durum": "v1 ile ayni (zaten ice aktarildi)"
+      },
+      "runs_kesik/H02_P2_tam_s2020_kesik6/stdout.log": {
+        "yerel": "runs_kesik/H02_P2_tam_s2020_kesik6/stdout.log",
+        "sha256": "e9bdbfa6648d2a0c41e76401f75fb02c526be0141e34168dd74b1479d48e55f9",
+        "bayt": 15525,
+        "durum": "v1 ile ayni (zaten ice aktarildi)"
+      },
+      "runs_kesik/H02_P2_tam_s2020_kesik6/log/SASRec/SASRec-ml-1m-Oct-10-2026_13-00-40-966711.log": {
+        "yerel": "runs_kesik/H02_P2_tam_s2020_kesik6/log/SASRec/SASRec-ml-1m-Oct-10-2026_13-00-40-966711.log",
+        "sha256": "45f6e8b31ecc07de5a0fabac322fb2a948d94257b6a6d4bc1bcb8e635170ab8b",
+        "bayt": 7855,
+        "durum": "v1 ile ayni (zaten ice aktarildi)"
+      },
+      "runs_kesik/H02_P2_tam_s42_kesik2/.done": {
+        "yerel": "runs_kesik/H02_P2_tam_s42_kesik2/.done",
+        "sha256": "030c956b26162be6fb5752618eea1671c8d58e1bd9146110fb1a061c36d3f375",
+        "bayt": 129,
+        "durum": "v1 ile ayni (zaten ice aktarildi)"
+      },
+      "runs_kesik/H02_P2_tam_s1234_kesik2/.done": {
+        "yerel": "runs_kesik/H02_P2_tam_s1234_kesik2/.done",
+        "sha256": "abf6ecb7ce159628665b426077af71669575876e61ff1d0e3914000495532e09",
+        "bayt": 129,
+        "durum": "v1 ile ayni (zaten ice aktarildi)"
+      },
+      "runs_kesik/H02_P2_tam_s2020_kesik3/.pid": {
+        "yerel": "runs_kesik/H02_P2_tam_s2020_kesik3/.pid",
+        "sha256": "f2bf58e54f66ce38a5bb17261c4ceaaa9e5e41b9f0880fa670d2b14c20563768",
+        "bayt": 4,
+        "durum": "v1 ile ayni (zaten ice aktarildi)"
+      },
+      "runs_kesik/H02_P2_tam_s2020_kesik3/.heartbeat": {
+        "yerel": "runs_kesik/H02_P2_tam_s2020_kesik3/.heartbeat",
+        "sha256": "c46f5e84d865f2edd194ea33c2a34a9e9f63d7d2a448fe196fad4e3a96e8ca91",
+        "bayt": 73,
+        "durum": "v1 ile ayni (zaten ice aktarildi)"
+      },
+      "runs_kesik/H02_P2_tam_s2020_kesik2/.done": {
+        "yerel": "runs_kesik/H02_P2_tam_s2020_kesik2/.done",
+        "sha256": "cbcb7822ce9315d9a74f44b9af7821ad85908344cc8aa1f9900f5f19ec1d8b39",
+        "bayt": 129,
+        "durum": "v1 ile ayni (zaten ice aktarildi)"
+      },
+      "runs_kesik/H02_P2_tam_s42_kesik3/.done": {
+        "yerel": "runs_kesik/H02_P2_tam_s42_kesik3/.done",
+        "sha256": "c5f76fd04c03e7628e6a993588b672f2efe062af9853882fd6c1ad1a5aabfaaa",
+        "bayt": 129,
+        "durum": "v1 ile ayni (zaten ice aktarildi)"
+      },
+      "runs_kesik/H02_P2_tam_s2020_kesik1/.done": {
+        "yerel": "runs_kesik/H02_P2_tam_s2020_kesik1/.done",
+        "sha256": "59d5650ac353cfce62d2b70ab00ca4c262751a352d4157c6b07c9a6520fa7c07",
+        "bayt": 129,
+        "durum": "v1 ile ayni (zaten ice aktarildi)"
+      },
+      "runs_kesik/H02_P2_tam_s1234_kesik3/.pid": {
+        "yerel": "runs_kesik/H02_P2_tam_s1234_kesik3/.pid",
+        "sha256": "dcbff8f66de95d7c6148b3fbb3a9934d226ffb6dfd405c8394ae5454dc87d348",
+        "bayt": 4,
+        "durum": "v1 ile ayni (zaten ice aktarildi)"
+      },
+      "runs_kesik/H02_P2_tam_s1234_kesik3/.heartbeat": {
+        "yerel": "runs_kesik/H02_P2_tam_s1234_kesik3/.heartbeat",
+        "sha256": "0b044143e9639682de43600db808aa4417f7148c05548ceb17db78c55990a173",
+        "bayt": 74,
+        "durum": "v1 ile ayni (zaten ice aktarildi)"
+      },
+      "runs_kesik/H02_P2_tam_s1234_kesik1/.done": {
+        "yerel": "runs_kesik/H02_P2_tam_s1234_kesik1/.done",
+        "sha256": "e67f04cd5952dacb5e2e05cb5ba0c436ef2ab29ac3352eca729869452b4e668a",
+        "bayt": 129,
+        "durum": "v1 ile ayni (zaten ice aktarildi)"
+      },
+      "runs_kesik/H02_P2_tam_s42_kesik1/.pid": {
+        "yerel": "runs_kesik/H02_P2_tam_s42_kesik1/.pid",
+        "sha256": "659a82509c1304698010cc9cf059bb126f954f427e4a26af52cea051cd2eb850",
+        "bayt": 4,
+        "durum": "v1 ile ayni (zaten ice aktarildi)"
+      },
+      "runs_kesik/H02_P2_tam_s42_kesik1/.heartbeat": {
+        "yerel": "runs_kesik/H02_P2_tam_s42_kesik1/.heartbeat",
+        "sha256": "aba4c80a4fa7bd1784f4236d4109f6eb54830ecafd2e978b44dd78268302ad5c",
+        "bayt": 76,
+        "durum": "v1 ile ayni (zaten ice aktarildi)"
+      },
+      "runs_kesik/H02_P2_tam_s2020_kesik4/.pid": {
+        "yerel": "runs_kesik/H02_P2_tam_s2020_kesik4/.pid",
+        "sha256": "b35b291416984646240a337c00fc176246e4e7c02c2c0e6a7a28ab4f34b50f1d",
+        "bayt": 4,
+        "durum": "v1 ile ayni (zaten ice aktarildi)"
+      },
+      "runs_kesik/H02_P2_tam_s2020_kesik4/.heartbeat": {
+        "yerel": "runs_kesik/H02_P2_tam_s2020_kesik4/.heartbeat",
+        "sha256": "9e907e830cabed98449ce2cfbfd26da248648b7117a242650df9c095114fc2a4",
+        "bayt": 76,
+        "durum": "v1 ile ayni (zaten ice aktarildi)"
+      },
+      "runs_kesik/H02_P2_tam_s2020_kesik5/.pid": {
+        "yerel": "runs_kesik/H02_P2_tam_s2020_kesik5/.pid",
+        "sha256": "e441e53b58eb1adde9018e3e4359a417857cb3c9d0054de37af5a98b19099006",
+        "bayt": 5,
+        "durum": "v1 ile ayni (zaten ice aktarildi)"
+      },
+      "runs_kesik/H02_P2_tam_s2020_kesik5/.heartbeat": {
+        "yerel": "runs_kesik/H02_P2_tam_s2020_kesik5/.heartbeat",
+        "sha256": "e042080515779bc0d908aac547ec6eeeb45090c5d96450facf97bbf6744b8a9d",
+        "bayt": 76,
+        "durum": "v1 ile ayni (zaten ice aktarildi)"
+      },
+      "runs_kesik/H02_P2_tam_s2020_kesik6/.pid": {
+        "yerel": "runs_kesik/H02_P2_tam_s2020_kesik6/.pid",
+        "sha256": "a83765ada5ce2b941e05505c791d43904e25596b86ccb6446cbc13d069652ee8",
+        "bayt": 5,
+        "durum": "v1 ile ayni (zaten ice aktarildi)"
+      },
+      "runs_kesik/H02_P2_tam_s2020_kesik6/.heartbeat": {
+        "yerel": "runs_kesik/H02_P2_tam_s2020_kesik6/.heartbeat",
+        "sha256": "d96fdb515d09ed5a3cfedb9099c4ce5e3259425e68d9aa63b17a68c000123d08",
+        "bayt": 76,
+        "durum": "v1 ile ayni (zaten ice aktarildi)"
+      },
+      "sonuclar/beklenti-h02-p2-split-asama2.md": {
+        "yerel": "sonuclar/beklenti-h02-p2-split-asama2.colab-v2.md",
+        "sha256": "edd1c425d024a0aea72f9604e8b16c85eb6393536496c19d777185c6430fb63a",
+        "bayt": 1492,
+        "durum": "v2 yeni/degisen"
+      },
+      "sonuclar/beklenti-h02-p2-split-asama3.md": {
+        "yerel": "sonuclar/beklenti-h02-p2-split-asama3.colab-v2.md",
+        "sha256": "7728e2e78dd5cfba2f64a0e72275426139333bd91675663f7b56ab360dd08f36",
+        "bayt": 1241,
+        "durum": "v2 yeni/degisen"
+      },
+      "env/requirements-colab-h02.lock": {
+        "yerel": "sonuclar/requirements-colab-h02-v2.lock",
+        "sha256": "4fef1c0a3168207f9a4cf30e4420250fb413022a01879facebec8709aba8eb59",
+        "bayt": 14306,
+        "durum": "v2 yeni/degisen"
+      }
+    }
+  },
+  "ckpt": {
+    "olusturma_utc": "2026-10-12T21:35:26+00:00",
+    "aciklama": "H02_P2 tam aşama checkpoint'leri (kullanıcı, Drive, 2026-10-13). Zip'ler scratch'te boş klasöre açıldı; pickle GLOBAL listesi yüklemeden incelendi; izin listeli unpickler ile açıldı (reddedilen 0); sonra ckpt/H02_P2_tam_s*/ altına kopyalandı. Zip içinden hiçbir şey çalıştırılmadı. K5 ikinci test açılışı için.",
+    "zipler": {
+      "sonuclar/H02_P2_tam_s42-20261012T213027Z-1-001.zip": {
+        "sha256": "a39159a2ee191e887104e2910af48cf5c6b6105a60cf6a7bbf02abd034676352",
+        "bayt": 7591793,
+        "girdiler": {
+          "H02_P2_tam_s42/SASRec-best.pth": {
+            "bayt": 4134671,
+            "zip_tarih": "2026-10-08T09:33:08"
+          },
+          "H02_P2_tam_s42/SASRec-last.pth": {
+            "bayt": 4151521,
+            "zip_tarih": "2026-10-09T02:08:30"
+          }
+        }
+      },
+      "sonuclar/H02_P2_tam_s1234-20261012T213027Z-1-001.zip": {
+        "sha256": "9767245a3e65f2f47908761a7aa2fb0227e1927a50d693f64facf45df8aba9b9",
+        "bayt": 7589556,
+        "girdiler": {
+          "H02_P2_tam_s1234/SASRec-last.pth": {
+            "bayt": 4151329,
+            "zip_tarih": "2026-10-12T11:13:34"
+          },
+          "H02_P2_tam_s1234/SASRec-best.pth": {
+            "bayt": 4134671,
+            "zip_tarih": "2026-10-12T11:05:10"
+          }
+        }
+      },
+      "sonuclar/H02_P2_tam_s2020-20261012T213029Z-1-001.zip": {
+        "sha256": "c427ba6be904728a33be09830ba5eb964ec8de1768e1b78aa2cbea0f60b3900f",
+        "bayt": 7592068,
+        "girdiler": {
+          "H02_P2_tam_s2020/SASRec-best.pth": {
+            "bayt": 4134671,
+            "zip_tarih": "2026-10-10T06:22:38"
+          },
+          "H02_P2_tam_s2020/SASRec-last.pth": {
+            "bayt": 4155233,
+            "zip_tarih": "2026-10-10T06:31:04"
+          }
+        }
+      }
+    },
+    "checkpointler": {
+      "ckpt/H02_P2_tam_s42/SASRec-best.pth": {
+        "sha256": "ebf8748267079be09cec5cda71763b3b2d53d835a1fca5f2e3f0a459f509e7c1",
+        "bayt": 4134671,
+        "run_id": "H02_P2_tam_s42",
+        "kaynak_zip": "sonuclar/H02_P2_tam_s42-20261012T213027Z-1-001.zip",
+        "epoch": 91,
+        "best_valid_score": 0.1466
+      },
+      "ckpt/H02_P2_tam_s42/SASRec-last.pth": {
+        "sha256": "8a35de71553e881329733110cfb0a001b9ee091b257cbfca6f8177652a90e87f",
+        "bayt": 4151521,
+        "run_id": "H02_P2_tam_s42",
+        "kaynak_zip": "sonuclar/H02_P2_tam_s42-20261012T213027Z-1-001.zip",
+        "epoch_son": 102,
+        "best_epoch": 91,
+        "finished": true
+      },
+      "ckpt/H02_P2_tam_s1234/SASRec-best.pth": {
+        "sha256": "a286ae510211c2b348ddc62cfd43e88850e4a7859f08e3ff64345e4e0e922091",
+        "bayt": 4134671,
+        "run_id": "H02_P2_tam_s1234",
+        "kaynak_zip": "sonuclar/H02_P2_tam_s1234-20261012T213027Z-1-001.zip",
+        "epoch": 88,
+        "best_valid_score": 0.1465
+      },
+      "ckpt/H02_P2_tam_s1234/SASRec-last.pth": {
+        "sha256": "524c5466fc880f7849daa7e84b9631a3801dbe95a94418240c1a5283bdf2c741",
+        "bayt": 4151329,
+        "run_id": "H02_P2_tam_s1234",
+        "kaynak_zip": "sonuclar/H02_P2_tam_s1234-20261012T213027Z-1-001.zip",
+        "epoch_son": 99,
+        "best_epoch": 88,
+        "finished": true
+      },
+      "ckpt/H02_P2_tam_s2020/SASRec-best.pth": {
+        "sha256": "7ac9aed39f51a57773f53d8789370b57b8a106088efd42664a4e7a3bd84e50f0",
+        "bayt": 4134671,
+        "run_id": "H02_P2_tam_s2020",
+        "kaynak_zip": "sonuclar/H02_P2_tam_s2020-20261012T213029Z-1-001.zip",
+        "epoch": 136,
+        "best_valid_score": 0.1482
+      },
+      "ckpt/H02_P2_tam_s2020/SASRec-last.pth": {
+        "sha256": "9a606933a1d69b2c45a04904c5117da05d047ba7867d1d1f0931a96a27fd4d73",
+        "bayt": 4155233,
+        "run_id": "H02_P2_tam_s2020",
+        "kaynak_zip": "sonuclar/H02_P2_tam_s2020-20261012T213029Z-1-001.zip",
+        "epoch_son": 147,
+        "best_epoch": 136,
+        "finished": true
+      }
+    }
+  }
+}

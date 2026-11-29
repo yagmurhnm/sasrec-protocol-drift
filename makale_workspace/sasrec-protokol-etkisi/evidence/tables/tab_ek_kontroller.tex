@@ -1,0 +1,33 @@
+%% OTOMATİK ÜRETİLDİ — evidence/scripts/build_tables.py; elle düzenleme yapmayın.
+%% Kanıt id'leri: HKM-011, HKM-013, HKM-015, HKM-017, HKM-019, HKM-021, HKM-023, HKM-025, HKM-027, HKM-029, HKM-031, HKM-033, HKM-099, HKM-100, HKM-102, HKM-103, HKM-166, HKM-167, HKM-168, HKM-169, HKM-170, HKM-171, HKM-172, HKM-173, HKM-174, HKM-175, HKM-176, HKM-177, HKM-178, HKM-179, HKM-193, HKM-194, HKM-195, HKM-196, HKM-197, HKM-202, HKM-296, HKM-297, HKM-298, HKM-299, HKM-300, HKM-336
+\begin{table}[!htbp]
+\centering\small
+\caption{Hakem sonrası ek kontroller$^{\mathrm{TS}}$ (yalnız doğrulama, mevcut checkpoint'ler): ölçülen nicelikler ve ön-kayıtlı okumalar. Köşeli: \%95 kullanıcı GA; renk kuralı Tablo~\ref{tab:kol-farklari} ile aynı.}\label{tab:ek-kontroller}
+\begin{tabularx}{\textwidth}{@{}>{\raggedright\arraybackslash\hangindent=2em\hangafter=1}X >{\centering\arraybackslash}p{4.1cm} c >{\raggedright\arraybackslash}p{2.6cm}@{}}
+\toprule
+Kontrol ve nicelik & Değer & $p$ & Ön-kayıtlı okuma \\
+\midrule
+\multicolumn{4}{@{}l}{\textit{(i) Analitik beklenti, ebeveyn NDCG@10, 6 birincil kova: uni100 / pop100}} \\
+\quad Mekanik pay & 0.984--1.011 / 0.983--1.004 & & M1 (her ikisi) \\
+\quad En büyük $|z|$ & 2.39 / 2.81 & & \\
+\quad Toplam: gözlenen $-$ beklenen & $-$0.0006 / $+$0.0011 & & \\
+\multicolumn{4}{@{}l}{\textit{(ii) Negatif çekiliş varyansı, ebeveyn, 5 negatif seed: $\mathrm{sd}_{\mathrm{neg}}$ / $\mathrm{sd}_{\mathrm{model}}$ (oran)}} \\
+\quad uni100, NDCG@10 & 0.0020 / 0.0015 ($\times$1.30) & & N1 (her ikisi) \\
+\quad uni100, HR@10 & 0.0014 / 0.0020 ($\times$0.68) & & \\
+\quad pop100, NDCG@10 & 0.0016 / 0.0031 ($\times$0.52) & & \\
+\quad pop100, HR@10 & 0.0020 / 0.0002 ($\times$10.71) & & \\
+\multicolumn{4}{@{}l}{\textit{(iii) Özgün SASRec protokolü, ebeveyn NDCG@10}} \\
+\quad Kang $-$ RecBole uni100 (3/3 seed $>0$) & $+$0.0297$\pm$0.0011 & & K1 \\
+\multicolumn{4}{@{}l}{\textit{(iv) Aynı-saniye yapısı: $D$, L200 $-$ L50, NDCG@10}} \\
+\quad Tüm kullanıcılar (1,886 / 4,154) & $-$0.0041 [$-$0.0101, $+$0.0017] & & P$-$ \\
+\quad Geçmiş $>$50 & $-$0.0042 [$-$0.0120, $+$0.0033] & & ayrıştırılamadı \\
+\multicolumn{4}{@{}l}{\textit{(v) Son-sorgu konumu kaydırma (L200), NDCG@10 $\Delta$}} \\
+\quad Sorgu 49$\to$199, son 50 öğe; $>$50 (4,166) & $-$0.0026 [$-$0.0058, $+$0.0007] & 0.151 & iyileşme yok \\
+\quad Sorgu 50--198$\to$199, tüm geçmiş; 51--200 (2,605) & $-$0.0008 [$-$0.0042, $+$0.0027] & 0.218 & iyileşme yok \\
+\quad Kaydırılmış L200 $-$ L50, son 50 öğe; $>$50 (4,166) & \kotu{$-$0.0091} [$-$0.0122, $-$0.0062] & 0.004 & iyileşme yok; ağırlık okuması korunur \\
+\quad Kaydırılmış son 50 $-$ kaydırmasız 200; $>$200 (1,561) & $-$0.0036$^{\dagger}$ [$-$0.0070, $-$0.0004] & 0.170 & iyileşme yok (betimsel) \\
+\quad Doz: sorgu 49$\to$99, son 50 öğe; $>$50 (4,166) & \kotu{$-$0.0047} [$-$0.0070, $-$0.0024] & 0.047 & iyileşme yok (betimsel) \\
+\botrule
+\end{tabularx}
+\footnotetext{Mekanik pay $=$ (beklenen $-$ full) / (gözlenen $-$ full); $z$ yalnız negatif çekiliş varyansını içerir. $\mathrm{sd}_{\mathrm{neg}}$: model başına beş çekilişin sd'sinin üç modeldeki karesel ortalaması; $\mathrm{sd}_{\mathrm{model}}$: ana çekilişle üç model seed'inin sd'si (pop100 HR@10'da çok küçük olduğundan oran büyür). Kang değeri beş çekilişin, RecBole uni100 tek çekilişin değeridir. $D=\Delta_{\text{aynı saniye}}-\Delta_{\text{diğer}}$; (iv) damgasız analizdir. (v) sorgu konumu 0 tabanlı; kaydırmasız: L200'ün varsayılan, sağdan dolgulu girdisi; ön-kayıtlı okuma: kaydırma iyileşme vermezse konum varsayımı desteklenmez; kova: geçmiş uzunluğu ($n$); GA'ları $B=10{,}000$ (rng 20261014); $p$ seed-eşli, yuvarlanmamış kullanıcı sıralarından. $^{\dagger}$Kullanıcı-düzeyi GA sıfırı dışlıyor, ancak seed-eşli $p\ge0.05$ ya da $p$ hesaplanmadı: renksiz. GA'lar seed varyansını içermez; $p$ yuvarlanmamış seed değerlerinden hesaplandı; çoklu karşılaştırma düzeltmesi yapılmadı, aralıklar ve $p$ değerleri betimseldir. Ön-kayıt durumu: işaretsiz satırlar ön-kayıtlı; $^{\mathrm{K}}$ keşifsel (ön-kayıtsız ölçüm); $^{\mathrm{PH}}$ post-hoc (ön-kayıtsız, sonuçlar görüldükten sonra eklenen protokol ya da ayrıştırma); $^{\mathrm{TS}}$ test kümesi açıldıktan sonra eklendi.}
+\end{table}

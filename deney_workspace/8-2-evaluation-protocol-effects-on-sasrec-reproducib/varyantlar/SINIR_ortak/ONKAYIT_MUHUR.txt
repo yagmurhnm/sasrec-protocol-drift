@@ -1,0 +1,6 @@
+# Ön-kayıt mührü (SINIR A1–A3, makale sonrası sınırlılık kontrolü; kullanıcı onayı 2026-10-14): BEKLENTI.md sha256, hiçbir SINIR koşumundan (duman dahil) ve SINIR betiği yazılmadan önce.
+# İlk yazım mtime'ları: A1 19:21:19Z, A2 19:21:47Z, A3 19:22:12Z (2026-10-14). Mühürden önce yalnız 'Yazılma zamanı' satırları gerçek mtime'la dolduruldu; içerik/eşik değişmedi.
+# Mühür zamanı: 2026-10-14T19:22:33Z
+9c3a475bd22062575736c3cbebf88b6207c7cfa833d1d2b99d53bf6b8eda7e79  varyantlar/SINIR_A1/BEKLENTI.md
+5087565bd9a782671b49b3378fce4ee2f59ac27356c9511ccc4816f79bc7f9d0  varyantlar/SINIR_A2/BEKLENTI.md
+50c9f2cb75cd733981466b4693f431edbd55e204a31faf00060c62e8a5d74d47  varyantlar/SINIR_A3/BEKLENTI.md

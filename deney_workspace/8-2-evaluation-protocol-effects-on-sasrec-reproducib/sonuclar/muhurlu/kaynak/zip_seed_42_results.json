@@ -1,0 +1,34 @@
+{
+  "result": {
+    "best_valid_score": 0.1419,
+    "valid_score_bigger": true,
+    "best_valid_result": {
+      "recall@10": 0.2715,
+      "mrr@10": 0.1027,
+      "ndcg@10": 0.1419,
+      "hit@10": 0.2715,
+      "precision@10": 0.0272
+    },
+    "test_result": {
+      "recall@10": 0.2508,
+      "mrr@10": 0.0973,
+      "ndcg@10": 0.1333,
+      "hit@10": 0.2508,
+      "precision@10": 0.0251
+    }
+  },
+  "sampled_valid": {
+    "recall@10": 0.8166,
+    "mrr@10": 0.5426,
+    "ndcg@10": 0.6088,
+    "hit@10": 0.8166,
+    "precision@10": 0.0817
+  },
+  "sampled_test": {
+    "recall@10": 0.7829,
+    "mrr@10": 0.5099,
+    "ndcg@10": 0.5756,
+    "hit@10": 0.7829,
+    "precision@10": 0.0783
+  }
+}

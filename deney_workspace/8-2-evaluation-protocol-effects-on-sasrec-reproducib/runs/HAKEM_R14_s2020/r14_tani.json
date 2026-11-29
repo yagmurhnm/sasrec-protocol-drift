@@ -1,0 +1,80 @@
+{
+  "zaman_utc": "2026-10-14T07:41:09+00:00",
+  "kontrol": "R14",
+  "seed": 2020,
+  "etiket": "hakem sonrası, test sonrası ek kontrol (R14); yalnız valid; eğitim yok, test yok",
+  "duman": 0,
+  "cihaz_istenen": "cpu",
+  "onkayit": {
+    "dosya": "varyantlar/HAKEM_R14/BEKLENTI.md",
+    "sha256": "4560485d91ef0d519d50548f1c17fcf686a6e13821ad2200952f2eab3aaff72b"
+  },
+  "betik_sha256": "348877bddfa3bc499afc3272fa24d4024199510d50f6eaa53a987c92fd1f7a28",
+  "ortak_sha256": "521b0a016bbbc4febc25490c6e62b96dcad9a0667c8b66c99d55cf1f12d325f3",
+  "muhur": {
+    "ckpt/H03_len200_tam_s2020/SASRec-best.pth": {
+      "sha256": "9802c399c22c347f23d95bdf7cb204a6f76f45b1eaa8458927e3e52a75795cfa",
+      "muhur": "9802c399c22c347f23d95bdf7cb204a6f76f45b1eaa8458927e3e52a75795cfa",
+      "esit": true
+    }
+  },
+  "config_farki": [],
+  "kimlik": {
+    "V0_sira": {
+      "n_karsilastirilan": 6040,
+      "sira_farkli": 0,
+      "max_abs": 0,
+      "ndcg_degisen": 0,
+      "ornek": [],
+      "gecti": true
+    },
+    "K50@49_vs_D2_kirpik": {
+      "n_karsilastirilan": 4205,
+      "sira_farkli": 0,
+      "max_abs": 0,
+      "ndcg_degisen": 0,
+      "ornek": [],
+      "gecti": true
+    },
+    "K200@199_vs_V0_k>=200": {
+      "n": 1572,
+      "farkli": 0,
+      "gecti": true
+    },
+    "V0_ndcg_4hane": true,
+    "V0_hit_4hane": true,
+    "V0_kova": {
+      "gecmis_le50": {
+        "olculen": 0.17613450684324786,
+        "ref": 0.176135,
+        "esit": true
+      },
+      "gecmis_51_200": {
+        "olculen": 0.1370252235320375,
+        "ref": 0.137025,
+        "esit": true
+      },
+      "gecmis_gt200": {
+        "olculen": 0.0933682525156973,
+        "ref": 0.093368,
+        "esit": true
+      }
+    },
+    "gecti": true
+  },
+  "ortam": {
+    "python": "3.9.6",
+    "torch": "2.8.0",
+    "numpy": "1.26.4",
+    "recbole": "1.2.1",
+    "platform": "macOS-26.6.2-arm64-arm-64bit",
+    "PYTHONHASHSEED": "0",
+    "deterministic": true,
+    "cuda": false
+  },
+  "sure": {
+    "veri_sn": 6.6,
+    "alti_kol_gecis_sn": 16.2,
+    "toplam_sn": 24.9
+  }
+}

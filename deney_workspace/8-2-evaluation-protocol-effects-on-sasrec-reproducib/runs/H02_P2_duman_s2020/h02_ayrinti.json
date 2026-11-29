@@ -1,0 +1,66 @@
+{
+  "zaman_utc": "2026-10-09T09:14:10+00:00",
+  "config_dict": {
+    "reproducibility": true,
+    "data_path": "/Users/yagmurbetultugcu/Desktop/ostimtech/YZL516-YapayZeka/yzmakaleuretimskill/deney_workspace/8-2-evaluation-protocol-effects-on-sasrec-reproducib/data/",
+    "load_col": {
+      "inter": [
+        "user_id",
+        "item_id",
+        "timestamp"
+      ]
+    },
+    "train_neg_sample_args": null,
+    "epochs": 1,
+    "stopping_step": 10,
+    "metrics": [
+      "Recall",
+      "MRR",
+      "NDCG",
+      "Hit",
+      "Precision"
+    ],
+    "topk": [
+      10
+    ],
+    "valid_metric": "NDCG@10",
+    "seed": 2020,
+    "checkpoint_dir": "/Users/yagmurbetultugcu/Desktop/ostimtech/YZL516-YapayZeka/yzmakaleuretimskill/deney_workspace/8-2-evaluation-protocol-effects-on-sasrec-reproducib/runs/H02_P2_duman_s2020/ckpt",
+    "show_progress": false,
+    "eval_args": {
+      "split": {
+        "RS": [
+          0.8,
+          0.1,
+          0.1
+        ]
+      },
+      "order": "TO",
+      "group_by": null,
+      "mode": {
+        "valid": "full",
+        "test": "full"
+      }
+    }
+  },
+  "veri_kurulum_sn": 6.0,
+  "bu_oturum_fit_sn": 406.6,
+  "epoch_kaydi": [
+    {
+      "epoch": 0,
+      "egitim_sn": 396.11,
+      "kayip": 2759.1979,
+      "valid_sn": 10.5,
+      "valid_ndcg@10": 0.0645
+    }
+  ],
+  "hedef_sayilari": {
+    "train": 795337,
+    "valid": 99416,
+    "test": 99416
+  },
+  "torch": "2.8.0",
+  "python": "3.9.6",
+  "platform": "macOS-26.6.2-arm64-arm-64bit",
+  "gecmis_maskeleme": "YOK — RecBole 1.2.1 sıralı modelde full sort geçmişi maskelemez (K3 bulgusu)"
+}

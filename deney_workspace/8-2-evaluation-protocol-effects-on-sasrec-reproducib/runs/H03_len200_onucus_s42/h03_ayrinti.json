@@ -1,0 +1,78 @@
+{
+  "zaman_utc": "2026-10-10T18:44:36+00:00",
+  "config_dict": {
+    "reproducibility": true,
+    "data_path": "/content/drive/MyDrive/Colab Notebooks/yzl516_h03/ws/data/",
+    "load_col": {
+      "inter": [
+        "user_id",
+        "item_id",
+        "timestamp"
+      ]
+    },
+    "train_neg_sample_args": null,
+    "epochs": 3,
+    "stopping_step": 10,
+    "metrics": [
+      "Recall",
+      "MRR",
+      "NDCG",
+      "Hit",
+      "Precision"
+    ],
+    "topk": [
+      10
+    ],
+    "valid_metric": "NDCG@10",
+    "MAX_ITEM_LIST_LENGTH": 200,
+    "train_batch_size": 2048,
+    "enable_amp": false,
+    "seed": 42,
+    "checkpoint_dir": "/content/drive/MyDrive/Colab Notebooks/yzl516_h03/ws/ckpt/H03_len200_onucus_s42",
+    "show_progress": false
+  },
+  "veri_kurulum_sn": 27.7,
+  "bu_oturum_fit_sn": 258.5,
+  "epoch_kaydi": [
+    {
+      "epoch": 0,
+      "egitim_sn": 85.97,
+      "kayip": 3386.0366,
+      "paralel": 1,
+      "valid_sn": 0.23,
+      "valid_ndcg@10": 0.0639
+    },
+    {
+      "epoch": 1,
+      "egitim_sn": 86.09,
+      "kayip": 2985.3082,
+      "paralel": 1,
+      "valid_sn": 0.19,
+      "valid_ndcg@10": 0.0975
+    },
+    {
+      "epoch": 2,
+      "egitim_sn": 85.57,
+      "kayip": 2884.7013,
+      "paralel": 1,
+      "valid_sn": 0.19,
+      "valid_ndcg@10": 0.107
+    }
+  ],
+  "cihazlar": [
+    "NVIDIA A100-SXM4-80GB"
+  ],
+  "hedef_sayilari": {
+    "train": 982089,
+    "valid": 6040,
+    "test": 6040
+  },
+  "torch": "2.11.0+cu130",
+  "python": "3.13.15",
+  "platform": "Linux-6.6.122+-x86_64-with-glibc2.39",
+  "tf32": {
+    "matmul": false,
+    "cudnn": false
+  },
+  "gecmis_maskeleme": "YOK — RecBole 1.2.1 sıralı modelde full sort geçmişi maskelemez (K3 bulgusu)"
+}

@@ -1,0 +1,22 @@
+# 2026-10-13T01:07:12 $ /Users/yagmurbetultugcu/Desktop/ostimtech/YZL516-YapayZeka/.venv/bin/python varyantlar/K5_test_H02/test_degerlendir_p2.py --protokol full --seed 42 --out /Users/yagmurbetultugcu/Desktop/ostimtech/YZL516-YapayZeka/yzmakaleuretimskill/deney_workspace/8-2-evaluation-protocol-effects-on-sasrec-reproducib/runs/H02_P2-test_full_s42/metrics.json
+[k5-h02] protokol=full seed=42 sha256 eşleşme: {'best': True, 'cfg': True}
+command line args [--protokol full --seed 42 --out /Users/yagmurbetultugcu/Desktop/ostimtech/YZL516-YapayZeka/yzmakaleuretimskill/deney_workspace/8-2-evaluation-protocol-effects-on-sasrec-reproducib/runs/H02_P2-test_full_s42/metrics.json] will not be used in RecBole
+[k5-h02] config farkı (yol/cihaz hariç): []
+/Users/yagmurbetultugcu/Desktop/ostimtech/YZL516-YapayZeka/.venv/lib/python3.9/site-packages/recbole/data/dataset/dataset.py:648: FutureWarning: A value is trying to be set on a copy of a DataFrame or Series through chained assignment using an inplace method.
+The behavior will change in pandas 3.0. This inplace method will never work because the intermediate object on which we are setting values always behaves as a copy.
+
+For example, when doing 'df[col].method(value, inplace=True)', try using 'df.method({col: value}, inplace=True)' or df[col] = df[col].method(value) instead, to perform the operation inplace on the original object.
+
+
+  feat[field].fillna(value=0, inplace=True)
+/Users/yagmurbetultugcu/Desktop/ostimtech/YZL516-YapayZeka/.venv/lib/python3.9/site-packages/recbole/data/dataset/dataset.py:650: FutureWarning: A value is trying to be set on a copy of a DataFrame or Series through chained assignment using an inplace method.
+The behavior will change in pandas 3.0. This inplace method will never work because the intermediate object on which we are setting values always behaves as a copy.
+
+For example, when doing 'df[col].method(value, inplace=True)', try using 'df.method({col: value}, inplace=True)' or df[col] = df[col].method(value) instead, to perform the operation inplace on the original object.
+
+
+  feat[field].fillna(value=feat[field].mean(), inplace=True)
+[k5-h02] valid(full) RecBole {'recall@10': 0.2759, 'mrr@10': 0.1074, 'ndcg@10': 0.1466, 'hit@10': 0.2759, 'precision@10': 0.0276}  (11.3s)
+[k5-h02] KİMLİK KAPISI: {"kaynak": "runs/H02_P2_tam_s42/metrics.json + valid_per_sample.csv", "uygulandi": true, "metrik_4ondalik": {"ndcg@10": [0.1466, 0.1466], "hit@10": [0.2759, 0.2759], "mrr@10": [0.1074, 0.1074], "recall@10": [0.2759, 0.2759], "precision@10": [0.0276, 0.0276]}, "kullanici_ort_6ondalik": [0.126018, 0.126018], "n_ornek": [99416, 99416, 99416], "anahtar_kumesi_esit": true, "sira_farki_ornek": 3, "esit_skor_farki_ornek": 2, "sira_farki_ilk": [["216", "3169", [762, 0], [763, 0]], ["2362", "3302", [380, 0], [381, 0]], ["35", "2947", [393, 0], [392, 0]]], "en_iyi_epoch_ckpt": 91, "en_iyi_epoch_metrics": 91, "best_valid_score_ckpt": 0.1466, "tolerans": {"tanim": "metrikler (NDCG/HR/MRR/recall/precision@10) 4 ondalıkta ve kullanıcı-ort NDCG@10 6 ondalıkta aynı; valid_per_sample.csv'den farklı örneklerde |Δsıra| ≤ 1, top-10 sınırını geçen 0, örnek NDCG@10 farkı toplamı 0; örnek anahtar kümesi ve sayısı aynı; checkpoint en iyi epoch = metrics.json en_iyi_epoch", "gerekce": "Colab GPU ↔ yerel CPU float32 farkı: ilk kapıda 5/4/9 örnek, hepsi göreli skor farkı ≤1e-6 eşik-yakını öğelerde, |Δsıra|=1; karşıt last.pth %88 örnekte farklı (kapi/kapi_tani_s*.json)", "onay": "kullanıcı onayı, 2026-10-13 (koordinatör iletisi)", "onceki_olcut": "örnek düzeyinde birebir (sıra + eşit skor sayısı); 2026-10-13 00:41–00:42 üç seed'de GEÇMEDİ, test çağrılmadı"}, "tolerans_olcum": {"farkli_ornek": 5, "max_abs_delta_sira": 1, "top10_siniri_gecen": 0, "ornek_ndcg_farki_toplam": 0.0}, "gecti": true}
+[k5-h02] test(full) RecBole {'recall@10': 0.1728, 'mrr@10': 0.0649, 'ndcg@10': 0.0899, 'hit@10': 0.1728, 'precision@10': 0.0173}  (11.3s)
+[k5-h02] seed 42 full: TEST NDCG@10 0.0899 HR@10 0.1728 MRR@10 0.0649 | kullanıcı-ort NDCG@10 0.0814 | n 99416 örnek / 1206 kullanıcı

@@ -1,0 +1,22 @@
+# 2026-10-13T11:33:46 $ /Users/yagmurbetultugcu/Desktop/ostimtech/YZL516-YapayZeka/.venv/bin/python varyantlar/K5_test_H02/test_degerlendir_p2.py --protokol pop100 --seed 42 --out /Users/yagmurbetultugcu/Desktop/ostimtech/YZL516-YapayZeka/yzmakaleuretimskill/deney_workspace/8-2-evaluation-protocol-effects-on-sasrec-reproducib/runs/H02_P2-test_pop100_s42/metrics.json
+[k5-h02] protokol=pop100 seed=42 sha256 eşleşme: {'best': True, 'cfg': True}
+command line args [--protokol pop100 --seed 42 --out /Users/yagmurbetultugcu/Desktop/ostimtech/YZL516-YapayZeka/yzmakaleuretimskill/deney_workspace/8-2-evaluation-protocol-effects-on-sasrec-reproducib/runs/H02_P2-test_pop100_s42/metrics.json] will not be used in RecBole
+[k5-h02] config farkı (yol/cihaz hariç): ['eval_args', 'test_neg_sample_args', 'valid_neg_sample_args']
+/Users/yagmurbetultugcu/Desktop/ostimtech/YZL516-YapayZeka/.venv/lib/python3.9/site-packages/recbole/data/dataset/dataset.py:648: FutureWarning: A value is trying to be set on a copy of a DataFrame or Series through chained assignment using an inplace method.
+The behavior will change in pandas 3.0. This inplace method will never work because the intermediate object on which we are setting values always behaves as a copy.
+
+For example, when doing 'df[col].method(value, inplace=True)', try using 'df.method({col: value}, inplace=True)' or df[col] = df[col].method(value) instead, to perform the operation inplace on the original object.
+
+
+  feat[field].fillna(value=0, inplace=True)
+/Users/yagmurbetultugcu/Desktop/ostimtech/YZL516-YapayZeka/.venv/lib/python3.9/site-packages/recbole/data/dataset/dataset.py:650: FutureWarning: A value is trying to be set on a copy of a DataFrame or Series through chained assignment using an inplace method.
+The behavior will change in pandas 3.0. This inplace method will never work because the intermediate object on which we are setting values always behaves as a copy.
+
+For example, when doing 'df[col].method(value, inplace=True)', try using 'df.method({col: value}, inplace=True)' or df[col] = df[col].method(value) instead, to perform the operation inplace on the original object.
+
+
+  feat[field].fillna(value=feat[field].mean(), inplace=True)
+[k5-h02] valid(pop100) RecBole {'recall@10': 0.1089, 'mrr@10': 0.5876, 'ndcg@10': 0.3706, 'hit@10': 0.8546, 'precision@10': 0.3293}  (738.0s)
+[k5-h02] KİMLİK KAPISI: {"kaynak": "runs/H02_P2_tam_s42/metrics.json + valid_per_sample.csv", "uygulandi": false, "not": "örneklenmiş protokolde full valid yok; kimlik sha256 (mühür) + ayrı kimlik kapısı koşumu (varyantlar/K5_test_H02/kapi/kimlik_kapisi_s<seed>.json) ile sağlanır", "gecti": null}
+[k5-h02] test(pop100) RecBole {'recall@10': 0.1054, 'mrr@10': 0.5426, 'ndcg@10': 0.3132, 'hit@10': 0.8574, 'precision@10': 0.2758}  (740.4s)
+[k5-h02] seed 42 pop100: TEST NDCG@10 0.3633 HR@10 0.5694 MRR@10 0.2993 | kullanıcı-ort NDCG@10 0.3295 | n 99416 örnek / 1206 kullanıcı

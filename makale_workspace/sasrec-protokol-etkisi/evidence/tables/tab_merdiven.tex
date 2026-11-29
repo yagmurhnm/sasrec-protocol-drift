@@ -1,0 +1,33 @@
+%% OTOMATİK ÜRETİLDİ — evidence/scripts/build_tables.py; elle düzenleme yapmayın.
+%% Kanıt id'leri: HKM-190, HKM-192, HKM-194, MRD-001, MRD-004, MRD-007, MRD-010, MRD-013, MRD-016, MRD-019, MRD-022, MRD-025, MRD-028, MRD-031, MRD-034, MRD-037, MRD-040, MRD-043, MRD-046, MRD-049, MRD-052, MRD-055, MRD-058, MRD-061, MRD-064, MRD-067, MRD-070, ORN-001, ORN-004, ORN-007, ORN-010, ORN-013, ORN-016, ORN-019, ORN-022, ORN-025, ORN-028, ORN-031, ORN-034, ORN-037, ORN-040, ORN-043, ORN-046, ORN-049, ORN-052
+\begin{table}[!htbp]
+\centering\small
+\setlength{\tabcolsep}{4pt}
+\caption{Aynı ağırlıklarla protokol merdiveni: NDCG@10 ort.\,$\pm$\,std (3 seed) ve full'e oranı; doğrulama ve test ayrı. Renk yok: protokoller arası en iyi anlamsız.}\label{tab:merdiven}
+\begin{tabular*}{\textwidth}{@{\extracolsep{\fill}}llcccc@{}}
+\toprule
+ & & \multicolumn{2}{c}{NDCG@10} & \multicolumn{2}{c}{Oran ($\times$ full)} \\
+\cmidrule(lr){3-4}\cmidrule(lr){5-6}
+Protokol & Kol & doğrulama & test & doğrulama & test \\
+\midrule
+full & Ebeveyn (T4) & 0.1426$\pm$0.0012 & 0.1343$\pm$0.0021 & $\times$1 & $\times$1 \\
+ & L50 (A100) & 0.1421$\pm$0.0027 & 0.1341$\pm$0.0034 & $\times$1 & $\times$1 \\
+ & L200 (A100) & 0.1381$\pm$0.0010 & 0.1290$\pm$0.0013 & $\times$1 & $\times$1 \\
+\midrule
+maskeli$^{\mathrm{PH}}$ & Ebeveyn (T4) & 0.1888$\pm$0.0004 & 0.1808$\pm$0.0014 & $\times$1.32$\pm$0.01 & $\times$1.35$\pm$0.01 \\
+ & L50 (A100) & 0.1875$\pm$0.0019 & 0.1780$\pm$0.0030 & $\times$1.32$\pm$0.02 & $\times$1.33$\pm$0.01 \\
+ & L200 (A100) & 0.1868$\pm$0.0011 & 0.1758$\pm$0.0021 & $\times$1.35$\pm$0.003 & $\times$1.36$\pm$0.01 \\
+\midrule
+pop100 & Ebeveyn (T4) & 0.4832$\pm$0.0030 & 0.4550$\pm$0.0015 & $\times$3.39$\pm$0.03 & $\times$3.39$\pm$0.05 \\
+ & L50 (A100) & 0.4789$\pm$0.0057 & 0.4520$\pm$0.0057 & $\times$3.37$\pm$0.03 & $\times$3.37$\pm$0.07 \\
+ & L200 (A100) & 0.4755$\pm$0.0033 & 0.4481$\pm$0.0027 & $\times$3.44$\pm$0.04 & $\times$3.47$\pm$0.03 \\
+\midrule
+uni100 & Ebeveyn (T4)$^{\mathrm{K}}$ & 0.6105$\pm$0.0015 & 0.5780$\pm$0.0021 & $\times$4.28$\pm$0.03 & $\times$4.30$\pm$0.06 \\
+ & L50 (A100) & 0.6074$\pm$0.0028 & 0.5751$\pm$0.0018 & $\times$4.27$\pm$0.06 & $\times$4.29$\pm$0.10 \\
+ & L200 (A100) & 0.6078$\pm$0.0026 & 0.5767$\pm$0.0028 & $\times$4.40$\pm$0.01 & $\times$4.47$\pm$0.07 \\
+\midrule
+Kang$^{\mathrm{TS}}$ & Ebeveyn (T4) & 0.6403$\pm$0.0008 & -- & $\times$4.49$\pm$0.03 & -- \\
+\botrule
+\end{tabular*}
+\footnotetext{Kang: uni100, özgün SASRec değerlendirmesi (eğitim öğeleri negatiflerden dışlanır, hedef dışlanmaz, tekrar sayılır); yalnız doğrulamada ölçüldü, her seed beş negatif çekilişin ortalamasıdır. Ön-kayıt durumu: işaretsiz satırlar ön-kayıtlı; $^{\mathrm{K}}$ keşifsel (ön-kayıtsız ölçüm); $^{\mathrm{PH}}$ post-hoc (ön-kayıtsız, sonuçlar görüldükten sonra eklenen protokol ya da ayrıştırma); $^{\mathrm{TS}}$ test kümesi açıldıktan sonra eklendi.}
+\end{table}

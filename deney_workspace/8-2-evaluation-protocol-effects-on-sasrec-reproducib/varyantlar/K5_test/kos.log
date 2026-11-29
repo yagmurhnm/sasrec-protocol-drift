@@ -1,0 +1,74 @@
+[kos] başlangıç 2026-10-12T22:53:04 satır       36
+[kos] 22:53:04 --run-id baseline_ithal-test_full_s42
+[kos]   rc=0
+[kos] 22:53:16 --run-id baseline_ithal-test_maskeli_s42
+[kos]   rc=0
+[kos] 22:53:28 --run-id baseline_ithal-test_pop100_s42
+[kos]   rc=0
+[kos] 22:55:13 --run-id baseline_ithal-test_uni100_s42
+[kos]   rc=0
+[kos] 22:56:59 --run-id baseline_L50-test_full_s42
+[kos]   rc=0
+[kos] 22:57:10 --run-id baseline_L50-test_maskeli_s42
+[kos]   rc=0
+[kos] 22:57:21 --run-id baseline_L50-test_pop100_s42
+[kos]   rc=0
+[kos] 22:59:04 --run-id baseline_L50-test_uni100_s42
+[kos]   rc=0
+[kos] 23:00:47 --run-id H03_len200-test_full_s42
+[kos]   rc=0
+[kos] 23:01:10 --run-id H03_len200-test_maskeli_s42
+[kos]   rc=0
+[kos] 23:01:31 --run-id H03_len200-test_pop100_s42
+[kos]   rc=0
+[kos] 23:08:40 --run-id H03_len200-test_uni100_s42
+[kos]   rc=0
+[kos] 23:15:39 --run-id baseline_ithal-test_full_s1234
+[kos]   rc=0
+[kos] 23:15:50 --run-id baseline_ithal-test_maskeli_s1234
+[kos]   rc=0
+[kos] 23:16:01 --run-id baseline_ithal-test_pop100_s1234
+[kos]   rc=0
+[kos] 23:17:40 --run-id baseline_ithal-test_uni100_s1234
+[kos]   rc=0
+[kos] 23:19:19 --run-id baseline_L50-test_full_s1234
+[kos]   rc=0
+[kos] 23:19:30 --run-id baseline_L50-test_maskeli_s1234
+[kos]   rc=0
+[kos] 23:19:40 --run-id baseline_L50-test_pop100_s1234
+[kos]   rc=0
+[kos] 23:21:20 --run-id baseline_L50-test_uni100_s1234
+[kos]   rc=0
+[kos] 23:22:59 --run-id H03_len200-test_full_s1234
+[kos]   rc=0
+[kos] 23:23:18 --run-id H03_len200-test_maskeli_s1234
+[kos]   rc=0
+[kos] 23:23:37 --run-id H03_len200-test_pop100_s1234
+[kos]   rc=0
+[kos] 23:30:46 --run-id H03_len200-test_uni100_s1234
+[kos]   rc=0
+[kos] 23:37:55 --run-id baseline_ithal-test_full_s2020
+[kos]   rc=0
+[kos] 23:38:06 --run-id baseline_ithal-test_maskeli_s2020
+[kos]   rc=0
+[kos] 23:38:17 --run-id baseline_ithal-test_pop100_s2020
+[kos]   rc=0
+[kos] 23:40:15 --run-id baseline_ithal-test_uni100_s2020
+[kos]   rc=0
+[kos] 23:41:54 --run-id baseline_L50-test_full_s2020
+[kos]   rc=0
+[kos] 23:42:04 --run-id baseline_L50-test_maskeli_s2020
+[kos]   rc=0
+[kos] 23:42:15 --run-id baseline_L50-test_pop100_s2020
+[kos]   rc=0
+[kos] 23:43:54 --run-id baseline_L50-test_uni100_s2020
+[kos]   rc=0
+[kos] 23:45:47 --run-id H03_len200-test_full_s2020
+[kos]   rc=0
+[kos] 23:46:10 --run-id H03_len200-test_maskeli_s2020
+[kos]   rc=0
+[kos] 23:46:28 --run-id H03_len200-test_pop100_s2020
+[kos]   rc=0
+[kos] 00:15:44 --run-id H03_len200-test_uni100_s2020
+[kos]   rc=0
+[kos] bitiş 2026-10-13T00:23:13

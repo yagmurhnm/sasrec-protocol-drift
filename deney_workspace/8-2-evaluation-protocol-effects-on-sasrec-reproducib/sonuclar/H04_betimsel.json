@@ -1,0 +1,1070 @@
+{
+  "zaman_utc": "2026-10-14T21:39:01+00:00",
+  "etiket": "KIRMIZI kart H04 (KK-6); BETİMSEL; sınıf/iddia yok; yalnız valid; eğitim yok, test yok",
+  "uyari": "H04 kartı KIRMIZI (replikasyon kapısı üst uç, KK-6 ile kapandı). Bu dosya YALNIZ BETİMSELDİR: B-a/B-b/B-c sınıfları, karar kuralı, tam ayrışma ve eşikler UYGULANMADI; model sıralaması iddiası kurulmaz.",
+  "seedler": [
+    42,
+    1234,
+    2020
+  ],
+  "eksik_seed": [],
+  "betik_sha256": "85ac04c2f88da7a15579bcf45833cb947f19ae2013fd61dc52a296a604894ed2",
+  "kollar": {
+    "G": "GRU4Rec (RecBole 1.2.1 varsayılan), H04_gru4rec_tam_s*",
+    "S": "SASRec L50 (A100), baseline_L50_tam_s*"
+  },
+  "kaynak_basamak": {
+    "full": "H04_teshis puan csv sira_cpu (yeniden kullanıldı; bu koşumda yeniden hesaplanıp birebir doğrulandı)",
+    "maskeli": "H04_teshis puan csv sira_maskeli (K3.5; yeniden kullanıldı, birebir doğrulandı)",
+    "pop100": "SINIR A1 hızlı skor yolu, ana negatif seed = model seed'i",
+    "uni100": "SINIR A1 hızlı skor yolu, ana negatif seed = model seed'i",
+    "kang": "R12 yolu, 5 çekiliş {s,101,202,303,404} ortalaması"
+  },
+  "kosum": {
+    "42": {
+      "run": "H04_betimsel_s42",
+      "kimlik": {
+        "R12_yolu_ebeveyn": {
+          "n42_sira_farkli": 0,
+          "n101_sira_farkli": 0,
+          "n202_sira_farkli": 0,
+          "n303_sira_farkli": 0,
+          "n404_sira_farkli": 0,
+          "gecti": true
+        },
+        "G_full_maskeli": {
+          "teshis_csv": "varyantlar/H04_teshis/cikti/puan_H04_gru4rec_tam_s42.csv",
+          "teshis_csv_sha256": "d6bb0d393005f86799a6b0b3a29777a72d04624263c3a73deed8708da52bef16",
+          "full_sira_farkli": 0,
+          "maskeli_sira_farkli": 0,
+          "colab_sira": {
+            "n_karsilastirilan": 6040,
+            "sira_farkli": 5,
+            "max_abs": 1,
+            "ndcg_degisen": 0,
+            "ornek": [
+              [
+                "5482",
+                383,
+                382
+              ],
+              [
+                "3688",
+                984,
+                985
+              ],
+              [
+                "3473",
+                979,
+                978
+              ],
+              [
+                "1724",
+                2298,
+                2299
+              ],
+              [
+                "48",
+                2411,
+                2410
+              ]
+            ],
+            "gecti": true
+          },
+          "maskeli_le_full_ihlal": 0,
+          "gecti": true
+        },
+        "G_pop100": {
+          "resmi_yol_n": 400,
+          "resmi_yol_sira_farkli": 0,
+          "neg_sha256": "076d9cb294e8096e9535f16f840de09a947b07d885eb042d641e6ef90273fb5d",
+          "aday_ort": 97.1773178807947,
+          "esitli_kullanici": 0,
+          "gecti": true
+        },
+        "G_uni100": {
+          "resmi_yol_n": 400,
+          "resmi_yol_sira_farkli": 0,
+          "neg_sha256": "c6ebdc5d7d9650007d236b8b3a96d134b709a531bab2c99a69de6278b6a1b20f",
+          "aday_ort": 99.69221854304635,
+          "esitli_kullanici": 0,
+          "gecti": true
+        },
+        "L50_full_maskeli": {
+          "teshis_csv": "varyantlar/H04_teshis/cikti/puan_baseline_L50_tam_s42.csv",
+          "teshis_csv_sha256": "6c53842d94df92135cc89d5833c6412e58e3b2afe97354d9737037c9169d9af5",
+          "full_sira_farkli": 0,
+          "maskeli_sira_farkli": 0,
+          "colab_sira": {
+            "n_karsilastirilan": 6040,
+            "sira_farkli": 0,
+            "max_abs": 0,
+            "ndcg_degisen": 0,
+            "ornek": [],
+            "gecti": true
+          },
+          "maskeli_le_full_ihlal": 0,
+          "gecti": true
+        },
+        "L50_pop100": {
+          "resmi_yol_n": 400,
+          "resmi_yol_sira_farkli": 0,
+          "neg_sha256": "076d9cb294e8096e9535f16f840de09a947b07d885eb042d641e6ef90273fb5d",
+          "aday_ort": 97.1773178807947,
+          "esitli_kullanici": 0,
+          "preds_valid_sira_farkli": 0,
+          "4hane": [
+            true,
+            true
+          ],
+          "SINIR_A1_neg_sha256_ayni": true,
+          "gecti": true
+        },
+        "L50_uni100": {
+          "resmi_yol_n": 400,
+          "resmi_yol_sira_farkli": 0,
+          "neg_sha256": "c6ebdc5d7d9650007d236b8b3a96d134b709a531bab2c99a69de6278b6a1b20f",
+          "aday_ort": 99.69221854304635,
+          "esitli_kullanici": 0,
+          "preds_valid_sira_farkli": 0,
+          "4hane": [
+            true,
+            true
+          ],
+          "SINIR_A1_neg_sha256_ayni": true,
+          "gecti": true
+        },
+        "K9_negatif": {
+          "pop100": true,
+          "uni100": true
+        },
+        "kang_negatif_kollar_ayni": true
+      },
+      "toplam_sn": 72.5,
+      "param_sayisi": {
+        "G": 319232,
+        "L50": 340544
+      },
+      "en_iyi_epoch": {
+        "G": 49,
+        "L50": 55
+      }
+    },
+    "1234": {
+      "run": "H04_betimsel_s1234",
+      "kimlik": {
+        "R12_yolu_ebeveyn": {
+          "n1234_sira_farkli": 0,
+          "n101_sira_farkli": 0,
+          "n202_sira_farkli": 0,
+          "n303_sira_farkli": 0,
+          "n404_sira_farkli": 0,
+          "gecti": true
+        },
+        "G_full_maskeli": {
+          "teshis_csv": "varyantlar/H04_teshis/cikti/puan_H04_gru4rec_tam_s1234.csv",
+          "teshis_csv_sha256": "5f7f5e41f60072ce5e151568223acd28954d11a7e6705e3bde0ef8900d051654",
+          "full_sira_farkli": 0,
+          "maskeli_sira_farkli": 0,
+          "colab_sira": {
+            "n_karsilastirilan": 6040,
+            "sira_farkli": 3,
+            "max_abs": 1,
+            "ndcg_degisen": 0,
+            "ornek": [
+              [
+                "5111",
+                139,
+                138
+              ],
+              [
+                "2581",
+                319,
+                318
+              ],
+              [
+                "166",
+                556,
+                555
+              ]
+            ],
+            "gecti": true
+          },
+          "maskeli_le_full_ihlal": 0,
+          "gecti": true
+        },
+        "G_pop100": {
+          "resmi_yol_n": 400,
+          "resmi_yol_sira_farkli": 0,
+          "neg_sha256": "4fdc28ce9f497ef0f2a64f0b5fe815401577a8630f4554a05f854a13d184e240",
+          "aday_ort": 97.10513245033113,
+          "esitli_kullanici": 0,
+          "gecti": true
+        },
+        "G_uni100": {
+          "resmi_yol_n": 400,
+          "resmi_yol_sira_farkli": 0,
+          "neg_sha256": "0d14a1076520584a80fbbcce6566de5303a916c513b94091847735f769101952",
+          "aday_ort": 99.67400662251656,
+          "esitli_kullanici": 0,
+          "gecti": true
+        },
+        "L50_full_maskeli": {
+          "teshis_csv": "varyantlar/H04_teshis/cikti/puan_baseline_L50_tam_s1234.csv",
+          "teshis_csv_sha256": "096d80318091acdbe0fa24836a359f0c7c8b420800c7ecf1da9f5f75a0cafbc6",
+          "full_sira_farkli": 0,
+          "maskeli_sira_farkli": 0,
+          "colab_sira": {
+            "n_karsilastirilan": 6040,
+            "sira_farkli": 0,
+            "max_abs": 0,
+            "ndcg_degisen": 0,
+            "ornek": [],
+            "gecti": true
+          },
+          "maskeli_le_full_ihlal": 0,
+          "gecti": true
+        },
+        "L50_pop100": {
+          "resmi_yol_n": 400,
+          "resmi_yol_sira_farkli": 0,
+          "neg_sha256": "4fdc28ce9f497ef0f2a64f0b5fe815401577a8630f4554a05f854a13d184e240",
+          "aday_ort": 97.10513245033113,
+          "esitli_kullanici": 0,
+          "preds_valid_sira_farkli": 0,
+          "4hane": [
+            true,
+            true
+          ],
+          "SINIR_A1_neg_sha256_ayni": true,
+          "gecti": true
+        },
+        "L50_uni100": {
+          "resmi_yol_n": 400,
+          "resmi_yol_sira_farkli": 0,
+          "neg_sha256": "0d14a1076520584a80fbbcce6566de5303a916c513b94091847735f769101952",
+          "aday_ort": 99.67400662251656,
+          "esitli_kullanici": 0,
+          "preds_valid_sira_farkli": 0,
+          "4hane": [
+            true,
+            true
+          ],
+          "SINIR_A1_neg_sha256_ayni": true,
+          "gecti": true
+        },
+        "K9_negatif": {
+          "pop100": true,
+          "uni100": true
+        },
+        "kang_negatif_kollar_ayni": true
+      },
+      "toplam_sn": 72.3,
+      "param_sayisi": {
+        "G": 319232,
+        "L50": 340544
+      },
+      "en_iyi_epoch": {
+        "G": 86,
+        "L50": 39
+      }
+    },
+    "2020": {
+      "run": "H04_betimsel_s2020",
+      "kimlik": {
+        "R12_yolu_ebeveyn": {
+          "n2020_sira_farkli": 0,
+          "n101_sira_farkli": 0,
+          "n202_sira_farkli": 0,
+          "n303_sira_farkli": 0,
+          "n404_sira_farkli": 0,
+          "gecti": true
+        },
+        "G_full_maskeli": {
+          "teshis_csv": "varyantlar/H04_teshis/cikti/puan_H04_gru4rec_tam_s2020.csv",
+          "teshis_csv_sha256": "8a8f1037f6f5682942ad46b0bf29aba9dd6df0117188f41c034cb448f87c08d7",
+          "full_sira_farkli": 0,
+          "maskeli_sira_farkli": 0,
+          "colab_sira": {
+            "n_karsilastirilan": 6040,
+            "sira_farkli": 5,
+            "max_abs": 1,
+            "ndcg_degisen": 0,
+            "ornek": [
+              [
+                "5552",
+                63,
+                62
+              ],
+              [
+                "4126",
+                950,
+                949
+              ],
+              [
+                "3971",
+                659,
+                660
+              ],
+              [
+                "3695",
+                1915,
+                1916
+              ],
+              [
+                "1827",
+                1438,
+                1439
+              ]
+            ],
+            "gecti": true
+          },
+          "maskeli_le_full_ihlal": 0,
+          "gecti": true
+        },
+        "G_pop100": {
+          "resmi_yol_n": 400,
+          "resmi_yol_sira_farkli": 0,
+          "neg_sha256": "29d933bed2333cb1549542cc875bd118b2696c4f6ecd955f8b4c021ca2fe59b5",
+          "aday_ort": 97.14172185430463,
+          "esitli_kullanici": 0,
+          "gecti": true
+        },
+        "G_uni100": {
+          "resmi_yol_n": 400,
+          "resmi_yol_sira_farkli": 0,
+          "neg_sha256": "e6f211040692a7d79dda81e006425ac2be0052cb23bb3a13f88e693d34796119",
+          "aday_ort": 99.65347682119206,
+          "esitli_kullanici": 0,
+          "gecti": true
+        },
+        "L50_full_maskeli": {
+          "teshis_csv": "varyantlar/H04_teshis/cikti/puan_baseline_L50_tam_s2020.csv",
+          "teshis_csv_sha256": "124b029787fd2585ed8b8130f7ae97d94fca1019190cd4946b840f974ebd282b",
+          "full_sira_farkli": 0,
+          "maskeli_sira_farkli": 0,
+          "colab_sira": {
+            "n_karsilastirilan": 6040,
+            "sira_farkli": 0,
+            "max_abs": 0,
+            "ndcg_degisen": 0,
+            "ornek": [],
+            "gecti": true
+          },
+          "maskeli_le_full_ihlal": 0,
+          "gecti": true
+        },
+        "L50_pop100": {
+          "resmi_yol_n": 400,
+          "resmi_yol_sira_farkli": 0,
+          "neg_sha256": "29d933bed2333cb1549542cc875bd118b2696c4f6ecd955f8b4c021ca2fe59b5",
+          "aday_ort": 97.14172185430463,
+          "esitli_kullanici": 0,
+          "preds_valid_sira_farkli": 0,
+          "4hane": [
+            true,
+            true
+          ],
+          "SINIR_A1_neg_sha256_ayni": true,
+          "gecti": true
+        },
+        "L50_uni100": {
+          "resmi_yol_n": 400,
+          "resmi_yol_sira_farkli": 0,
+          "neg_sha256": "e6f211040692a7d79dda81e006425ac2be0052cb23bb3a13f88e693d34796119",
+          "aday_ort": 99.65347682119206,
+          "esitli_kullanici": 0,
+          "preds_valid_sira_farkli": 0,
+          "4hane": [
+            true,
+            true
+          ],
+          "SINIR_A1_neg_sha256_ayni": true,
+          "gecti": true
+        },
+        "K9_negatif": {
+          "pop100": true,
+          "uni100": true
+        },
+        "kang_negatif_kollar_ayni": true
+      },
+      "toplam_sn": 72.5,
+      "param_sayisi": {
+        "G": 319232,
+        "L50": 340544
+      },
+      "en_iyi_epoch": {
+        "G": 105,
+        "L50": 22
+      }
+    }
+  },
+  "deger": {
+    "ndcg@10": {
+      "GRU4Rec": {
+        "full": {
+          "seed": {
+            "42": 0.17584118672876276,
+            "1234": 0.18334506244179227,
+            "2020": 0.187499603362253
+          },
+          "ort": 0.182228617510936,
+          "sd": 0.005908849851090857
+        },
+        "maskeli": {
+          "seed": {
+            "42": 0.21673088567576154,
+            "1234": 0.22394245719024222,
+            "2020": 0.2290172012469424
+          },
+          "ort": 0.22323018137098205,
+          "sd": 0.006174049741513854
+        },
+        "pop100": {
+          "seed": {
+            "42": 0.4855398571671607,
+            "1234": 0.49885416763879037,
+            "2020": 0.5013240387231939
+          },
+          "ort": 0.49523935450971496,
+          "sd": 0.0084903034290334
+        },
+        "uni100": {
+          "seed": {
+            "42": 0.6335134427592366,
+            "1234": 0.6370676813130781,
+            "2020": 0.6423981604385963
+          },
+          "ort": 0.6376597615036369,
+          "sd": 0.004471853225959121
+        },
+        "kang": {
+          "seed": {
+            "42": 0.6622421599848993,
+            "1234": 0.6658646590296401,
+            "2020": 0.669328543612042
+          },
+          "ort": 0.6658117875421937,
+          "sd": 0.003543487656729938
+        }
+      },
+      "SASRec_L50": {
+        "full": {
+          "seed": {
+            "42": 0.14468743778060053,
+            "1234": 0.14244001404113207,
+            "2020": 0.13926851830509376
+          },
+          "ort": 0.14213199004227547,
+          "sd": 0.002722559670312177
+        },
+        "maskeli": {
+          "seed": {
+            "42": 0.18975035966077688,
+            "1234": 0.18658060869701995,
+            "2020": 0.1862539272971103
+          },
+          "ort": 0.1875282985516357,
+          "sd": 0.001931281145724261
+        },
+        "pop100": {
+          "seed": {
+            "42": 0.4817801700911044,
+            "1234": 0.48259460721389696,
+            "2020": 0.4723878164462189
+          },
+          "ort": 0.4789208645837401,
+          "sd": 0.0056724214787092836
+        },
+        "uni100": {
+          "seed": {
+            "42": 0.6102072203787926,
+            "1234": 0.6072183292017972,
+            "2020": 0.6047212821898169
+          },
+          "ort": 0.6073822772568023,
+          "sd": 0.0027466413447828288
+        },
+        "kang": {
+          "seed": {
+            "42": 0.6386418552969355,
+            "1234": 0.636134288729193,
+            "2020": 0.6333000901950853
+          },
+          "ort": 0.6360254114070713,
+          "sd": 0.0026725464082576
+        }
+      }
+    },
+    "hit@10": {
+      "GRU4Rec": {
+        "full": {
+          "seed": {
+            "42": 0.3084437086092715,
+            "1234": 0.3195364238410596,
+            "2020": 0.32251655629139075
+          },
+          "ort": 0.31683222958057394,
+          "sd": 0.007415912649152832
+        },
+        "maskeli": {
+          "seed": {
+            "42": 0.3612582781456954,
+            "1234": 0.3758278145695364,
+            "2020": 0.37996688741721857
+          },
+          "ort": 0.3723509933774835,
+          "sd": 0.009826964405133568
+        },
+        "pop100": {
+          "seed": {
+            "42": 0.7044701986754967,
+            "1234": 0.7087748344370861,
+            "2020": 0.7144039735099338
+          },
+          "ort": 0.7092163355408388,
+          "sd": 0.004981582382515149
+        },
+        "uni100": {
+          "seed": {
+            "42": 0.8322847682119205,
+            "1234": 0.8334437086092715,
+            "2020": 0.8385761589403974
+          },
+          "ort": 0.8347682119205299,
+          "sd": 0.0033483027179067497
+        },
+        "kang": {
+          "seed": {
+            "42": 0.8471854304635762,
+            "1234": 0.8493046357615893,
+            "2020": 0.8506953642384105
+          },
+          "ort": 0.8490618101545254,
+          "sd": 0.001767521423495393
+        }
+      },
+      "SASRec_L50": {
+        "full": {
+          "seed": {
+            "42": 0.2706953642384106,
+            "1234": 0.26887417218543047,
+            "2020": 0.26109271523178806
+          },
+          "ort": 0.2668874172185431,
+          "sd": 0.005100305232036232
+        },
+        "maskeli": {
+          "seed": {
+            "42": 0.32781456953642385,
+            "1234": 0.32417218543046356,
+            "2020": 0.322682119205298
+          },
+          "ort": 0.3248896247240618,
+          "sd": 0.0026403694732683807
+        },
+        "pop100": {
+          "seed": {
+            "42": 0.7051324503311258,
+            "1234": 0.7009933774834437,
+            "2020": 0.6960264900662252
+          },
+          "ort": 0.7007174392935983,
+          "sd": 0.004559247141793112
+        },
+        "uni100": {
+          "seed": {
+            "42": 0.8183774834437086,
+            "1234": 0.8158940397350993,
+            "2020": 0.8129139072847682
+          },
+          "ort": 0.815728476821192,
+          "sd": 0.0027355482850759004
+        },
+        "kang": {
+          "seed": {
+            "42": 0.8305298013245033,
+            "1234": 0.8292384105960265,
+            "2020": 0.8265894039735099
+          },
+          "ort": 0.8287858719646799,
+          "sd": 0.002008799698968203
+        }
+      }
+    }
+  },
+  "oran": {
+    "ndcg@10": {
+      "GRU4Rec": {
+        "maskeli/full": {
+          "seed": {
+            "42": 1.2325376648536368,
+            "1234": 1.2214261688194556,
+            "2020": 1.221427657126701
+          },
+          "ort": 1.2251304969332644,
+          "sd": 0.006414795632302629
+        },
+        "pop100/full": {
+          "seed": {
+            "42": 2.7612407889177413,
+            "1234": 2.7208486609622486,
+            "2020": 2.673733862543836
+          },
+          "ort": 2.718607770807942,
+          "sd": 0.04379648082169135
+        },
+        "uni100/full": {
+          "seed": {
+            "42": 3.6027591404762247,
+            "1234": 3.474692325108739,
+            "2020": 3.4261307699807246
+          },
+          "ort": 3.5011940785218965,
+          "sd": 0.09124775348715575
+        },
+        "kang/full": {
+          "seed": {
+            "42": 3.7661379128793997,
+            "1234": 3.631756700516745,
+            "2020": 3.569759784072107
+          },
+          "ort": 3.655884799156084,
+          "sd": 0.10038782907517052
+        }
+      },
+      "SASRec_L50": {
+        "maskeli/full": {
+          "seed": {
+            "42": 1.3114501339674585,
+            "1234": 1.309889008036334,
+            "2020": 1.337372792960188
+          },
+          "ort": 1.3195706449879936,
+          "sd": 0.015436859553067762
+        },
+        "pop100/full": {
+          "seed": {
+            "42": 3.3297995837182537,
+            "1234": 3.3880550382039365,
+            "2020": 3.3919210328020073
+          },
+          "ort": 3.369925218241399,
+          "sd": 0.03480353987702775
+        },
+        "uni100/full": {
+          "seed": {
+            "42": 4.217416727664302,
+            "1234": 4.262975774675592,
+            "2020": 4.342124764083881
+          },
+          "ort": 4.274172422141258,
+          "sd": 0.06310346482372847
+        },
+        "kang/full": {
+          "seed": {
+            "42": 4.413941286771226,
+            "1234": 4.465980244466263,
+            "2020": 4.547331284215453
+          },
+          "ort": 4.475750938484314,
+          "sd": 0.06722962665922293
+        }
+      }
+    },
+    "hit@10": {
+      "GRU4Rec": {
+        "maskeli/full": {
+          "seed": {
+            "42": 1.1712292002147076,
+            "1234": 1.176165803108808,
+            "2020": 1.1781314168377823
+          },
+          "ort": 1.1751754733870994,
+          "sd": 0.003556081171210409
+        },
+        "pop100/full": {
+          "seed": {
+            "42": 2.2839506172839505,
+            "1234": 2.2181347150259065,
+            "2020": 2.2150924024640655
+          },
+          "ort": 2.239059244924641,
+          "sd": 0.03890681689187166
+        },
+        "uni100/full": {
+          "seed": {
+            "42": 2.698336017176597,
+            "1234": 2.6082901554404145,
+            "2020": 2.6001026694045173
+          },
+          "ort": 2.635576280673843,
+          "sd": 0.05450547794780205
+        },
+        "kang/full": {
+          "seed": {
+            "42": 2.7466451959205584,
+            "1234": 2.657927461139896,
+            "2020": 2.637679671457905
+          },
+          "ort": 2.6807507761727862,
+          "sd": 0.057957304648967235
+        }
+      },
+      "SASRec_L50": {
+        "maskeli/full": {
+          "seed": {
+            "42": 1.2110091743119265,
+            "1234": 1.2056650246305418,
+            "2020": 1.2358909321496512
+          },
+          "ort": 1.2175217103640399,
+          "sd": 0.016131063688145156
+        },
+        "pop100/full": {
+          "seed": {
+            "42": 2.604892966360856,
+            "1234": 2.607142857142857,
+            "2020": 2.665821179454661
+          },
+          "ort": 2.625952334319458,
+          "sd": 0.03454575388443318
+        },
+        "uni100/full": {
+          "seed": {
+            "42": 3.023241590214067,
+            "1234": 3.0344827586206895,
+            "2020": 3.1135066582117945
+          },
+          "ort": 3.05707700234885,
+          "sd": 0.04919167116895139
+        },
+        "kang/full": {
+          "seed": {
+            "42": 3.068134556574923,
+            "1234": 3.084113300492611,
+            "2020": 3.165884590995561
+          },
+          "ort": 3.1060441493543656,
+          "sd": 0.052435569093476964
+        }
+      }
+    }
+  },
+  "fark_G-S": {
+    "ndcg@10": {
+      "full": {
+        "seed": {
+          "42": 0.031153748948162224,
+          "1234": 0.0409050484006602,
+          "2020": 0.04823108505715923
+        },
+        "ort": 0.04009662746866055,
+        "sd": 0.008567322244866515,
+        "kullanici_ort_fark": 0.04009662746866055,
+        "kullanici_GA95": [
+          0.03529449083594024,
+          0.0448700166526114
+        ],
+        "not": "seed başına değerler nominal seed eşlemesi (G_s − S_s); GA kullanıcı düzeyi, seed varyansı hariç"
+      },
+      "maskeli": {
+        "seed": {
+          "42": 0.026980526014984657,
+          "1234": 0.03736184849322227,
+          "2020": 0.04276327394983209
+        },
+        "ort": 0.03570188281934634,
+        "sd": 0.008021246637684665,
+        "kullanici_ort_fark": 0.035701882819346296,
+        "kullanici_GA95": [
+          0.030497174209189723,
+          0.04074613351527682
+        ],
+        "not": "seed başına değerler nominal seed eşlemesi (G_s − S_s); GA kullanıcı düzeyi, seed varyansı hariç"
+      },
+      "pop100": {
+        "seed": {
+          "42": 0.003759687076056284,
+          "1234": 0.016259560424893404,
+          "2020": 0.028936222276974954
+        },
+        "ort": 0.016318489925974882,
+        "sd": 0.012588371050113971,
+        "kullanici_ort_fark": 0.016318489925974854,
+        "kullanici_GA95": [
+          0.011500926852630065,
+          0.021344346165386992
+        ],
+        "not": "seed başına değerler nominal seed eşlemesi (G_s − S_s); GA kullanıcı düzeyi, seed varyansı hariç"
+      },
+      "uni100": {
+        "seed": {
+          "42": 0.023306222380443997,
+          "1234": 0.029849352111280925,
+          "2020": 0.03767687824877941
+        },
+        "ort": 0.03027748424683478,
+        "sd": 0.007194887793819386,
+        "kullanici_ort_fark": 0.030277484246834754,
+        "kullanici_GA95": [
+          0.025620164231493582,
+          0.034975920050316245
+        ],
+        "not": "seed başına değerler nominal seed eşlemesi (G_s − S_s); GA kullanıcı düzeyi, seed varyansı hariç"
+      },
+      "kang": {
+        "seed": {
+          "42": 0.023600304687963813,
+          "1234": 0.029730370300447118,
+          "2020": 0.03602845341695671
+        },
+        "ort": 0.029786376135122545,
+        "sd": 0.0062142636488670315,
+        "kullanici_ort_fark": 0.029786376135122555,
+        "kullanici_GA95": [
+          0.025600756238869673,
+          0.03395588778315854
+        ],
+        "not": "seed başına değerler nominal seed eşlemesi (G_s − S_s); GA kullanıcı düzeyi, seed varyansı hariç"
+      }
+    },
+    "hit@10": {
+      "full": {
+        "seed": {
+          "42": 0.03774834437086089,
+          "1234": 0.050662251655629154,
+          "2020": 0.06142384105960269
+        },
+        "ort": 0.04994481236203091,
+        "sd": 0.011854042568662182,
+        "kullanici_ort_fark": 0.049944812362030896,
+        "kullanici_GA95": [
+          0.04216335540838852,
+          0.0576158940397351
+        ],
+        "not": "seed başına değerler nominal seed eşlemesi (G_s − S_s); GA kullanıcı düzeyi, seed varyansı hariç"
+      },
+      "maskeli": {
+        "seed": {
+          "42": 0.03344370860927154,
+          "1234": 0.051655629139072845,
+          "2020": 0.05728476821192058
+        },
+        "ort": 0.047461368653421654,
+        "sd": 0.01246165705315257,
+        "kullanici_ort_fark": 0.047461368653421626,
+        "kullanici_GA95": [
+          0.039569536423841055,
+          0.0554083885209713
+        ],
+        "not": "seed başına değerler nominal seed eşlemesi (G_s − S_s); GA kullanıcı düzeyi, seed varyansı hariç"
+      },
+      "pop100": {
+        "seed": {
+          "42": -0.0006622516556291647,
+          "1234": 0.007781456953642407,
+          "2020": 0.018377483443708598
+        },
+        "ort": 0.008498896247240614,
+        "sd": 0.009540121462446776,
+        "kullanici_ort_fark": 0.008498896247240617,
+        "kullanici_GA95": [
+          0.0019315673289183224,
+          0.015011037527593817
+        ],
+        "not": "seed başına değerler nominal seed eşlemesi (G_s − S_s); GA kullanıcı düzeyi, seed varyansı hariç"
+      },
+      "uni100": {
+        "seed": {
+          "42": 0.013907284768211903,
+          "1234": 0.017549668874172197,
+          "2020": 0.025662251655629187
+        },
+        "ort": 0.019039735099337762,
+        "sd": 0.006017477432247134,
+        "kullanici_ort_fark": 0.01903973509933775,
+        "kullanici_GA95": [
+          0.013576158940397352,
+          0.02444812362030905
+        ],
+        "not": "seed başına değerler nominal seed eşlemesi (G_s − S_s); GA kullanıcı düzeyi, seed varyansı hariç"
+      },
+      "kang": {
+        "seed": {
+          "42": 0.016655629139072925,
+          "1234": 0.02006622516556278,
+          "2020": 0.02410596026490064
+        },
+        "ort": 0.02027593818984545,
+        "sd": 0.0037295902101349755,
+        "kullanici_ort_fark": 0.020275938189845476,
+        "kullanici_GA95": [
+          0.015364238410596026,
+          0.025143487858719647
+        ],
+        "not": "seed başına değerler nominal seed eşlemesi (G_s − S_s); GA kullanıcı düzeyi, seed varyansı hariç"
+      }
+    }
+  },
+  "oran_fark_G-S": {
+    "ndcg@10": {
+      "maskeli/full": {
+        "seed": {
+          "42": -0.07891246911382166,
+          "1234": -0.08846283921687825,
+          "2020": -0.11594513583348687
+        },
+        "ort": -0.09444014805472893,
+        "sd": 0.019226304033790154
+      },
+      "pop100/full": {
+        "seed": {
+          "42": -0.5685587948005124,
+          "1234": -0.6672063772416879,
+          "2020": -0.7181871702581715
+        },
+        "ort": -0.6513174474334572,
+        "sd": 0.07606908868497575
+      },
+      "uni100/full": {
+        "seed": {
+          "42": -0.6146575871880775,
+          "1234": -0.7882834495668529,
+          "2020": -0.9159939941031561
+        },
+        "ort": -0.7729783436193621,
+        "sd": 0.15125009829474623
+      },
+      "kang/full": {
+        "seed": {
+          "42": -0.6478033738918261,
+          "1234": -0.8342235439495185,
+          "2020": -0.9775715001433456
+        },
+        "ort": -0.81986613932823,
+        "sd": 0.16535221671769046
+      }
+    },
+    "hit@10": {
+      "maskeli/full": {
+        "seed": {
+          "42": -0.039779974097218895,
+          "1234": -0.029499221521733787,
+          "2020": -0.05775951531186885
+        },
+        "ort": -0.04234623697694051,
+        "sd": 0.014303857177421213
+      },
+      "pop100/full": {
+        "seed": {
+          "42": -0.32094234907690566,
+          "1234": -0.3890081421169507,
+          "2020": -0.45072877699059566
+        },
+        "ort": -0.3868930893948173,
+        "sd": 0.06491905963322263
+      },
+      "uni100/full": {
+        "seed": {
+          "42": -0.32490557303747014,
+          "1234": -0.42619260318027496,
+          "2020": -0.5134039888072772
+        },
+        "ort": -0.42150072167500746,
+        "sd": 0.09433675583237092
+      },
+      "kang/full": {
+        "seed": {
+          "42": -0.32148936065436473,
+          "1234": -0.42618583935271515,
+          "2020": -0.5282049195376559
+        },
+        "ort": -0.4252933731815786,
+        "sd": 0.10336066922677999
+      }
+    }
+  },
+  "kang_analitik": {
+    "42": {
+      "G": {
+        "E_ndcg@10": 0.6620370718524634,
+        "z": 0.2502410765870166,
+        "ana_ndcg@10": 0.6616612806231296
+      },
+      "L50": {
+        "E_ndcg@10": 0.6389083271769271,
+        "z": -0.3204971683647784,
+        "ana_ndcg@10": 0.6399727263566722
+      }
+    },
+    "1234": {
+      "G": {
+        "E_ndcg@10": 0.6660442946423837,
+        "z": -0.2217523125401917,
+        "ana_ndcg@10": 0.6658361444716179
+      },
+      "L50": {
+        "E_ndcg@10": 0.6363172882912026,
+        "z": -0.22032000707441418,
+        "ana_ndcg@10": 0.6363855109019477
+      }
+    },
+    "2020": {
+      "G": {
+        "E_ndcg@10": 0.6701601020559946,
+        "z": -1.0240110939383125,
+        "ana_ndcg@10": 0.6673034150256765
+      },
+      "L50": {
+        "E_ndcg@10": 0.6336458233355068,
+        "z": -0.4162019796633849,
+        "ana_ndcg@10": 0.6296536377366888
+      }
+    }
+  },
+  "saglama": {
+    "maskeli_le_full_ihlal": {
+      "42": {
+        "G": 0,
+        "L50": 0
+      },
+      "1234": {
+        "G": 0,
+        "L50": 0
+      },
+      "2020": {
+        "G": 0,
+        "L50": 0
+      }
+    },
+    "pop100_lt_uni100": {
+      "42": {
+        "GRU4Rec": true,
+        "SASRec_L50": true
+      },
+      "1234": {
+        "GRU4Rec": true,
+        "SASRec_L50": true
+      },
+      "2020": {
+        "GRU4Rec": true,
+        "SASRec_L50": true
+      }
+    },
+    "kang_gt_uni100": {
+      "42": {
+        "GRU4Rec": true,
+        "SASRec_L50": true
+      },
+      "1234": {
+        "GRU4Rec": true,
+        "SASRec_L50": true
+      },
+      "2020": {
+        "GRU4Rec": true,
+        "SASRec_L50": true
+      }
+    }
+  }
+}

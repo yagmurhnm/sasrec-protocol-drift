@@ -1,0 +1,112 @@
+{
+  "zaman_utc": "2026-10-09T08:52:55+00:00",
+  "seed": 1234,
+  "karar": "UYUMLU",
+  "tolerans": 0.001,
+  "abs_fark_val_ndcg@10": 0.0,
+  "h01_kural1_0.0005": true,
+  "kayitli_kaynak": {
+    "dosya": "sonuclar/muhurlu/kaynak/turetilmis_seed_1234_results.json",
+    "sha256": "efe5122c2fb5e3e8fb1bfda10f89fcae820c6fced0f689ac0b4791cbaa11236c"
+  },
+  "kayitli_val": {
+    "ndcg@10": 0.144,
+    "recall@10": 0.272,
+    "mrr@10": 0.1052,
+    "precision@10": 0.0272
+  },
+  "yeniden_val": {
+    "recall@10": 0.272,
+    "mrr@10": 0.1052,
+    "ndcg@10": 0.144,
+    "hit@10": 0.272,
+    "precision@10": 0.0272
+  },
+  "fark_val": {
+    "ndcg@10": 0.0,
+    "recall@10": 0.0,
+    "mrr@10": 0.0,
+    "precision@10": 0.0
+  },
+  "kullanici_bazli_kontrol": {
+    "ndcg@10_ortalama": 0.143952,
+    "hit@10_ortalama": 0.27202,
+    "recbole_ile_fark_ndcg": -4.8e-05,
+    "n_kullanici": 6040,
+    "top10_icinde_esit_skorlu": 0
+  },
+  "checkpoint": {
+    "best": {
+      "yol": "rakip/checkpoints/seed_1234/SASRec-best.pth",
+      "sha256": "2a973105d36641d54374d78542559abd5d5bf2f8438c06bf10bd029d090f5e82",
+      "epoch": 49,
+      "best_valid_score": 0.144
+    },
+    "last": {
+      "yol": "rakip/checkpoints/seed_1234/SASRec-last.pth",
+      "sha256": "43a9c73511ec020d0c41e1bc9bc47ca45dcaf40d444f1ef57b517bbe92af26f3",
+      "epoch": 60,
+      "finished": true,
+      "best_valid_result": {
+        "recall@10": 0.272,
+        "mrr@10": 0.1052,
+        "ndcg@10": 0.144,
+        "hit@10": 0.272,
+        "precision@10": 0.0272
+      }
+    },
+    "ckpt_best_valid_score_ile_fark": 0.0
+  },
+  "config_farki_yol_cihaz_haric": {},
+  "egitim_config_dict": {
+    "reproducibility": true,
+    "data_path": "dataset/",
+    "load_col": {
+      "inter": [
+        "user_id",
+        "item_id",
+        "timestamp"
+      ]
+    },
+    "train_neg_sample_args": null,
+    "epochs": 300,
+    "stopping_step": 10,
+    "metrics": [
+      "Recall",
+      "MRR",
+      "NDCG",
+      "Hit",
+      "Precision"
+    ],
+    "topk": [
+      10
+    ],
+    "valid_metric": "NDCG@10",
+    "seed": 1234,
+    "checkpoint_dir": "/content/drive/MyDrive/SASRec_ml1m/seed_1234"
+  },
+  "veri": {
+    "inter_sha256": "e943abb91013a54c385828fdf5ab4ce49e957ca3a772adb30cde2a7d5539b389",
+    "user_num": 6041,
+    "item_num": 3707,
+    "inter_num": 994169,
+    "n_valid": 6040,
+    "veri_hazirlama_sn": 6.2
+  },
+  "gecmis_maskeleme": "YOK — RecBole 1.2.1 FullSortEvalDataLoader sıralı modelde history_index=None (data/dataloader/general_dataloader.py collate_fn), trainer._full_sort_batch_eval yalnız padding öğesi 0'ı -inf yapar.",
+  "ortam": {
+    "python": "3.9.6",
+    "torch": "2.8.0",
+    "recbole": "1.2.1",
+    "numpy": "1.26.4",
+    "platform": "macOS-26.6.2-arm64-arm-64bit",
+    "PYTHONHASHSEED": "0",
+    "deterministic": true
+  },
+  "sure": {
+    "toplam_sn": 8.5,
+    "valid_eval_sn": 0.55,
+    "test_eval_sn": 0.48
+  },
+  "egitim_suresi_notu": "Makine-ölçümlü eğitim süresi yok (önceki çalışma süre kaydetmedi). Ekran görüntülerinden yaklaşık T4 ~1 dk 39 sn – 1 dk 50 sn/epoch (SUREC-RAPORU.md); metrics.json'a yazılmadı (null)."
+}

@@ -1,0 +1,54 @@
+{
+  "zaman_utc": "2026-10-14T19:37:01+00:00",
+  "kontrol": "SINIR_A3",
+  "seed": 42,
+  "etiket": "makale sonrası sınırlılık kontrolü",
+  "duman": 0,
+  "cihaz_istenen": "cpu",
+  "onkayit": {
+    "dosya": "varyantlar/SINIR_A3/BEKLENTI.md",
+    "sha256": "50c9f2cb75cd733981466b4693f431edbd55e204a31faf00060c62e8a5d74d47",
+    "muhurle_esit": true
+  },
+  "betik_sha256": "176f875231cedeb05778c0fd5c94dce67aced80681a2196e670d97fbcb59ae6e",
+  "ortak_sha256": "521b0a016bbbc4febc25490c6e62b96dcad9a0667c8b66c99d55cf1f12d325f3",
+  "muhur": {
+    "rakip/checkpoints/seed_42/SASRec-best.pth": {
+      "sha256": "0e51d004e9a56ba255874613a6b59a4ba69875706a0d9ba3368d7bd3116cfae0",
+      "muhur": "0e51d004e9a56ba255874613a6b59a4ba69875706a0d9ba3368d7bd3116cfae0",
+      "esit": true
+    },
+    "rakip/checkpoints/seed_42/SASRec-last.pth": {
+      "sha256": "6588ed3b016992bd5fbbdf4fce9df5094f6aa956f1abd2f6a0c5ebbfea0412c5",
+      "muhur": "6588ed3b016992bd5fbbdf4fce9df5094f6aa956f1abd2f6a0c5ebbfea0412c5",
+      "esit": true
+    }
+  },
+  "config_farki": [],
+  "kimlik": {
+    "girdi_f32_recbole_ile_ayni": true,
+    "hedef_f32_preds_ile_ayni": true,
+    "full_sira_farkli": 0,
+    "maskeli_sira_farkli": 0,
+    "full_4hane": true,
+    "maskeli_ndcg_esit": true,
+    "gecti": true,
+    "degisen_n": 1978,
+    "degisen_1978": true
+  },
+  "ortam": {
+    "python": "3.9.6",
+    "torch": "2.8.0",
+    "numpy": "1.26.4",
+    "recbole": "1.2.1",
+    "platform": "macOS-26.6.2-arm64-arm-64bit",
+    "PYTHONHASHSEED": "0",
+    "deterministic": true,
+    "cuda": false
+  },
+  "sure": {
+    "veri_sn": 6.4,
+    "gecis_sn": 1.2,
+    "toplam_sn": 10.0
+  }
+}

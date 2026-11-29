@@ -1,0 +1,245 @@
+{
+  "run": "baseline_L50_tam_s2020",
+  "model": "SASRec",
+  "ckpt": "ckpt/baseline_L50_tam_s2020/SASRec-best.pth",
+  "n": 6040,
+  "k2_ckpt_vs_yerel_config": {
+    "MAX_ITEM_LIST_LENGTH": {
+      "ckpt": "50",
+      "yerel": "50",
+      "ayni": true
+    },
+    "eval_args": {
+      "ckpt": "{'split': {'LS': 'valid_and_test'}, 'order': 'TO', 'group_by': 'user', 'mode': {'valid': 'full', 'test': 'full'}}",
+      "yerel": "{'split': {'LS': 'valid_and_test'}, 'order': 'TO', 'group_by': 'user', 'mode': {'valid': 'full', 'test': 'full'}}",
+      "ayni": true
+    },
+    "metrics": {
+      "ckpt": "['Recall', 'MRR', 'NDCG', 'Hit', 'Precision']",
+      "yerel": "['Recall', 'MRR', 'NDCG', 'Hit', 'Precision']",
+      "ayni": true
+    },
+    "topk": {
+      "ckpt": "[10]",
+      "yerel": "[10]",
+      "ayni": true
+    },
+    "valid_metric": {
+      "ckpt": "'NDCG@10'",
+      "yerel": "'NDCG@10'",
+      "ayni": true
+    },
+    "train_neg_sample_args": {
+      "ckpt": "{'distribution': 'none', 'sample_num': 'none', 'alpha': 'none', 'dynamic': False, 'candidate_num': 0}",
+      "yerel": "{'distribution': 'none', 'sample_num': 'none', 'alpha': 'none', 'dynamic': False, 'candidate_num': 0}",
+      "ayni": true
+    },
+    "loss_type": {
+      "ckpt": "'CE'",
+      "yerel": "'CE'",
+      "ayni": true
+    },
+    "embedding_size": {
+      "ckpt": "None",
+      "yerel": "None",
+      "ayni": true
+    },
+    "hidden_size": {
+      "ckpt": "64",
+      "yerel": "64",
+      "ayni": true
+    },
+    "num_layers": {
+      "ckpt": "None",
+      "yerel": "None",
+      "ayni": true
+    },
+    "dropout_prob": {
+      "ckpt": "None",
+      "yerel": "None",
+      "ayni": true
+    },
+    "hidden_dropout_prob": {
+      "ckpt": "0.5",
+      "yerel": "0.5",
+      "ayni": true
+    },
+    "attn_dropout_prob": {
+      "ckpt": "0.5",
+      "yerel": "0.5",
+      "ayni": true
+    },
+    "n_layers": {
+      "ckpt": "2",
+      "yerel": "2",
+      "ayni": true
+    },
+    "n_heads": {
+      "ckpt": "2",
+      "yerel": "2",
+      "ayni": true
+    },
+    "inner_size": {
+      "ckpt": "256",
+      "yerel": "256",
+      "ayni": true
+    },
+    "train_batch_size": {
+      "ckpt": "2048",
+      "yerel": "2048",
+      "ayni": true
+    },
+    "eval_batch_size": {
+      "ckpt": "4096",
+      "yerel": "4096",
+      "ayni": true
+    },
+    "learning_rate": {
+      "ckpt": "0.001",
+      "yerel": "0.001",
+      "ayni": true
+    },
+    "weight_decay": {
+      "ckpt": "0.0",
+      "yerel": "0.0",
+      "ayni": true
+    },
+    "epochs": {
+      "ckpt": "300",
+      "yerel": "300",
+      "ayni": true
+    },
+    "stopping_step": {
+      "ckpt": "10",
+      "yerel": "10",
+      "ayni": true
+    },
+    "eval_step": {
+      "ckpt": "1",
+      "yerel": "1",
+      "ayni": true
+    },
+    "load_col": {
+      "ckpt": "{'inter': ['user_id', 'item_id', 'timestamp']}",
+      "yerel": "{'inter': ['user_id', 'item_id', 'timestamp']}",
+      "ayni": true
+    },
+    "enable_amp": {
+      "ckpt": "False",
+      "yerel": "False",
+      "ayni": true
+    },
+    "ITEM_LIST_LENGTH_FIELD": {
+      "ckpt": "'item_length'",
+      "yerel": "'item_length'",
+      "ayni": true
+    },
+    "LIST_SUFFIX": {
+      "ckpt": "'_list'",
+      "yerel": "'_list'",
+      "ayni": true
+    },
+    "user_inter_num_interval": {
+      "ckpt": "'[0,inf)'",
+      "yerel": "'[0,inf)'",
+      "ayni": true
+    },
+    "item_inter_num_interval": {
+      "ckpt": "'[0,inf)'",
+      "yerel": "'[0,inf)'",
+      "ayni": true
+    },
+    "val_interval": {
+      "ckpt": "None",
+      "yerel": "None",
+      "ayni": true
+    },
+    "filter_inter_by_user_or_item": {
+      "ckpt": "True",
+      "yerel": "True",
+      "ayni": true
+    },
+    "repeatable": {
+      "ckpt": "True",
+      "yerel": "True",
+      "ayni": true
+    },
+    "loss_decimal_place": {
+      "ckpt": "4",
+      "yerel": "4",
+      "ayni": true
+    },
+    "metric_decimal_place": {
+      "ckpt": "4",
+      "yerel": "4",
+      "ayni": true
+    }
+  },
+  "k2_hepsi_ayni": true,
+  "kimlik": {
+    "resmi_metrik": {
+      "recall@10": {
+        "colab": 0.2611,
+        "cpu": 0.2611,
+        "ayni_4": true
+      },
+      "mrr@10": {
+        "colab": 0.1023,
+        "cpu": 0.1023,
+        "ayni_4": true
+      },
+      "ndcg@10": {
+        "colab": 0.1393,
+        "cpu": 0.1393,
+        "ayni_4": true
+      },
+      "hit@10": {
+        "colab": 0.2611,
+        "cpu": 0.2611,
+        "ayni_4": true
+      },
+      "precision@10": {
+        "colab": 0.0261,
+        "cpu": 0.0261,
+        "ayni_4": true
+      }
+    },
+    "resmi_hepsi_ayni_4": true,
+    "kullanici_ort_cpu": 0.139269,
+    "kullanici_ort_colab": null,
+    "kullanici_ort_colab_csv": 0.139269,
+    "kullanici_ort_ayni_6": true,
+    "sira_farkli_n": 0,
+    "max_abs_dsira": 0,
+    "top10_sinir_gecen": 0,
+    "ornek_ndcg_fark_toplami": 0.0,
+    "sapmalar": []
+  },
+  "girdi_yolu": {
+    "hedef_eslesme_n": 6040,
+    "hedef_girdide_n": 0,
+    "hedef_gecmiste_n": 0,
+    "uzunluk_ok_n": 6040,
+    "girdi_son_L_esit_n": 6040,
+    "dolgu_sag_sifir_n": 6040,
+    "girdi_uzunlugu_dagilim": {
+      "min": 18,
+      "max": 50,
+      "L_dolu_n": 4205
+    },
+    "nedensellik_dolguya_hedef_max_abs_fark": 0.0,
+    "nedensellik_sinanan_satir": 1835,
+    "paketli_gru_son_durum_max_abs_fark": null,
+    "esit_skorlu_kullanici_n": 0
+  },
+  "maskeli": {
+    "ndcg_full": 0.13926851830509376,
+    "ndcg_maskeli": 0.1862539272971103,
+    "hit_full": 0.26109271523178806,
+    "hit_maskeli": 0.322682119205298,
+    "h10_ort_gecmis_top10": 3.3642384105960264,
+    "gecmis_ustte_ort": 37.850331125827815,
+    "gecmis_ustte_medyan": 9.0,
+    "maskeli_gt_full_n": 0
+  }
+}

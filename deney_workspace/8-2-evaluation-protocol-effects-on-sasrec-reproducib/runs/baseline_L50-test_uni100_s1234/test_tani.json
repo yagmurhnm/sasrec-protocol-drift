@@ -1,0 +1,140 @@
+{
+  "zaman_utc": "2026-10-12T20:22:59+00:00",
+  "seed": 1234,
+  "protokol": "uni100",
+  "mod": "uni100",
+  "maske_tanimi": null,
+  "override": {
+    "dosya": "varyantlar/H01_uni100/override.yaml",
+    "sha256": "cd6f6d74d9830fd8814e9e26dc1bec8e952fa75d373a13ea291886cd58c2dc02",
+    "icerik": {
+      "eval_args": {
+        "split": {
+          "LS": "valid_and_test"
+        },
+        "order": "TO",
+        "group_by": "user",
+        "mode": {
+          "valid": "uni100",
+          "test": "uni100"
+        }
+      }
+    }
+  },
+  "checkpoint": {
+    "yol": "ckpt/baseline_L50_tam_s1234/SASRec-best.pth",
+    "sha256": "e8ce6aacf791c9573276843f1fa881e5dca2ace25f51329bd612a23f66e77160",
+    "cfg_kaynagi": "runs/baseline_L50_tam_s1234/h03_ayrinti.json",
+    "cfg_sha256": null,
+    "muhur": "sonuclar/muhurlu/H03_MUHUR.json",
+    "en_iyi_epoch": 39,
+    "best_valid_score_ckpt": 0.1424
+  },
+  "config_farki_yol_cihaz_haric": {
+    "eval_args": {
+      "egitim": {
+        "split": {
+          "LS": "valid_and_test"
+        },
+        "order": "TO",
+        "group_by": "user",
+        "mode": {
+          "valid": "full",
+          "test": "full"
+        }
+      },
+      "simdi": {
+        "split": {
+          "LS": "valid_and_test"
+        },
+        "order": "TO",
+        "group_by": "user",
+        "mode": {
+          "valid": "uni100",
+          "test": "uni100"
+        }
+      }
+    },
+    "test_neg_sample_args": {
+      "egitim": {
+        "distribution": "uniform",
+        "sample_num": "none"
+      },
+      "simdi": {
+        "distribution": "uniform",
+        "sample_num": 100
+      }
+    },
+    "valid_neg_sample_args": {
+      "egitim": {
+        "distribution": "uniform",
+        "sample_num": "none"
+      },
+      "simdi": {
+        "distribution": "uniform",
+        "sample_num": 100
+      }
+    }
+  },
+  "recbole_valid": {
+    "recall@10": 0.8159,
+    "mrr@10": 0.5409,
+    "ndcg@10": 0.6072,
+    "hit@10": 0.8159,
+    "precision@10": 0.0816
+  },
+  "recbole_test": {
+    "recall@10": 0.7823,
+    "mrr@10": 0.5102,
+    "ndcg@10": 0.5756,
+    "hit@10": 0.7823,
+    "precision@10": 0.0782
+  },
+  "kullanici_bazli": {
+    "valid": {
+      "n": 6040,
+      "ndcg@10": 0.6072183292017973,
+      "hit@10": 0.8158940397350993,
+      "mrr@10": 0.5408831336066435
+    },
+    "test": {
+      "n": 6040,
+      "ndcg@10": 0.5756021130944748,
+      "hit@10": 0.7822847682119205,
+      "mrr@10": 0.5101537369914853
+    }
+  },
+  "max_abs_fark_recbole": 4.6263008514735304e-05,
+  "valid_kontrolu": {
+    "kaynak": "runs/baseline_L50_uni100_s1234/metrics.json val_ndcg@10 + negatif_sha256 (H03 ikincil)",
+    "beklenen_valid_ndcg@10": 0.6072,
+    "olculen_valid_ndcg@10": 0.6072,
+    "valid_esit": true,
+    "valid_negatif_sha256": "7e237c4e04edc88d4134c1dc1c7c3e993fcc1cca334c2c73a742675b50213ff4",
+    "valid_negatif_sha256_esit": true
+  },
+  "negatif_sha256": {
+    "valid": "7e237c4e04edc88d4134c1dc1c7c3e993fcc1cca334c2c73a742675b50213ff4",
+    "test": "9d00b9e61f637e61bfc0c9bfd3a155bd9c52b9db33bb4e4cf61e8ae8f9460e83"
+  },
+  "veri": {
+    "user_num": 6041,
+    "item_num": 3707,
+    "veri_hazirlama_sn": 6.1
+  },
+  "ortam": {
+    "python": "3.9.6",
+    "torch": "2.8.0",
+    "recbole": "1.2.1",
+    "numpy": "1.26.4",
+    "platform": "macOS-26.6.2-arm64-arm-64bit",
+    "PYTHONHASHSEED": "0",
+    "deterministic": true,
+    "torch_threads": 5
+  },
+  "sure": {
+    "toplam_sn": 97.3,
+    "valid_sn": 45.02,
+    "test_sn": 44.96
+  }
+}

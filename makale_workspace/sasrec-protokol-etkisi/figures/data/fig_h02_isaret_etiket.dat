@@ -1,0 +1,6 @@
+y lbl
+0 {$\Delta$ P2$-$P1, sample mean}
+1 {$\Delta$ P2$-$P1, user mean}
+2 {weighting (Shapley)}
+3 {split, same P2 users (Shapley)}
+4 {population (P2 users vs all 6{,}040)}

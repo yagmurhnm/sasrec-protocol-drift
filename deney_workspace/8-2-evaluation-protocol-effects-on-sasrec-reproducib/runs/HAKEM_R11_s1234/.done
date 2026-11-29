@@ -1,0 +1,28 @@
+{
+  "rc": 0,
+  "sure_sn": 470.8,
+  "bitis": "2026-10-14T10:57:57",
+  "metrics_var": true,
+  "metrics": {
+    "egitim_sure_sn": null,
+    "epoch_sure_sn": null,
+    "tepe_bellek_mb": null,
+    "cihaz": "cpu (arm64) — yalnız çıkarım (hakem R11)",
+    "param_sayisi": 340544,
+    "degerlendirme_sure_sn": 454.6,
+    "hakem_r11_kimlik_gecti": 1,
+    "duman_n": 0,
+    "hakem_r11_pop100_ndcg@10_ort5": 0.4834433200372986,
+    "hakem_r11_pop100_ndcg@10_sd5": 0.0017416382507286017,
+    "hakem_r11_pop100_ndcg@10_ana": 0.4836954097067881,
+    "hakem_r11_pop100_hit@10_ort5": 0.7061920529801323,
+    "hakem_r11_pop100_hit@10_sd5": 0.0018789749614716504,
+    "hakem_r11_pop100_hit@10_ana": 0.7077814569536424,
+    "hakem_r11_uni100_ndcg@10_ort5": 0.613570115236253,
+    "hakem_r11_uni100_ndcg@10_sd5": 0.001793888781271813,
+    "hakem_r11_uni100_ndcg@10_ana": 0.6110641088892005,
+    "hakem_r11_uni100_hit@10_ort5": 0.8200331125827814,
+    "hakem_r11_uni100_hit@10_sd5": 0.0009724619308336884,
+    "hakem_r11_uni100_hit@10_ana": 0.8197019867549669
+  }
+}

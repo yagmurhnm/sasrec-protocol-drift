@@ -1,0 +1,108 @@
+[yerel] başlangıç 2026-10-14T10:40:15
+{"zaman_utc": "2026-10-14T07:40:15Z", "kosum_yeri": "yerel CPU (M3 Pro), Colab yerine kullanıcı kararıyla (2026-10-14)", "sha256": {"varyantlar/HAKEM_R11/BEKLENTI.md": "bdde075478bc3a0eec0e08f5d8ceea4a8a68b1a48e3d4c5d52eb0517dce0b250", "varyantlar/HAKEM_R12/BEKLENTI.md": "6b5922abca7e0aa9a2ae8de6c05e6e2cee884949fbe1721ccb87108d704984d3", "varyantlar/HAKEM_R14/BEKLENTI.md": "4560485d91ef0d519d50548f1c17fcf686a6e13821ad2200952f2eab3aaff72b", "varyantlar/HAKEM_ortak/ONKAYIT_MUHUR.txt": "3007f932d2c953bedef4f50f0710d1938136e49de0f2c4749fcd6a5dcf97db3b", "varyantlar/HAKEM_ortak/ortak.py": "521b0a016bbbc4febc25490c6e62b96dcad9a0667c8b66c99d55cf1f12d325f3", "varyantlar/HAKEM_ortak/revizyon_kontrol.py": "348877bddfa3bc499afc3272fa24d4024199510d50f6eaa53a987c92fd1f7a28", "colab/revizyon-paket.zip": "8da4ee82025388857c31335151596557b63e844af680157bba754ec4e70d706b", "colab/revizyon-kontrol.ipynb": "647108fbeffbf0962bad92d63edeef512927231afa23df8c85e3563b406377da"}}
+[yerel] 10:40:16 HAKEM_R14_s42
+[yerel]   rc=0
+[yerel]     [r14] kimlik: V0 sıra farkı 1, K50@49↔D2 0, K200@199↔V0 (k≥200) 0 → GEÇTİ
+[yerel]     [r14] s42 V0        NDCG 0.1391 | >50 0.1230
+[yerel]     [r14] s42 K50@49    NDCG 0.1348 | >50 0.1201
+[yerel]     [r14] s42 K50@99    NDCG 0.1296 | >50 0.1154
+[yerel]     [r14] s42 K50@199   NDCG 0.1322 | >50 0.1186
+[yerel]     [r14] s42 K100@99   NDCG 0.1325 | >50 0.1195
+[yerel]     [r14] s42 K200@199  NDCG 0.1353 | >50 0.1230
+[yerel]     [r14] s42 L50       NDCG 0.1447 | >50 0.1267
+[yerel] 10:40:41 HAKEM_R14_s1234
+[yerel]   rc=0
+[yerel]     [r14] kimlik: V0 sıra farkı 1, K50@49↔D2 0, K200@199↔V0 (k≥200) 0 → GEÇTİ
+[yerel]     [r14] s1234 V0        NDCG 0.1372 | >50 0.1195
+[yerel]     [r14] s1234 K50@49    NDCG 0.1348 | >50 0.1191
+[yerel]     [r14] s1234 K50@99    NDCG 0.1301 | >50 0.1162
+[yerel]     [r14] s1234 K50@199   NDCG 0.1318 | >50 0.1177
+[yerel]     [r14] s1234 K100@99   NDCG 0.1316 | >50 0.1184
+[yerel]     [r14] s1234 K200@199  NDCG 0.1327 | >50 0.1190
+[yerel]     [r14] s1234 L50       NDCG 0.1424 | >50 0.1270
+[yerel] 10:41:08 HAKEM_R14_s2020
+[yerel]   rc=0
+[yerel]     [r14] kimlik: V0 sıra farkı 0, K50@49↔D2 0, K200@199↔V0 (k≥200) 0 → GEÇTİ
+[yerel]     [r14] s2020 V0        NDCG 0.1379 | >50 0.1207
+[yerel]     [r14] s2020 K50@49    NDCG 0.1359 | >50 0.1208
+[yerel]     [r14] s2020 K50@99    NDCG 0.1288 | >50 0.1143
+[yerel]     [r14] s2020 K50@199   NDCG 0.1303 | >50 0.1159
+[yerel]     [r14] s2020 K100@99   NDCG 0.1319 | >50 0.1187
+[yerel]     [r14] s2020 K200@199  NDCG 0.1330 | >50 0.1197
+[yerel]     [r14] s2020 L50       NDCG 0.1393 | >50 0.1260
+[yerel] 10:41:34 HAKEM_R12_s42
+[yerel]   rc=0
+[yerel]     [r12] kimlik: full sıra farkı 0, maskeli sıra farkı 0 → GEÇTİ
+[yerel]     [r12] s42 neg_seed 42: Kang NDCG 0.6390 HR 0.8321 (kötümser 0.6339)
+[yerel]     [r12] s42 neg_seed 101: Kang NDCG 0.6372 HR 0.8280 (kötümser 0.6310)
+[yerel]     [r12] s42 neg_seed 202: Kang NDCG 0.6398 HR 0.8311 (kötümser 0.6348)
+[yerel]     [r12] s42 neg_seed 303: Kang NDCG 0.6393 HR 0.8325 (kötümser 0.6338)
+[yerel]     [r12] s42 neg_seed 404: Kang NDCG 0.6422 HR 0.8306 (kötümser 0.6355)
+[yerel] 10:41:48 HAKEM_R12_s1234
+[yerel]   rc=0
+[yerel]     [r12] kimlik: full sıra farkı 0, maskeli sıra farkı 0 → GEÇTİ
+[yerel]     [r12] s1234 neg_seed 1234: Kang NDCG 0.6406 HR 0.8333 (kötümser 0.6353)
+[yerel]     [r12] s1234 neg_seed 101: Kang NDCG 0.6411 HR 0.8354 (kötümser 0.6352)
+[yerel]     [r12] s1234 neg_seed 202: Kang NDCG 0.6401 HR 0.8338 (kötümser 0.6354)
+[yerel]     [r12] s1234 neg_seed 303: Kang NDCG 0.6404 HR 0.8336 (kötümser 0.6349)
+[yerel]     [r12] s1234 neg_seed 404: Kang NDCG 0.6431 HR 0.8331 (kötümser 0.6364)
+[yerel] 10:42:02 HAKEM_R12_s2020
+[yerel]   rc=0
+[yerel]     [r12] kimlik: full sıra farkı 0, maskeli sıra farkı 0 → GEÇTİ
+[yerel]     [r12] s2020 neg_seed 2020: Kang NDCG 0.6383 HR 0.8280 (kötümser 0.6326)
+[yerel]     [r12] s2020 neg_seed 101: Kang NDCG 0.6401 HR 0.8310 (kötümser 0.6337)
+[yerel]     [r12] s2020 neg_seed 202: Kang NDCG 0.6402 HR 0.8343 (kötümser 0.6352)
+[yerel]     [r12] s2020 neg_seed 303: Kang NDCG 0.6404 HR 0.8326 (kötümser 0.6350)
+[yerel]     [r12] s2020 neg_seed 404: Kang NDCG 0.6425 HR 0.8323 (kötümser 0.6359)
+[yerel] 10:42:16 HAKEM_R11_s42
+[yerel]   rc=0
+[yerel]     [r11] s42 pop100 neg_seed 42: NDCG 0.4799 HR 0.7081 (45.6s, n=6040)
+[yerel]     [r11] kimlik pop100: GEÇTİ (sıra farkı 0, negatif parmak izi True)
+[yerel]     [r11] s42 pop100 neg_seed 101: NDCG 0.4815 HR 0.7051 (45.7s, n=6040)
+[yerel]     [r11] s42 pop100 neg_seed 202: NDCG 0.4805 HR 0.7045 (45.7s, n=6040)
+[yerel]     [r11] s42 pop100 neg_seed 303: NDCG 0.4812 HR 0.7073 (45.7s, n=6040)
+[yerel]     [r11] s42 pop100 neg_seed 404: NDCG 0.4833 HR 0.7041 (45.7s, n=6040)
+[yerel]     [r11] s42 uni100 neg_seed 42: NDCG 0.6088 HR 0.8166 (45.4s, n=6040)
+[yerel]     [r11] kimlik uni100: GEÇTİ (sıra farkı 0, negatif parmak izi True)
+[yerel]     [r11] s42 uni100 neg_seed 101: NDCG 0.6141 HR 0.8209 (45.3s, n=6040)
+[yerel]     [r11] s42 uni100 neg_seed 202: NDCG 0.6086 HR 0.8180 (45.1s, n=6040)
+[yerel]     [r11] s42 uni100 neg_seed 303: NDCG 0.6114 HR 0.8189 (45.2s, n=6040)
+[yerel]     [r11] s42 uni100 neg_seed 404: NDCG 0.6080 HR 0.8175 (45.1s, n=6040)
+[yerel] 10:50:07 HAKEM_R11_s1234
+[yerel]   rc=0
+[yerel]     [r11] s1234 pop100 neg_seed 1234: NDCG 0.4837 HR 0.7078 (45.5s, n=6040)
+[yerel]     [r11] kimlik pop100: GEÇTİ (sıra farkı 0, negatif parmak izi True)
+[yerel]     [r11] s1234 pop100 neg_seed 101: NDCG 0.4820 HR 0.7055 (45.8s, n=6040)
+[yerel]     [r11] s1234 pop100 neg_seed 202: NDCG 0.4829 HR 0.7061 (45.6s, n=6040)
+[yerel]     [r11] s1234 pop100 neg_seed 303: NDCG 0.4823 HR 0.7035 (45.6s, n=6040)
+[yerel]     [r11] s1234 pop100 neg_seed 404: NDCG 0.4863 HR 0.7081 (45.5s, n=6040)
+[yerel]     [r11] s1234 uni100 neg_seed 1234: NDCG 0.6111 HR 0.8197 (45.4s, n=6040)
+[yerel]     [r11] kimlik uni100: GEÇTİ (sıra farkı 0, negatif parmak izi True)
+[yerel]     [r11] s1234 uni100 neg_seed 101: NDCG 0.6161 HR 0.8210 (45.2s, n=6040)
+[yerel]     [r11] s1234 uni100 neg_seed 202: NDCG 0.6134 HR 0.8185 (45.2s, n=6040)
+[yerel]     [r11] s1234 uni100 neg_seed 303: NDCG 0.6138 HR 0.8202 (45.5s, n=6040)
+[yerel]     [r11] s1234 uni100 neg_seed 404: NDCG 0.6134 HR 0.8207 (45.3s, n=6040)
+[yerel] 10:57:57 HAKEM_R11_s2020
+[yerel]   rc=0
+[yerel]     [r11] s2020 pop100 neg_seed 2020: NDCG 0.4859 HR 0.7078 (45.4s, n=6040)
+[yerel]     [r11] kimlik pop100: GEÇTİ (sıra farkı 0, negatif parmak izi True)
+[yerel]     [r11] s2020 pop100 neg_seed 101: NDCG 0.4825 HR 0.7040 (45.3s, n=6040)
+[yerel]     [r11] s2020 pop100 neg_seed 202: NDCG 0.4847 HR 0.7094 (45.7s, n=6040)
+[yerel]     [r11] s2020 pop100 neg_seed 303: NDCG 0.4841 HR 0.7084 (45.4s, n=6040)
+[yerel]     [r11] s2020 pop100 neg_seed 404: NDCG 0.4871 HR 0.7103 (45.4s, n=6040)
+[yerel]     [r11] s2020 uni100 neg_seed 2020: NDCG 0.6117 HR 0.8202 (45.2s, n=6040)
+[yerel]     [r11] kimlik uni100: GEÇTİ (sıra farkı 0, negatif parmak izi True)
+[yerel]     [r11] s2020 uni100 neg_seed 101: NDCG 0.6140 HR 0.8207 (45.2s, n=6040)
+[yerel]     [r11] s2020 uni100 neg_seed 202: NDCG 0.6108 HR 0.8185 (45.0s, n=6040)
+[yerel]     [r11] s2020 uni100 neg_seed 303: NDCG 0.6105 HR 0.8210 (45.0s, n=6040)
+[yerel]     [r11] s2020 uni100 neg_seed 404: NDCG 0.6106 HR 0.8179 (45.0s, n=6040)
+[yerel] 11:05:46 birlestir R14
+[birlestir] R14 → /Users/yagmurbetultugcu/Desktop/ostimtech/YZL516-YapayZeka/yzmakaleuretimskill/deney_workspace/8-2-evaluation-protocol-effects-on-sasrec-reproducib/sonuclar/HAKEM_R14.json | okuma: R14-Ç M-RB'nin öngörüsü tutmadı (kaydırma dağılım dışı olduğundan kesin çürütme sayılmaz)
+[yerel]   rc=0
+[yerel] 11:05:51 birlestir R12
+[birlestir] R12 → /Users/yagmurbetultugcu/Desktop/ostimtech/YZL516-YapayZeka/yzmakaleuretimskill/deney_workspace/8-2-evaluation-protocol-effects-on-sasrec-reproducib/sonuclar/HAKEM_R12.json | okuma: K1 basamak tutarlı (Kang > RecBole uni100, her seed)
+[yerel]   rc=0
+[yerel] 11:05:52 birlestir R11
+[birlestir] R11 → /Users/yagmurbetultugcu/Desktop/ostimtech/YZL516-YapayZeka/yzmakaleuretimskill/deney_workspace/8-2-evaluation-protocol-effects-on-sasrec-reproducib/sonuclar/HAKEM_R11.json | okuma: {'pop100': 'N1 çekiliş bileşeni büyük (sd_neg ≥ 0.5·sd_model_ana)', 'uni100': 'N1 çekiliş bileşeni büyük (sd_neg ≥ 0.5·sd_model_ana)'}
+[yerel]   rc=0
+[yerel] bitiş 2026-10-14T11:05:53

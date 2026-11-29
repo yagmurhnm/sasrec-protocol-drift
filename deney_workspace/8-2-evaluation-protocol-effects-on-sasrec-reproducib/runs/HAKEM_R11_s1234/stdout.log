@@ -1,0 +1,43 @@
+# 2026-10-14T10:50:07 $ /Users/yagmurbetultugcu/Desktop/ostimtech/YZL516-YapayZeka/.venv/bin/python varyantlar/HAKEM_ortak/revizyon_kontrol.py r11 --seed 1234 --cihaz cpu --out /Users/yagmurbetultugcu/Desktop/ostimtech/YZL516-YapayZeka/yzmakaleuretimskill/deney_workspace/8-2-evaluation-protocol-effects-on-sasrec-reproducib/runs/HAKEM_R11_s1234/metrics.json
+command line args [r11 --seed 1234 --cihaz cpu --out /Users/yagmurbetultugcu/Desktop/ostimtech/YZL516-YapayZeka/yzmakaleuretimskill/deney_workspace/8-2-evaluation-protocol-effects-on-sasrec-reproducib/runs/HAKEM_R11_s1234/metrics.json] will not be used in RecBole
+/Users/yagmurbetultugcu/Desktop/ostimtech/YZL516-YapayZeka/.venv/lib/python3.9/site-packages/recbole/data/dataset/dataset.py:648: FutureWarning: A value is trying to be set on a copy of a DataFrame or Series through chained assignment using an inplace method.
+The behavior will change in pandas 3.0. This inplace method will never work because the intermediate object on which we are setting values always behaves as a copy.
+
+For example, when doing 'df[col].method(value, inplace=True)', try using 'df.method({col: value}, inplace=True)' or df[col] = df[col].method(value) instead, to perform the operation inplace on the original object.
+
+
+  feat[field].fillna(value=0, inplace=True)
+/Users/yagmurbetultugcu/Desktop/ostimtech/YZL516-YapayZeka/.venv/lib/python3.9/site-packages/recbole/data/dataset/dataset.py:650: FutureWarning: A value is trying to be set on a copy of a DataFrame or Series through chained assignment using an inplace method.
+The behavior will change in pandas 3.0. This inplace method will never work because the intermediate object on which we are setting values always behaves as a copy.
+
+For example, when doing 'df[col].method(value, inplace=True)', try using 'df.method({col: value}, inplace=True)' or df[col] = df[col].method(value) instead, to perform the operation inplace on the original object.
+
+
+  feat[field].fillna(value=feat[field].mean(), inplace=True)
+[r11] s1234 pop100 neg_seed 1234: NDCG 0.4837 HR 0.7078 (45.5s, n=6040)
+[r11] kimlik pop100: GEÇTİ (sıra farkı 0, negatif parmak izi True)
+[r11] s1234 pop100 neg_seed 101: NDCG 0.4820 HR 0.7055 (45.8s, n=6040)
+[r11] s1234 pop100 neg_seed 202: NDCG 0.4829 HR 0.7061 (45.6s, n=6040)
+[r11] s1234 pop100 neg_seed 303: NDCG 0.4823 HR 0.7035 (45.6s, n=6040)
+[r11] s1234 pop100 neg_seed 404: NDCG 0.4863 HR 0.7081 (45.5s, n=6040)
+command line args [r11 --seed 1234 --cihaz cpu --out /Users/yagmurbetultugcu/Desktop/ostimtech/YZL516-YapayZeka/yzmakaleuretimskill/deney_workspace/8-2-evaluation-protocol-effects-on-sasrec-reproducib/runs/HAKEM_R11_s1234/metrics.json] will not be used in RecBole
+/Users/yagmurbetultugcu/Desktop/ostimtech/YZL516-YapayZeka/.venv/lib/python3.9/site-packages/recbole/data/dataset/dataset.py:648: FutureWarning: A value is trying to be set on a copy of a DataFrame or Series through chained assignment using an inplace method.
+The behavior will change in pandas 3.0. This inplace method will never work because the intermediate object on which we are setting values always behaves as a copy.
+
+For example, when doing 'df[col].method(value, inplace=True)', try using 'df.method({col: value}, inplace=True)' or df[col] = df[col].method(value) instead, to perform the operation inplace on the original object.
+
+
+  feat[field].fillna(value=0, inplace=True)
+/Users/yagmurbetultugcu/Desktop/ostimtech/YZL516-YapayZeka/.venv/lib/python3.9/site-packages/recbole/data/dataset/dataset.py:650: FutureWarning: A value is trying to be set on a copy of a DataFrame or Series through chained assignment using an inplace method.
+The behavior will change in pandas 3.0. This inplace method will never work because the intermediate object on which we are setting values always behaves as a copy.
+
+For example, when doing 'df[col].method(value, inplace=True)', try using 'df.method({col: value}, inplace=True)' or df[col] = df[col].method(value) instead, to perform the operation inplace on the original object.
+
+
+  feat[field].fillna(value=feat[field].mean(), inplace=True)
+[r11] s1234 uni100 neg_seed 1234: NDCG 0.6111 HR 0.8197 (45.4s, n=6040)
+[r11] kimlik uni100: GEÇTİ (sıra farkı 0, negatif parmak izi True)
+[r11] s1234 uni100 neg_seed 101: NDCG 0.6161 HR 0.8210 (45.2s, n=6040)
+[r11] s1234 uni100 neg_seed 202: NDCG 0.6134 HR 0.8185 (45.2s, n=6040)
+[r11] s1234 uni100 neg_seed 303: NDCG 0.6138 HR 0.8202 (45.5s, n=6040)
+[r11] s1234 uni100 neg_seed 404: NDCG 0.6134 HR 0.8207 (45.3s, n=6040)

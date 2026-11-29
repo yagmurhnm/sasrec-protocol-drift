@@ -1,0 +1,52 @@
+% OTOMATİK — figures/scripts/fig_nitel_panel.py ← DWS sonuclar/G2_nitel_panel.csv
+\multicolumn{3}{@{}l}{\textbf{T1} (typical) --- user 2699, target \emph{From Here to Eternity}, target rank 95 $\to$ 86} \\
+\addlinespace[1pt]
+1 & \kotu{Good Will Hunting (1997)}$^{\dagger}$ & Last Picture Show, The (1971) \\
+2 & Last Picture Show, The (1971) & Sling Blade (1996) \\
+3 & Sling Blade (1996) & Chariots of Fire (1981) \\
+4 & Chariots of Fire (1981) & Elephant Man, The (1980) \\
+5 & \kotu{My Left Foot (1989)}$^{\dagger}$ & Apollo 13 (1995) \\
+6 & Elephant Man, The (1980) & Elizabeth (1998) \\
+7 & Apollo 13 (1995) & October Sky (1999) \\
+8 & \kotu{Dead Man Walking (1995)}$^{\dagger}$ & Right Stuff, The (1983) \\
+9 & Elizabeth (1998) & Awakenings (1990) \\
+10 & October Sky (1999) & Hoosiers (1986) \\
+\midrule
+\multicolumn{3}{@{}l}{\textbf{T2} (typical) --- user 3580, target \emph{Lethal Weapon}, target rank 51 $\to$ 42} \\
+\addlinespace[1pt]
+1 & Tomorrow Never Dies (1997) & Tomorrow Never Dies (1997) \\
+2 & Rumble in the Bronx (1995) & Rumble in the Bronx (1995) \\
+3 & Men in Black (1997) & Men in Black (1997) \\
+4 & Clear and Present Danger (1994) & Clear and Present Danger (1994) \\
+5 & \kotu{Face/Off (1997)}$^{\dagger}$ & GoldenEye (1995) \\
+6 & \kotu{Willow (1988)}$^{\dagger}$ & Logan's Run (1976) \\
+7 & GoldenEye (1995) & Conan the Barbarian (1982) \\
+8 & Logan's Run (1976) & Desperado (1995) \\
+9 & Conan the Barbarian (1982) & Enemy of the State (1998) \\
+10 & \kotu{Predator (1987)}$^{\dagger}$ & Die Hard: With a Vengeance (1995) \\
+\midrule
+\multicolumn{3}{@{}l}{\textbf{K} (mask lifts target into top-10) --- user 2356, target \emph{Planet of the Apes}, target rank 15 $\to$ 9} \\
+\addlinespace[1pt]
+1 & \kotu{Birds, The (1963)}$^{\dagger}$ & Rosemary's Baby (1968) \\
+2 & Rosemary's Baby (1968) & Splendor in the Grass (1961) \\
+3 & Splendor in the Grass (1961) & Butch Cassidy and the Sundance Kid (1969) \\
+4 & \kotu{Easy Rider (1969)}$^{\dagger}$ & Belle de jour (1967) \\
+5 & \kotu{Who's Afraid of Virginia Woolf? (1966)}$^{\dagger}$ & Producers, The (1968) \\
+6 & Butch Cassidy and the Sundance Kid (1969) & Odd Couple, The (1968) \\
+7 & Belle de jour (1967) & Man for All Seasons, A (1966) \\
+8 & Producers, The (1968) & West Side Story (1961) \\
+9 & Odd Couple, The (1968) & Jaws (1975) \\
+10 & \kotu{Cat Ballou (1965)}$^{\dagger}$ & \iyi{Planet of the Apes (1968)} \\
+\midrule
+\multicolumn{3}{@{}l}{\textbf{D} (control, rank unchanged) --- user 2032, target \emph{Double Jeopardy}, target rank 3 $\to$ 3} \\
+\addlinespace[1pt]
+1 & Deep Impact (1998) & Deep Impact (1998) \\
+2 & Outbreak (1995) & Outbreak (1995) \\
+3 & Demolition Man (1993) & Demolition Man (1993) \\
+4 & \iyi{Double Jeopardy (1999)} & \iyi{Double Jeopardy (1999)} \\
+5 & Natural Born Killers (1994) & Natural Born Killers (1994) \\
+6 & Arachnophobia (1990) & Arachnophobia (1990) \\
+7 & Cliffhanger (1993) & Cliffhanger (1993) \\
+8 & \kotu{Jackal, The (1997)}$^{\dagger}$ & Blown Away (1994) \\
+9 & Blown Away (1994) & Con Air (1997) \\
+10 & \kotu{Mercury Rising (1998)}$^{\dagger}$ & Waterworld (1995) \\

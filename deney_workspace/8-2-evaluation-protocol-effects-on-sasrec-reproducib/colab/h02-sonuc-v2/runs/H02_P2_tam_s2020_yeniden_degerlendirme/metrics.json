@@ -1,0 +1,23 @@
+{
+  "val_recall@10": 0.2778,
+  "val_mrr@10": 0.1089,
+  "val_ndcg@10": 0.1482,
+  "val_hit@10": 0.2778,
+  "val_precision@10": 0.0278,
+  "val_ndcg@10_kullanici_ort": 0.125662,
+  "val_ornek_sayisi": 99416,
+  "val_kullanici_sayisi": 1135,
+  "ornek_ndcg_resmi_farki": 2e-06,
+  "en_iyi_epoch": 136,
+  "toplam_epoch": 148,
+  "epoch_sure_sn": 62.54,
+  "epoch_egitim_sn": 60.62,
+  "egitim_sure_sn": 9256.5,
+  "tepe_bellek_mb": 1244,
+  "cihaz": "NVIDIA A100-SXM4-40GB",
+  "param_sayisi": 340544,
+  "devam_sayisi": 3,
+  "protokol": "P2",
+  "sizinti_valid": 0.0,
+  "sizinti_test": 0.0
+}

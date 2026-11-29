@@ -1,0 +1,22 @@
+# 2026-10-12T23:43:54 $ /Users/yagmurbetultugcu/Desktop/ostimtech/YZL516-YapayZeka/.venv/bin/python varyantlar/K5_test/test_degerlendir.py --ckpt ckpt/baseline_L50_tam_s2020/SASRec-best.pth --cfg runs/baseline_L50_tam_s2020/h03_ayrinti.json --muhur sonuclar/muhurlu/H03_MUHUR.json --protokol uni100 --seed 2020 --kontrol-valid 0.6047 --kontrol-valid-neg-sha e09c69e552bfce1813f228ad19c22fee8a4c20ae5c0c8c35dd955d61cb440575 --kontrol-kaynak 'runs/baseline_L50_uni100_s2020/metrics.json val_ndcg@10 + negatif_sha256 (H03 ikincil)' --out /Users/yagmurbetultugcu/Desktop/ostimtech/YZL516-YapayZeka/yzmakaleuretimskill/deney_workspace/8-2-evaluation-protocol-effects-on-sasrec-reproducib/runs/baseline_L50-test_uni100_s2020/metrics.json
+[k5] protokol=uni100 seed=2020 ckpt=ckpt/baseline_L50_tam_s2020/SASRec-best.pth sha256 eşleşme: {'best': True}
+command line args [--ckpt ckpt/baseline_L50_tam_s2020/SASRec-best.pth --cfg runs/baseline_L50_tam_s2020/h03_ayrinti.json --muhur sonuclar/muhurlu/H03_MUHUR.json --protokol uni100 --seed 2020 --kontrol-valid 0.6047 --kontrol-valid-neg-sha e09c69e552bfce1813f228ad19c22fee8a4c20ae5c0c8c35dd955d61cb440575 --kontrol-kaynak runs/baseline_L50_uni100_s2020/metrics.json val_ndcg@10 + negatif_sha256 (H03 ikincil) --out /Users/yagmurbetultugcu/Desktop/ostimtech/YZL516-YapayZeka/yzmakaleuretimskill/deney_workspace/8-2-evaluation-protocol-effects-on-sasrec-reproducib/runs/baseline_L50-test_uni100_s2020/metrics.json] will not be used in RecBole
+[k5] config farkı (yol/cihaz hariç): ['eval_args', 'test_neg_sample_args', 'valid_neg_sample_args']
+/Users/yagmurbetultugcu/Desktop/ostimtech/YZL516-YapayZeka/.venv/lib/python3.9/site-packages/recbole/data/dataset/dataset.py:648: FutureWarning: A value is trying to be set on a copy of a DataFrame or Series through chained assignment using an inplace method.
+The behavior will change in pandas 3.0. This inplace method will never work because the intermediate object on which we are setting values always behaves as a copy.
+
+For example, when doing 'df[col].method(value, inplace=True)', try using 'df.method({col: value}, inplace=True)' or df[col] = df[col].method(value) instead, to perform the operation inplace on the original object.
+
+
+  feat[field].fillna(value=0, inplace=True)
+/Users/yagmurbetultugcu/Desktop/ostimtech/YZL516-YapayZeka/.venv/lib/python3.9/site-packages/recbole/data/dataset/dataset.py:650: FutureWarning: A value is trying to be set on a copy of a DataFrame or Series through chained assignment using an inplace method.
+The behavior will change in pandas 3.0. This inplace method will never work because the intermediate object on which we are setting values always behaves as a copy.
+
+For example, when doing 'df[col].method(value, inplace=True)', try using 'df.method({col: value}, inplace=True)' or df[col] = df[col].method(value) instead, to perform the operation inplace on the original object.
+
+
+  feat[field].fillna(value=feat[field].mean(), inplace=True)
+[k5] valid(uni100) {'recall@10': 0.8129, 'mrr@10': 0.5386, 'ndcg@10': 0.6047, 'hit@10': 0.8129, 'precision@10': 0.0813}  (44.7s)
+[k5] test(uni100) {'recall@10': 0.7772, 'mrr@10': 0.5082, 'ndcg@10': 0.5731, 'hit@10': 0.7772, 'precision@10': 0.0777}  (58.7s)
+[k5] valid kontrolü: {'kaynak': 'runs/baseline_L50_uni100_s2020/metrics.json val_ndcg@10 + negatif_sha256 (H03 ikincil)', 'beklenen_valid_ndcg@10': 0.6047, 'olculen_valid_ndcg@10': 0.6047, 'valid_esit': True, 'valid_negatif_sha256': 'e09c69e552bfce1813f228ad19c22fee8a4c20ae5c0c8c35dd955d61cb440575', 'valid_negatif_sha256_esit': True}
+[k5] seed 2020 uni100 L=50: TEST NDCG@10 0.5731 HR@10 0.7772 MRR@10 0.5082 | valid kontrol 0.6047 vs 0.6047

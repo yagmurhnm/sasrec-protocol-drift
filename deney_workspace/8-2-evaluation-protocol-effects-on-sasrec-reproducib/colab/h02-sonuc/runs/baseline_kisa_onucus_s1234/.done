@@ -1,0 +1,29 @@
+{
+  "rc": 0,
+  "sure_sn": 321.0,
+  "bitis": "2026-10-09T10:30:25",
+  "metrics_var": true,
+  "metrics": {
+    "val_recall@10": 0.2175,
+    "val_mrr@10": 0.0753,
+    "val_ndcg@10": 0.1083,
+    "val_hit@10": 0.2175,
+    "val_precision@10": 0.0218,
+    "val_ndcg@10_kullanici_ort": 0.108348,
+    "val_ornek_sayisi": 6040,
+    "val_kullanici_sayisi": 6040,
+    "ornek_ndcg_resmi_farki": 4.8e-05,
+    "en_iyi_epoch": 2,
+    "toplam_epoch": 3,
+    "epoch_sure_sn": 94.14,
+    "epoch_egitim_sn": 93.96,
+    "egitim_sure_sn": 282.4,
+    "tepe_bellek_mb": 1917,
+    "cihaz": "Tesla T4",
+    "param_sayisi": 340544,
+    "devam_sayisi": 0,
+    "protokol": "P1",
+    "sizinti_valid": 0.0,
+    "sizinti_test": 0.0
+  }
+}

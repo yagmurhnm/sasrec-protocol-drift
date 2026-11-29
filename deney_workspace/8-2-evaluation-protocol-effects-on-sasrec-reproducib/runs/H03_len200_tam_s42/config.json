@@ -1,0 +1,41 @@
+{
+  "run_id": "H03_len200_tam_s42",
+  "varyant": "H03_len200",
+  "seed": "42",
+  "etiket": "H03 tam NVIDIA A100-SXM4-80GB L=200 300 epoch paralel=3",
+  "ebeveyn": null,
+  "hipotez": "H03",
+  "kuyruk": "h03-len200",
+  "asama": 3,
+  "kural": null,
+  "komut": [
+    "/usr/bin/python3",
+    "/content/drive/MyDrive/Colab Notebooks/yzl516_h03/ws/scripts/h03_egit.py",
+    "--ws",
+    "/content/drive/MyDrive/Colab Notebooks/yzl516_h03/ws",
+    "--L",
+    "200",
+    "--seed",
+    "42",
+    "--epochs",
+    "300",
+    "--ckpt-dir",
+    "/content/drive/MyDrive/Colab Notebooks/yzl516_h03/ws/ckpt/H03_len200_tam_s42",
+    "--out-dir",
+    "/content/drive/MyDrive/Colab Notebooks/yzl516_h03/ws/runs/H03_len200_tam_s42",
+    "--gpu-zorunlu",
+    "--paralel",
+    "3"
+  ],
+  "cwd": "/content/drive/MyDrive/Colab Notebooks/yzl516_h03/ws",
+  "baslangic": "2026-10-12T12:54:07",
+  "makine": "3db50992c2b8",
+  "kaynak_turu": "egitim",
+  "zorunlu_anahtar": [
+    "epoch_sure_sn",
+    "tepe_bellek_mb"
+  ],
+  "python": "/usr/bin/python3",
+  "platform": "Linux-6.6.122+-x86_64-with-glibc2.39",
+  "sarmalayici": "WS/scripts/kosum.py"
+}

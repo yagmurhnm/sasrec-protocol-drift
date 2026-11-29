@@ -1,0 +1,101 @@
+{
+  "zaman_utc": "2026-10-12T20:39:40+00:00",
+  "seed": 42,
+  "mod": "pop100",
+  "override": {
+    "dosya": "varyantlar/H01_pop100/override.yaml",
+    "sha256": "78bffff6ca39eb1cfaa61c162ec1a625921dd1366fa34ccb92aeceb2044aa3d2",
+    "icerik": {
+      "eval_args": {
+        "split": {
+          "LS": "valid_and_test"
+        },
+        "order": "TO",
+        "group_by": "user",
+        "mode": {
+          "valid": "pop100",
+          "test": "pop100"
+        }
+      }
+    }
+  },
+  "checkpoint": {
+    "yol": "rakip/checkpoints/seed_42/SASRec-best.pth",
+    "sha256": "0e51d004e9a56ba255874613a6b59a4ba69875706a0d9ba3368d7bd3116cfae0",
+    "en_iyi_epoch": 41,
+    "best_valid_score_ckpt": 0.1419
+  },
+  "config_kaynagi": "rakip/checkpoints/seed_42/SASRec-last.pth",
+  "config_farki_yol_cihaz_haric": {
+    "eval_args": {
+      "egitim": {
+        "split": {
+          "LS": "valid_and_test"
+        },
+        "order": "TO",
+        "group_by": "user",
+        "mode": {
+          "valid": "full",
+          "test": "full"
+        }
+      },
+      "simdi": {
+        "split": {
+          "LS": "valid_and_test"
+        },
+        "order": "TO",
+        "group_by": "user",
+        "mode": {
+          "valid": "pop100",
+          "test": "pop100"
+        }
+      }
+    },
+    "test_neg_sample_args": {
+      "egitim": {
+        "distribution": "uniform",
+        "sample_num": "none"
+      },
+      "simdi": {
+        "distribution": "popularity",
+        "sample_num": 100
+      }
+    },
+    "valid_neg_sample_args": {
+      "egitim": {
+        "distribution": "uniform",
+        "sample_num": "none"
+      },
+      "simdi": {
+        "distribution": "popularity",
+        "sample_num": 100
+      }
+    }
+  },
+  "test_degerlendirmesi": "ÇAĞRILMADI (M4)",
+  "kullanici_bazli_kontrol": {
+    "ndcg@10": 0.4798500064979885,
+    "hit@10": 0.708112582781457,
+    "mrr@10": 0.4080236912645853,
+    "max_abs_fark_recbole": 4.999350201151387e-05
+  },
+  "veri": {
+    "user_num": 6041,
+    "item_num": 3707,
+    "n_valid": 6040,
+    "veri_hazirlama_sn": 7.5
+  },
+  "ortam": {
+    "python": "3.9.6",
+    "torch": "2.8.0",
+    "recbole": "1.2.1",
+    "numpy": "1.26.4",
+    "platform": "macOS-26.6.2-arm64-arm-64bit",
+    "PYTHONHASHSEED": "0",
+    "deterministic": true
+  },
+  "sure": {
+    "toplam_sn": 70.4,
+    "valid_eval_sn": 62.1
+  }
+}

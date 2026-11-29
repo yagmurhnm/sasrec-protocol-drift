@@ -1,0 +1,31 @@
+{
+  "rc": 0,
+  "sure_sn": 25.6,
+  "bitis": "2026-10-14T10:40:41",
+  "metrics_var": true,
+  "metrics": {
+    "egitim_sure_sn": null,
+    "epoch_sure_sn": null,
+    "tepe_bellek_mb": null,
+    "cihaz": "cpu (arm64) — yalnız çıkarım (hakem kontrolü)",
+    "param_sayisi": 350144,
+    "en_iyi_epoch": 49,
+    "degerlendirme_sure_sn": 15.94,
+    "hakem_r14_kimlik_gecti": 1,
+    "duman_n": 0,
+    "hakem_r14_V0_ndcg@10": 0.1390738188277986,
+    "hakem_r14_V0_ndcg@10_gt50": 0.12301376153820494,
+    "hakem_r14_K50@49_ndcg@10": 0.13483058712986942,
+    "hakem_r14_K50@49_ndcg@10_gt50": 0.12012110587452635,
+    "hakem_r14_K50@99_ndcg@10": 0.12963655529069706,
+    "hakem_r14_K50@99_ndcg@10_gt50": 0.11540365539056356,
+    "hakem_r14_K50@199_ndcg@10": 0.13224878963184197,
+    "hakem_r14_K50@199_ndcg@10_gt50": 0.11858681115707452,
+    "hakem_r14_K100@99_ndcg@10": 0.13245080461709566,
+    "hakem_r14_K100@99_ndcg@10_gt50": 0.11948384404429557,
+    "hakem_r14_K200@199_ndcg@10": 0.13528803383606317,
+    "hakem_r14_K200@199_ndcg@10_gt50": 0.12299320457846097,
+    "hakem_r14_L50_ndcg@10": 0.14468743778060053,
+    "hakem_r14_L50_ndcg@10_gt50": 0.1266824619240629
+  }
+}

@@ -1,0 +1,70 @@
+# 2026-10-09T18:57:06 $ /usr/bin/python3 '/content/drive/MyDrive/Colab Notebooks/yzl516_h02/ws/scripts/h02_egit.py' --ws '/content/drive/MyDrive/Colab Notebooks/yzl516_h02/ws' --protokol P2 --seed 42 --epochs 300 --ckpt-dir '/content/drive/MyDrive/Colab Notebooks/yzl516_h02/ws/ckpt/H02_P2_tam_s42' --out-dir '/content/drive/MyDrive/Colab Notebooks/yzl516_h02/ws/runs/H02_P2_tam_s42' --gpu-zorunlu
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1791572234.882501    1772 cpu_feature_guard.cc:227] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.
+To enable the following instructions: AVX2 AVX512F FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags.
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1791572237.861499    1772 cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+command line args [--ws /content/drive/MyDrive/Colab Notebooks/yzl516_h02/ws --protokol P2 --seed 42 --epochs 300 --ckpt-dir /content/drive/MyDrive/Colab Notebooks/yzl516_h02/ws/ckpt/H02_P2_tam_s42 --out-dir /content/drive/MyDrive/Colab Notebooks/yzl516_h02/ws/runs/H02_P2_tam_s42 --gpu-zorunlu] will not be used in RecBole
+/usr/local/lib/python3.13/dist-packages/recbole/data/dataset/dataset.py:648: FutureWarning: A value is trying to be set on a copy of a DataFrame or Series through chained assignment using an inplace method.
+The behavior will change in pandas 3.0. This inplace method will never work because the intermediate object on which we are setting values always behaves as a copy.
+
+For example, when doing 'df[col].method(value, inplace=True)', try using 'df.method({col: value}, inplace=True)' or df[col] = df[col].method(value) instead, to perform the operation inplace on the original object.
+
+
+  feat[field].fillna(value=0, inplace=True)
+/usr/local/lib/python3.13/dist-packages/recbole/data/dataset/dataset.py:650: FutureWarning: A value is trying to be set on a copy of a DataFrame or Series through chained assignment using an inplace method.
+The behavior will change in pandas 3.0. This inplace method will never work because the intermediate object on which we are setting values always behaves as a copy.
+
+For example, when doing 'df[col].method(value, inplace=True)', try using 'df.method({col: value}, inplace=True)' or df[col] = df[col].method(value) instead, to perform the operation inplace on the original object.
+
+
+  feat[field].fillna(value=feat[field].mean(), inplace=True)
+09 Oct 18:57    INFO  [Training]: train_batch_size = [2048] train_neg_sample_args: [{'distribution': 'none', 'sample_num': 'none', 'alpha': 'none', 'dynamic': False, 'candidate_num': 0}]
+09 Oct 18:57    INFO  [Evaluation]: eval_batch_size = [4096] eval_args: [{'split': {'RS': [0.8, 0.1, 0.1]}, 'order': 'TO', 'group_by': None, 'mode': {'valid': 'full', 'test': 'full'}}]
+[h02] protokol P2 | train/valid/test hedef: 795337/99416/99416 | sızıntı {'valid': 0.0, 'test': 0.0}
+[h02] devam: /content/drive/MyDrive/Colab Notebooks/yzl516_h02/ws/ckpt/H02_P2_tam_s42/SASRec-last.pth epoch 95 (sürüyor)
+/usr/local/lib/python3.13/dist-packages/recbole/trainer/trainer.py:235: FutureWarning: `torch.cuda.amp.GradScaler(args...)` is deprecated. Please use `torch.amp.GradScaler('cuda', args...)` instead.
+  scaler = amp.GradScaler(enabled=self.enable_scaler)
+09 Oct 18:59    INFO  epoch 95 training [time: 76.89s, train loss: 2097.7063]
+09 Oct 18:59    INFO  epoch 95 evaluating [time: 3.08s, valid_score: 0.145200]
+09 Oct 18:59    INFO  valid result: 
+recall@10 : 0.2742    mrr@10 : 0.1061    ndcg@10 : 0.1452    hit@10 : 0.2742    precision@10 : 0.0274
+[h02] epoch {"epoch": 95, "egitim_sn": 76.89, "kayip": 2097.7063, "valid_sn": 3.08, "valid_ndcg@10": 0.1452}
+09 Oct 19:00    INFO  epoch 96 training [time: 76.44s, train loss: 2097.5230]
+09 Oct 19:00    INFO  epoch 96 evaluating [time: 2.62s, valid_score: 0.145200]
+09 Oct 19:00    INFO  valid result: 
+recall@10 : 0.2741    mrr@10 : 0.1061    ndcg@10 : 0.1452    hit@10 : 0.2741    precision@10 : 0.0274
+[h02] epoch {"epoch": 96, "egitim_sn": 76.44, "kayip": 2097.523, "valid_sn": 2.62, "valid_ndcg@10": 0.1452}
+09 Oct 19:01    INFO  epoch 97 training [time: 76.41s, train loss: 2097.4256]
+09 Oct 19:01    INFO  epoch 97 evaluating [time: 2.58s, valid_score: 0.145000]
+09 Oct 19:01    INFO  valid result: 
+recall@10 : 0.2736    mrr@10 : 0.1059    ndcg@10 : 0.145    hit@10 : 0.2736    precision@10 : 0.0274
+[h02] epoch {"epoch": 97, "egitim_sn": 76.41, "kayip": 2097.4256, "valid_sn": 2.57, "valid_ndcg@10": 0.145}
+09 Oct 19:03    INFO  epoch 98 training [time: 76.38s, train loss: 2097.1614]
+09 Oct 19:03    INFO  epoch 98 evaluating [time: 2.54s, valid_score: 0.145500]
+09 Oct 19:03    INFO  valid result: 
+recall@10 : 0.2748    mrr@10 : 0.1064    ndcg@10 : 0.1455    hit@10 : 0.2748    precision@10 : 0.0275
+[h02] epoch {"epoch": 98, "egitim_sn": 76.38, "kayip": 2097.1614, "valid_sn": 2.54, "valid_ndcg@10": 0.1455}
+09 Oct 19:04    INFO  epoch 99 training [time: 77.17s, train loss: 2096.3211]
+09 Oct 19:04    INFO  epoch 99 evaluating [time: 2.67s, valid_score: 0.146000]
+09 Oct 19:04    INFO  valid result: 
+recall@10 : 0.2751    mrr@10 : 0.1068    ndcg@10 : 0.146    hit@10 : 0.2751    precision@10 : 0.0275
+[h02] epoch {"epoch": 99, "egitim_sn": 77.17, "kayip": 2096.3211, "valid_sn": 2.67, "valid_ndcg@10": 0.146}
+09 Oct 19:05    INFO  epoch 100 training [time: 77.14s, train loss: 2096.6497]
+09 Oct 19:05    INFO  epoch 100 evaluating [time: 2.95s, valid_score: 0.145400]
+09 Oct 19:05    INFO  valid result: 
+recall@10 : 0.2749    mrr@10 : 0.1062    ndcg@10 : 0.1454    hit@10 : 0.2749    precision@10 : 0.0275
+[h02] epoch {"epoch": 100, "egitim_sn": 77.14, "kayip": 2096.6497, "valid_sn": 2.95, "valid_ndcg@10": 0.1454}
+09 Oct 19:07    INFO  epoch 101 training [time: 76.54s, train loss: 2095.9925]
+09 Oct 19:07    INFO  epoch 101 evaluating [time: 2.54s, valid_score: 0.145100]
+09 Oct 19:07    INFO  valid result: 
+recall@10 : 0.2741    mrr@10 : 0.106    ndcg@10 : 0.1451    hit@10 : 0.2741    precision@10 : 0.0274
+[h02] epoch {"epoch": 101, "egitim_sn": 76.54, "kayip": 2095.9925, "valid_sn": 2.54, "valid_ndcg@10": 0.1451}
+09 Oct 19:08    INFO  epoch 102 training [time: 76.48s, train loss: 2095.9839]
+09 Oct 19:08    INFO  epoch 102 evaluating [time: 2.57s, valid_score: 0.146500]
+09 Oct 19:08    INFO  valid result: 
+recall@10 : 0.2761    mrr@10 : 0.1072    ndcg@10 : 0.1465    hit@10 : 0.2761    precision@10 : 0.0276
+[h02] epoch {"epoch": 102, "egitim_sn": 76.48, "kayip": 2095.9839, "valid_sn": 2.56, "valid_ndcg@10": 0.1465}
+09 Oct 19:08    INFO  Finished training, best eval result in epoch 91
+09 Oct 19:08    INFO  Loading model structure and parameters from /content/drive/MyDrive/Colab Notebooks/yzl516_h02/ws/ckpt/H02_P2_tam_s42/SASRec-best.pth
+[h02] metrics {"val_recall@10": 0.2759, "val_mrr@10": 0.1074, "val_ndcg@10": 0.1466, "val_hit@10": 0.2759, "val_precision@10": 0.0276, "val_ndcg@10_kullanici_ort": 0.126018, "val_ornek_sayisi": 99416, "val_kullanici_sayisi": 1135, "ornek_ndcg_resmi_farki": -6e-06, "en_iyi_epoch": 91, "toplam_epoch": 103, "epoch_sure_sn": 79.44, "epoch_egitim_sn": 76.78, "egitim_sure_sn": 8182.4, "tepe_bellek_mb": 1918, "cihaz": "Tesla T4", "param_sayisi": 340544, "devam_sayisi": 1, "protokol": "P2", "sizinti_valid": 0.0, "sizinti_test": 0.0}

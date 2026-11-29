@@ -1,0 +1,7 @@
+Sat 10 Oct 2026 18:36:00 INFO  [Training]: train_batch_size = [2048] train_neg_sample_args: [{'distribution': 'none', 'sample_num': 'none', 'alpha': 'none', 'dynamic': False, 'candidate_num': 0}]
+Sat 10 Oct 2026 18:36:00 INFO  [Evaluation]: eval_batch_size = [4096] eval_args: [{'split': {'LS': 'valid_and_test'}, 'order': 'TO', 'group_by': 'user', 'mode': {'valid': 'full', 'test': 'full'}}]
+Sat 10 Oct 2026 18:36:54 INFO  epoch 0 training [time: 52.78s, train loss: 3360.0460]
+Sat 10 Oct 2026 18:36:55 INFO  epoch 0 evaluating [time: 0.14s, valid_score: 0.071600]
+Sat 10 Oct 2026 18:36:55 INFO  valid result: 
+recall@10 : 0.1455    mrr@10 : 0.0494    ndcg@10 : 0.0716    hit@10 : 0.1455    precision@10 : 0.0146
+Sat 10 Oct 2026 18:36:55 INFO  Loading model structure and parameters from /content/drive/MyDrive/Colab Notebooks/yzl516_h03/ws/ckpt/baseline_L50_duman_s2020/SASRec-best.pth

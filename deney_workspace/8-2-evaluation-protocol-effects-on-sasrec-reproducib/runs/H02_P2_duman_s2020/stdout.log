@@ -1,0 +1,30 @@
+# 2026-10-09T12:06:54 $ /Users/yagmurbetultugcu/Desktop/ostimtech/YZL516-YapayZeka/.venv/bin/python scripts/h02_egit.py --ws /Users/yagmurbetultugcu/Desktop/ostimtech/YZL516-YapayZeka/yzmakaleuretimskill/deney_workspace/8-2-evaluation-protocol-effects-on-sasrec-reproducib --protokol P2 --seed 2020 --epochs 1 --ckpt-dir /Users/yagmurbetultugcu/Desktop/ostimtech/YZL516-YapayZeka/yzmakaleuretimskill/deney_workspace/8-2-evaluation-protocol-effects-on-sasrec-reproducib/runs/H02_P2_duman_s2020/ckpt --out-dir /Users/yagmurbetultugcu/Desktop/ostimtech/YZL516-YapayZeka/yzmakaleuretimskill/deney_workspace/8-2-evaluation-protocol-effects-on-sasrec-reproducib/runs/H02_P2_duman_s2020
+/Users/yagmurbetultugcu/Desktop/ostimtech/YZL516-YapayZeka/yzmakaleuretimskill/deney_workspace/8-2-evaluation-protocol-effects-on-sasrec-reproducib/scripts/h02_egit.py:46: DeprecationWarning: `np.bool8` is a deprecated alias for `np.bool_`.  (Deprecated NumPy 1.24)
+  if not hasattr(np, name):
+command line args [--ws /Users/yagmurbetultugcu/Desktop/ostimtech/YZL516-YapayZeka/yzmakaleuretimskill/deney_workspace/8-2-evaluation-protocol-effects-on-sasrec-reproducib --protokol P2 --seed 2020 --epochs 1 --ckpt-dir /Users/yagmurbetultugcu/Desktop/ostimtech/YZL516-YapayZeka/yzmakaleuretimskill/deney_workspace/8-2-evaluation-protocol-effects-on-sasrec-reproducib/runs/H02_P2_duman_s2020/ckpt --out-dir /Users/yagmurbetultugcu/Desktop/ostimtech/YZL516-YapayZeka/yzmakaleuretimskill/deney_workspace/8-2-evaluation-protocol-effects-on-sasrec-reproducib/runs/H02_P2_duman_s2020] will not be used in RecBole
+/Users/yagmurbetultugcu/Desktop/ostimtech/YZL516-YapayZeka/.venv/lib/python3.9/site-packages/recbole/data/dataset/dataset.py:648: FutureWarning: A value is trying to be set on a copy of a DataFrame or Series through chained assignment using an inplace method.
+The behavior will change in pandas 3.0. This inplace method will never work because the intermediate object on which we are setting values always behaves as a copy.
+
+For example, when doing 'df[col].method(value, inplace=True)', try using 'df.method({col: value}, inplace=True)' or df[col] = df[col].method(value) instead, to perform the operation inplace on the original object.
+
+
+  feat[field].fillna(value=0, inplace=True)
+/Users/yagmurbetultugcu/Desktop/ostimtech/YZL516-YapayZeka/.venv/lib/python3.9/site-packages/recbole/data/dataset/dataset.py:650: FutureWarning: A value is trying to be set on a copy of a DataFrame or Series through chained assignment using an inplace method.
+The behavior will change in pandas 3.0. This inplace method will never work because the intermediate object on which we are setting values always behaves as a copy.
+
+For example, when doing 'df[col].method(value, inplace=True)', try using 'df.method({col: value}, inplace=True)' or df[col] = df[col].method(value) instead, to perform the operation inplace on the original object.
+
+
+  feat[field].fillna(value=feat[field].mean(), inplace=True)
+09 Oct 12:07    INFO  [Training]: train_batch_size = [2048] train_neg_sample_args: [{'distribution': 'none', 'sample_num': 'none', 'alpha': 'none', 'dynamic': False, 'candidate_num': 0}]
+09 Oct 12:07    INFO  [Evaluation]: eval_batch_size = [4096] eval_args: [{'split': {'RS': [0.8, 0.1, 0.1]}, 'order': 'TO', 'group_by': None, 'mode': {'valid': 'full', 'test': 'full'}}]
+[h02] protokol P2 | train/valid/test hedef: 795337/99416/99416 | sızıntı {'valid': 0.0, 'test': 0.0}
+/Users/yagmurbetultugcu/Desktop/ostimtech/YZL516-YapayZeka/.venv/lib/python3.9/site-packages/recbole/trainer/trainer.py:235: FutureWarning: `torch.cuda.amp.GradScaler(args...)` is deprecated. Please use `torch.amp.GradScaler('cuda', args...)` instead.
+  scaler = amp.GradScaler(enabled=self.enable_scaler)
+09 Oct 12:13    INFO  epoch 0 training [time: 396.10s, train loss: 2759.1979]
+09 Oct 12:13    INFO  epoch 0 evaluating [time: 10.50s, valid_score: 0.064500]
+09 Oct 12:13    INFO  valid result: 
+recall@10 : 0.1316    mrr@10 : 0.0444    ndcg@10 : 0.0645    hit@10 : 0.1316    precision@10 : 0.0132
+[h02] epoch {"epoch": 0, "egitim_sn": 396.11, "kayip": 2759.1979, "valid_sn": 10.5, "valid_ndcg@10": 0.0645}
+09 Oct 12:13    INFO  Loading model structure and parameters from /Users/yagmurbetultugcu/Desktop/ostimtech/YZL516-YapayZeka/yzmakaleuretimskill/deney_workspace/8-2-evaluation-protocol-effects-on-sasrec-reproducib/runs/H02_P2_duman_s2020/ckpt/SASRec-best.pth
+[h02] metrics {"val_recall@10": 0.1316, "val_mrr@10": 0.0444, "val_ndcg@10": 0.0645, "val_hit@10": 0.1316, "val_precision@10": 0.0132, "val_ndcg@10_kullanici_ort": 0.064706, "val_ornek_sayisi": 99416, "val_kullanici_sayisi": 1135, "ornek_ndcg_resmi_farki": 3.4e-05, "en_iyi_epoch": 0, "toplam_epoch": 1, "epoch_sure_sn": 406.61, "epoch_egitim_sn": 396.11, "egitim_sure_sn": 406.6, "tepe_bellek_mb": 0, "cihaz": "cpu (arm64)", "param_sayisi": 340544, "devam_sayisi": 0, "protokol": "P2", "sizinti_valid": 0.0, "sizinti_test": 0.0}

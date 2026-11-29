@@ -1,0 +1,28 @@
+{
+  "run_id": "H04_betimsel_s42",
+  "varyant": "H04_betimsel",
+  "seed": "42",
+  "etiket": "H04 betimsel (KIRMIZI kart, KK-6; sınıf/iddia yok): GRU4Rec + SASRec L50 merdiveni full/maskeli/pop100/uni100/Kang VALID; eğitim yok, test yok; yerel CPU",
+  "ebeveyn": "H04_gru4rec_tam_s42",
+  "hipotez": "H04",
+  "kuyruk": "h04-betimsel-yerel",
+  "asama": 3,
+  "kural": null,
+  "komut": [
+    "/Users/yagmurbetultugcu/Desktop/ostimtech/YZL516-YapayZeka/.venv/bin/python",
+    "varyantlar/H04_betimsel/betimsel.py",
+    "kos",
+    "--seed",
+    "42",
+    "--out",
+    "/Users/yagmurbetultugcu/Desktop/ostimtech/YZL516-YapayZeka/yzmakaleuretimskill/deney_workspace/8-2-evaluation-protocol-effects-on-sasrec-reproducib/runs/H04_betimsel_s42/metrics.json"
+  ],
+  "cwd": "/Users/yagmurbetultugcu/Desktop/ostimtech/YZL516-YapayZeka/yzmakaleuretimskill/deney_workspace/8-2-evaluation-protocol-effects-on-sasrec-reproducib",
+  "baslangic": "2026-10-15T00:33:37",
+  "makine": "Yagmur-MacBook-Pro.local",
+  "kaynak_turu": "yeniden_degerlendirme",
+  "zorunlu_anahtar": [],
+  "python": "/Users/yagmurbetultugcu/Desktop/ostimtech/YZL516-YapayZeka/.venv/bin/python",
+  "platform": "macOS-26.6.2-arm64-arm-64bit",
+  "sarmalayici": "WS/scripts/kosum.py"
+}

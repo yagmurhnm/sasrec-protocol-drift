@@ -1,0 +1,37 @@
+{
+  "amac": "H03 duman: epoch süresi ölçümü (maliyet), hipotez sonucu değil; test değerlendirilmedi",
+  "zaman_utc": "2026-10-07T18:32:38+00:00",
+  "platform": "macOS-26.6.2-arm64-arm-64bit",
+  "python": "3.9.6",
+  "torch": "2.8.0",
+  "cuda": false,
+  "gpu": null,
+  "seed": 2020,
+  "max_batch": 12,
+  "olcumler": {
+    "50": {
+      "MAX_ITEM_LIST_LENGTH": 50,
+      "adim_sayisi_epoch": 480,
+      "olculen_adim": 12,
+      "epoch_train_s": 413.7,
+      "epoch_train_tur": "tahmin_ilk_adimlardan",
+      "valid_eval_s": 0.8,
+      "epoch_toplam_s": 414.5,
+      "tepe_gpu_bellek_mb": null,
+      "valid_ndcg@10_1epoch": 0.0044,
+      "oran_L50e_gore": 1.0
+    },
+    "200": {
+      "MAX_ITEM_LIST_LENGTH": 200,
+      "adim_sayisi_epoch": 480,
+      "olculen_adim": 12,
+      "epoch_train_s": 3994.4,
+      "epoch_train_tur": "tahmin_ilk_adimlardan",
+      "valid_eval_s": 5.8,
+      "epoch_toplam_s": 4000.2,
+      "tepe_gpu_bellek_mb": null,
+      "valid_ndcg@10_1epoch": 0.0032,
+      "oran_L50e_gore": 9.65
+    }
+  }
+}

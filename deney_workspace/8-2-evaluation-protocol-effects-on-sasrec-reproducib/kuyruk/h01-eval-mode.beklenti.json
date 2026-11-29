@@ -1,0 +1,108 @@
+{
+  "_aciklama": "H01 — yalnız değerlendirme. uni100 kolu RETROSPEKTİF: aralığı önceki ölçümün yeniden üretimidir, ön-kayıtlı tahmin değildir. pop100 kolu ön-kayıtlı.",
+  "metrik": "val_ndcg@10",
+  "yon": "max",
+  "asama": {
+    "1": {
+      "aciklama": "DUMAN — seed 42 checkpoint'i, CPU, üç mod",
+      "kurallar": [
+        {
+          "tur": "sonlu"
+        },
+        {
+          "tur": "min_kosum",
+          "n": 3
+        },
+        {
+          "tur": "aralik",
+          "varyant": "baseline_full_reeval",
+          "alt": 0.1414,
+          "ust": 0.1424,
+          "kaynak": "önceki çalışma RAPOR.md §1: seed 42 valid NDCG@10 0.1419 (yeniden üretim, ±0.0005)"
+        },
+        {
+          "tur": "aralik",
+          "varyant": "H01_uni100",
+          "alt": 0.6078,
+          "ust": 0.6098,
+          "kaynak": "RETROSPEKTİF yeniden üretim: sampled100_3seed.json seed 42 valid 0.6088 (±0.0010)"
+        },
+        {
+          "tur": "aralik",
+          "varyant": "H01_pop100",
+          "alt": 0.36,
+          "ust": 0.64,
+          "kaynak": "ön-kayıtlı: Petrov&Macdonald RecSys22 T5a pop100/full ×3.7; Dallmann RecSys21 T3 HR oranı ×3.5; aralık ×2.5–×4.5 × ebeveyn val 0.1426"
+        },
+        {
+          "tur": "yon_vs",
+          "varyant": "H01_pop100",
+          "referans": "H01_uni100",
+          "beklenen": "-",
+          "en_az": 0.0
+        }
+      ]
+    },
+    "2": {
+      "aciklama": "ÖN-UÇUŞ = TAM — 3 seed checkpoint'i (yalnız değerlendirme, ucuz)",
+      "kurallar": [
+        {
+          "tur": "sonlu"
+        },
+        {
+          "tur": "farkli_seedler_farkli"
+        },
+        {
+          "tur": "kollar_farkli"
+        },
+        {
+          "tur": "aralik",
+          "varyant": "baseline_full_reeval",
+          "alt": 0.1421,
+          "ust": 0.1431,
+          "kaynak": "RAPOR.md §1 valid ort 0.1426 (seed 0.1419/0.1440/0.1420)"
+        },
+        {
+          "tur": "aralik",
+          "varyant": "H01_uni100",
+          "alt": 0.6095,
+          "ust": 0.6115,
+          "kaynak": "RETROSPEKTİF yeniden üretim: valid ort 0.6105±0.0015 (RAPOR.md §2.1)"
+        },
+        {
+          "tur": "aralik",
+          "varyant": "H01_pop100",
+          "alt": 0.36,
+          "ust": 0.64,
+          "kaynak": "ön-kayıtlı: Petrov T5a ×3.7, Dallmann T3 ×3.5; ×2.5–×4.5 × 0.1426"
+        },
+        {
+          "tur": "yon_vs",
+          "varyant": "H01_pop100",
+          "referans": "H01_uni100",
+          "beklenen": "-",
+          "en_az": 0.0
+        },
+        {
+          "tur": "min_kosum",
+          "n": 9
+        }
+      ]
+    },
+    "3": {
+      "aciklama": "TAM — mekanik tekrar",
+      "kurallar": [
+        {
+          "tur": "sonlu"
+        },
+        {
+          "tur": "farkli_seedler_farkli"
+        },
+        {
+          "tur": "min_kosum",
+          "n": 9
+        }
+      ]
+    }
+  }
+}

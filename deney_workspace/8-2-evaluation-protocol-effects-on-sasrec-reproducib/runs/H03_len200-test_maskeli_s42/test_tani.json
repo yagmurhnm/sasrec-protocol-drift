@@ -1,0 +1,97 @@
+{
+  "zaman_utc": "2026-10-12T20:01:30+00:00",
+  "seed": 42,
+  "protokol": "maskeli",
+  "mod": "full",
+  "maske_tanimi": "test: kullanıcının test hedefinden önceki TÜM etkileşimleri (train + valid öğesi), L'ye kırpılmadan; hedef maskelenmez; valid kontrolü: train öğeleri",
+  "override": {
+    "dosya": "varyantlar/baseline_full_reeval/override.yaml",
+    "sha256": "4c124d9dc4cafd428ff85cbca24aea4afb168b2eb6817f40c5d62ec894e5745d",
+    "icerik": {
+      "eval_args": {
+        "split": {
+          "LS": "valid_and_test"
+        },
+        "order": "TO",
+        "group_by": "user",
+        "mode": {
+          "valid": "full",
+          "test": "full"
+        }
+      }
+    }
+  },
+  "checkpoint": {
+    "yol": "ckpt/H03_len200_tam_s42/SASRec-best.pth",
+    "sha256": "351bb33550c87f7fd5caed1ab8f0a095f9f000611b02dfc1ade39b81d15b72d6",
+    "cfg_kaynagi": "runs/H03_len200_tam_s42/h03_ayrinti.json",
+    "cfg_sha256": null,
+    "muhur": "sonuclar/muhurlu/H03_MUHUR.json",
+    "en_iyi_epoch": 49,
+    "best_valid_score_ckpt": 0.1391
+  },
+  "config_farki_yol_cihaz_haric": {},
+  "recbole_valid": {
+    "recall@10": 0.2637,
+    "mrr@10": 0.1013,
+    "ndcg@10": 0.1391,
+    "hit@10": 0.2637,
+    "precision@10": 0.0264
+  },
+  "recbole_test": {
+    "recall@10": 0.2469,
+    "mrr@10": 0.0948,
+    "ndcg@10": 0.1303,
+    "hit@10": 0.2469,
+    "precision@10": 0.0247
+  },
+  "kullanici_bazli": {
+    "valid": {
+      "n": 6040,
+      "ndcg@10": 0.1390738188277986,
+      "hit@10": 0.2637417218543046,
+      "mrr@10": 0.10126123462630085,
+      "ndcg@10_maskeli": 0.18773143611517937,
+      "hit@10_maskeli": 0.325,
+      "mrr@10_maskeli": 0.14581802533375382
+    },
+    "test": {
+      "n": 6040,
+      "ndcg@10": 0.13028629870311464,
+      "hit@10": 0.24685430463576158,
+      "mrr@10": 0.09475763428991905,
+      "ndcg@10_maskeli": 0.1781602317086034,
+      "hit@10_maskeli": 0.3031456953642384,
+      "mrr@10_maskeli": 0.13990309313570903
+    }
+  },
+  "max_abs_fark_recbole": 4.569536423842946e-05,
+  "valid_kontrolu": {
+    "kaynak": "sonuclar/hata-analizi-betik/cikti/maskeli_ozet.json[H03_len200_tam_s42].ndcg_maskeli (K3.5)",
+    "beklenen_valid_ndcg@10": 0.1877,
+    "olculen_valid_ndcg@10": 0.1877,
+    "maskeli_csv_kullanici_sira_farki": 0,
+    "valid_esit": true
+  },
+  "negatif_sha256": null,
+  "veri": {
+    "user_num": 6041,
+    "item_num": 3707,
+    "veri_hazirlama_sn": 6.6
+  },
+  "ortam": {
+    "python": "3.9.6",
+    "torch": "2.8.0",
+    "recbole": "1.2.1",
+    "numpy": "1.26.4",
+    "platform": "macOS-26.6.2-arm64-arm-64bit",
+    "PYTHONHASHSEED": "0",
+    "deterministic": true,
+    "torch_threads": 5
+  },
+  "sure": {
+    "toplam_sn": 18.7,
+    "valid_sn": 5.32,
+    "test_sn": 5.44
+  }
+}

@@ -1,0 +1,248 @@
+{
+  "model": "SASRec",
+  "veri_seti": "MovieLens-1M",
+  "kutuphane": "RecBole 1.2.1",
+  "donanim": "Colab Tesla T4 GPU, PyTorch 2.11.0+cu130",
+  "protokol": "TO + leave-one-out, full ranking, en iyi model valid NDCG@10 ile seçildi",
+  "std_tanimi": "örneklem standart sapması (ddof=1), n=3",
+  "seedler": {
+    "42": {
+      "valid": {
+        "ndcg@10": 0.1419,
+        "recall@10": 0.2715,
+        "mrr@10": 0.1027,
+        "precision@10": 0.0272
+      },
+      "test": {
+        "ndcg@10": 0.1333,
+        "recall@10": 0.2508,
+        "mrr@10": 0.0973,
+        "precision@10": 0.0251
+      },
+      "sampled100_valid": {
+        "recall@10": 0.8166,
+        "mrr@10": 0.5426,
+        "ndcg@10": 0.6088,
+        "hit@10": 0.8166,
+        "precision@10": 0.0817
+      },
+      "sampled100_test": {
+        "recall@10": 0.7829,
+        "mrr@10": 0.5099,
+        "ndcg@10": 0.5756,
+        "hit@10": 0.7829,
+        "precision@10": 0.0783
+      },
+      "epoch": {
+        "toplam": 53,
+        "en_iyi_idx": 41
+      }
+    },
+    "1234": {
+      "valid": {
+        "ndcg@10": 0.144,
+        "recall@10": 0.272,
+        "mrr@10": 0.1052,
+        "precision@10": 0.0272
+      },
+      "test": {
+        "ndcg@10": 0.1368,
+        "recall@10": 0.254,
+        "mrr@10": 0.1011,
+        "precision@10": 0.0254
+      },
+      "sampled100_valid": {
+        "recall@10": 0.8197,
+        "mrr@10": 0.5445,
+        "ndcg@10": 0.6111,
+        "hit@10": 0.8197,
+        "precision@10": 0.082
+      },
+      "sampled100_test": {
+        "recall@10": 0.7853,
+        "mrr@10": 0.5137,
+        "ndcg@10": 0.5791,
+        "hit@10": 0.7853,
+        "precision@10": 0.0785
+      },
+      "epoch": {
+        "toplam": 61,
+        "en_iyi_idx": 49
+      }
+    },
+    "2020": {
+      "valid": {
+        "ndcg@10": 0.142,
+        "recall@10": 0.2717,
+        "mrr@10": 0.1026,
+        "precision@10": 0.0272
+      },
+      "test": {
+        "ndcg@10": 0.1329,
+        "recall@10": 0.2485,
+        "mrr@10": 0.0976,
+        "precision@10": 0.0249
+      },
+      "sampled100_valid": {
+        "recall@10": 0.8202,
+        "mrr@10": 0.5455,
+        "ndcg@10": 0.6117,
+        "hit@10": 0.8202,
+        "precision@10": 0.082
+      },
+      "sampled100_test": {
+        "recall@10": 0.7858,
+        "mrr@10": 0.5137,
+        "ndcg@10": 0.5793,
+        "hit@10": 0.7858,
+        "precision@10": 0.0786
+      },
+      "epoch": {
+        "toplam": 66,
+        "en_iyi_idx": 54
+      }
+    }
+  },
+  "ozet_test": {
+    "ndcg@10": {
+      "ort": 0.1343,
+      "std": 0.0021
+    },
+    "recall@10": {
+      "ort": 0.2511,
+      "std": 0.0028
+    },
+    "mrr@10": {
+      "ort": 0.0987,
+      "std": 0.0021
+    },
+    "precision@10": {
+      "ort": 0.0251,
+      "std": 0.0003
+    }
+  },
+  "ozet_valid": {
+    "ndcg@10": {
+      "ort": 0.1426,
+      "std": 0.0012
+    },
+    "recall@10": {
+      "ort": 0.2717,
+      "std": 0.0003
+    },
+    "mrr@10": {
+      "ort": 0.1035,
+      "std": 0.0015
+    }
+  },
+  "protokol_karsilastirmasi_seed42": {
+    "loo_full_test": {
+      "ndcg@10": 0.1333,
+      "recall@10": 0.2508,
+      "mrr@10": 0.0973
+    },
+    "loo_sampled100_valid": {
+      "ndcg@10": 0.6088,
+      "recall@10": 0.8166,
+      "mrr@10": 0.5426
+    },
+    "loo_sampled100_test": {
+      "ndcg@10": 0.5756,
+      "recall@10": 0.7829,
+      "mrr@10": 0.5099
+    },
+    "zaman_kesiti_full_test": {
+      "ndcg@10": 0.095,
+      "recall@10": 0.1836,
+      "mrr@10": 0.0682,
+      "not": "Colab çıktısı: screenshots/Screenshot 2026-10-06 at 20.55.40.png",
+      "precision@10": 0.0184,
+      "gecerli": false
+    },
+    "zaman_kesiti_sizinti_orani": 0.976
+  },
+  "protokol_karsilastirmasi_seed2020": {
+    "kaynak": "ilkegitim.pdf (1. Colab hesabı, tek seed'li ilk notebook sürümü)",
+    "loo_full_test": {
+      "ndcg@10": 0.1329,
+      "recall@10": 0.2485,
+      "mrr@10": 0.0976,
+      "precision@10": 0.0249
+    },
+    "loo_sampled100_valid": {
+      "ndcg@10": 0.6117,
+      "recall@10": 0.8202,
+      "mrr@10": 0.5455,
+      "precision@10": 0.082
+    },
+    "loo_sampled100_test": {
+      "ndcg@10": 0.5793,
+      "recall@10": 0.7858,
+      "mrr@10": 0.5137,
+      "precision@10": 0.0786
+    }
+  },
+  "tekrarlanabilirlik_seed2020": {
+    "egitim_sayisi": 3,
+    "egitimler": [
+      "4 Eki gece, resume öncesi notebook (screenshots 2026-10-04 01.26.53)",
+      "4 Eki akşam, 1. hesap, resume ile (screenshots 2026-10-04 23.23.29; ilkegitim.pdf)",
+      "6 Eki, 3. hesap, çok seed'li notebook (SASRec_ml1m_colab.ipynb - Colab.pdf)"
+    ],
+    "full_ranking_metrikleri_ayni": true,
+    "checkpoint_md5_karsilastirildi": false
+  },
+  "ozet_sampled100": {
+    "sampled_valid": {
+      "ndcg@10": {
+        "ort": 0.6105,
+        "std": 0.0015
+      },
+      "recall@10": {
+        "ort": 0.8188,
+        "std": 0.002
+      },
+      "mrr@10": {
+        "ort": 0.5442,
+        "std": 0.0015
+      },
+      "precision@10": {
+        "ort": 0.0819,
+        "std": 0.0002
+      }
+    },
+    "sampled_test": {
+      "ndcg@10": {
+        "ort": 0.578,
+        "std": 0.0021
+      },
+      "recall@10": {
+        "ort": 0.7847,
+        "std": 0.0016
+      },
+      "mrr@10": {
+        "ort": 0.5124,
+        "std": 0.0022
+      },
+      "precision@10": {
+        "ort": 0.0785,
+        "std": 0.0002
+      }
+    },
+    "std_tanimi": "ddof=1, n=3",
+    "kaynak": "sampled100_3seed.json; 42 ve 2020 Colab ile birebir doğrulandı, 1234 Mac CPU"
+  },
+  "zaman_kesiti_seed2020": {
+    "ndcg@10": 0.0955,
+    "recall@10": 0.1828,
+    "mrr@10": 0.0691,
+    "precision@10": 0.0183,
+    "sizinti_orani": 0.976,
+    "gecerli": false,
+    "not": "screenshots/Screenshot 2026-10-04 at 23.25.23.png"
+  },
+  "acik_noktalar": [
+    "seed 1234'ün kayda geçmemiş ≥72 epoch'luk ikinci yörüngesi (screenshots 2026-10-06 00.57.05), kısmen CPU'da",
+    "son seed 42 checkpoint'inin hangi hesaptaki eğitimden geldiği belirsiz (screenshots 2026-10-06 14.03.16–14.09.18)"
+  ]
+}

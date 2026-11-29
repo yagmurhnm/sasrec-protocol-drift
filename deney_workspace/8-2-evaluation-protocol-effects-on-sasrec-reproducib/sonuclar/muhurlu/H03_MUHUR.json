@@ -1,0 +1,41 @@
+{
+  "olusturma_utc": "2026-10-12T15:09:20+00:00",
+  "aciklama": "H03 içe aktarım mührü (Colab A100 tam aşama, 6 SASRec-best.pth). Kaynak zip kullanıcıdan; içerik zip ile bayt bayt aynı (diff -r). SASRec-last.pth zip'te yok. Yükleme: kısıtlı unpickler (varyantlar/H03_ortak/uni100_degerlendir.py).",
+  "kaynak_zip": {
+    "yol": "sonuclar/h03-sonuc.zip",
+    "sha256": "f407749e9d3f03e3e04459d2101e64caba22c3b714c740f436091116d708127b",
+    "bayt": 25274494
+  },
+  "checkpointler": {
+    "ckpt/H03_len200_tam_s1234/SASRec-best.pth": {
+      "sha256": "7ffc54f329506ad1b1037d55f4a263898834d8a05926178647ae194da260fff2",
+      "bayt": 4249807,
+      "run_id": "H03_len200_tam_s1234"
+    },
+    "ckpt/H03_len200_tam_s2020/SASRec-best.pth": {
+      "sha256": "9802c399c22c347f23d95bdf7cb204a6f76f45b1eaa8458927e3e52a75795cfa",
+      "bayt": 4249807,
+      "run_id": "H03_len200_tam_s2020"
+    },
+    "ckpt/H03_len200_tam_s42/SASRec-best.pth": {
+      "sha256": "351bb33550c87f7fd5caed1ab8f0a095f9f000611b02dfc1ade39b81d15b72d6",
+      "bayt": 4249807,
+      "run_id": "H03_len200_tam_s42"
+    },
+    "ckpt/baseline_L50_tam_s1234/SASRec-best.pth": {
+      "sha256": "e8ce6aacf791c9573276843f1fa881e5dca2ace25f51329bd612a23f66e77160",
+      "bayt": 4134607,
+      "run_id": "baseline_L50_tam_s1234"
+    },
+    "ckpt/baseline_L50_tam_s2020/SASRec-best.pth": {
+      "sha256": "ff6ef90924d710cc85aad6308bd1df89d6b4d8f0f88b3f50195adc95e440501f",
+      "bayt": 4134607,
+      "run_id": "baseline_L50_tam_s2020"
+    },
+    "ckpt/baseline_L50_tam_s42/SASRec-best.pth": {
+      "sha256": "c7b936e4ef3041ef4c54a06033860d6016090e20732c736e5a1c8a15b0e3419e",
+      "bayt": 4134607,
+      "run_id": "baseline_L50_tam_s42"
+    }
+  }
+}

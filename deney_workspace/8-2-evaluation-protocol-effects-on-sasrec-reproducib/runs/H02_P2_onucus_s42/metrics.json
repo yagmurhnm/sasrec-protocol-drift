@@ -1,0 +1,23 @@
+{
+  "val_recall@10": 0.2158,
+  "val_mrr@10": 0.0767,
+  "val_ndcg@10": 0.1089,
+  "val_hit@10": 0.2158,
+  "val_precision@10": 0.0216,
+  "val_ndcg@10_kullanici_ort": 0.098713,
+  "val_ornek_sayisi": 99416,
+  "val_kullanici_sayisi": 1135,
+  "ornek_ndcg_resmi_farki": 3.7e-05,
+  "en_iyi_epoch": 2,
+  "toplam_epoch": 3,
+  "epoch_sure_sn": 78.95,
+  "epoch_egitim_sn": 76.26,
+  "egitim_sure_sn": 236.8,
+  "tepe_bellek_mb": 1917,
+  "cihaz": "Tesla T4",
+  "param_sayisi": 340544,
+  "devam_sayisi": 0,
+  "protokol": "P2",
+  "sizinti_valid": 0.0,
+  "sizinti_test": 0.0
+}

@@ -1,0 +1,30 @@
+{
+  "run_id": "HAKEM_R11_s2020",
+  "varyant": "HAKEM_R11",
+  "seed": "2020",
+  "etiket": "Hakem R11 (hakem sonrası, test sonrası ek kontrol): negatif çekiliş varyansı (ebeveyn, pop100+uni100, 5 negatif seed); yalnız valid, eğitim yok, test yok; koşum yeri: yerel CPU (M3 Pro), Colab yerine kullanıcı kararıyla (2026-10-14); ön-kayıt varyantlar/HAKEM_R11/BEKLENTI.md mühürlü",
+  "ebeveyn": "h01a3_uni100_s2020",
+  "hipotez": "HAKEM",
+  "kuyruk": "hakem-revizyon-yerel",
+  "asama": 3,
+  "kural": null,
+  "komut": [
+    "/Users/yagmurbetultugcu/Desktop/ostimtech/YZL516-YapayZeka/.venv/bin/python",
+    "varyantlar/HAKEM_ortak/revizyon_kontrol.py",
+    "r11",
+    "--seed",
+    "2020",
+    "--cihaz",
+    "cpu",
+    "--out",
+    "/Users/yagmurbetultugcu/Desktop/ostimtech/YZL516-YapayZeka/yzmakaleuretimskill/deney_workspace/8-2-evaluation-protocol-effects-on-sasrec-reproducib/runs/HAKEM_R11_s2020/metrics.json"
+  ],
+  "cwd": "/Users/yagmurbetultugcu/Desktop/ostimtech/YZL516-YapayZeka/yzmakaleuretimskill/deney_workspace/8-2-evaluation-protocol-effects-on-sasrec-reproducib",
+  "baslangic": "2026-10-14T10:57:58",
+  "makine": "Yagmur-MacBook-Pro.local",
+  "kaynak_turu": "yeniden_degerlendirme",
+  "zorunlu_anahtar": [],
+  "python": "/Users/yagmurbetultugcu/Desktop/ostimtech/YZL516-YapayZeka/.venv/bin/python",
+  "platform": "macOS-26.6.2-arm64-arm-64bit",
+  "sarmalayici": "WS/scripts/kosum.py"
+}

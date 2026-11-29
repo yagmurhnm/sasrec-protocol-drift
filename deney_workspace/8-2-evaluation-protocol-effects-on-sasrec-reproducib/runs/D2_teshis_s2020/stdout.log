@@ -1,0 +1,24 @@
+# 2026-10-13T21:23:50 $ /Users/yagmurbetultugcu/Desktop/ostimtech/YZL516-YapayZeka/.venv/bin/python varyantlar/D2_teshis/teshis.py seed --seed 2020 --out /Users/yagmurbetultugcu/Desktop/ostimtech/YZL516-YapayZeka/yzmakaleuretimskill/deney_workspace/8-2-evaluation-protocol-effects-on-sasrec-reproducib/runs/D2_teshis_s2020/metrics.json
+[d2] mühür ckpt/H03_len200_tam_s2020/SASRec-best.pth: True
+[d2] mühür ckpt/baseline_L50_tam_s2020/SASRec-best.pth: True
+[d2] birim H03_len200: gecti_hepsi=True ({'b8_determinizm': True, 'b1_padding_genisligi': True, 'b2_nedensel_maske': True, 'b3_padding_maskesi': True, 'b4_gather_indexes': True, 'b5_konum_indeksleme': True, 'b6_konum_tablosu': True, 'b7_gradyan_akisi': True})
+[d2] birim baseline_L50: gecti_hepsi=True ({'b8_determinizm': True, 'b1_padding_genisligi': True, 'b2_nedensel_maske': True, 'b3_padding_maskesi': True, 'b4_gather_indexes': True, 'b5_konum_indeksleme': True, 'b6_konum_tablosu': True, 'b7_gradyan_akisi': True})
+[d2] b9: {'L50_konum49': 720169, 'L50_konum0_48_medyan': 5421.0, 'L200_konum49': 4166, 'L200_konum0_48_medyan': 5421.0, 'L200_konum50_198_medyan': 2388.0, 'L200_konum50_198_min': 1572, 'L200_konum50_198_max': 4131, 'L200_konum199': 336031, 'L200_son_konumu_ge50_oran': 0.7290612154295588}
+command line args [seed --seed 2020 --out /Users/yagmurbetultugcu/Desktop/ostimtech/YZL516-YapayZeka/yzmakaleuretimskill/deney_workspace/8-2-evaluation-protocol-effects-on-sasrec-reproducib/runs/D2_teshis_s2020/metrics.json] will not be used in RecBole
+[d2] config farkı (yol/cihaz hariç): []
+/Users/yagmurbetultugcu/Desktop/ostimtech/YZL516-YapayZeka/.venv/lib/python3.9/site-packages/recbole/data/dataset/dataset.py:648: FutureWarning: A value is trying to be set on a copy of a DataFrame or Series through chained assignment using an inplace method.
+The behavior will change in pandas 3.0. This inplace method will never work because the intermediate object on which we are setting values always behaves as a copy.
+
+For example, when doing 'df[col].method(value, inplace=True)', try using 'df.method({col: value}, inplace=True)' or df[col] = df[col].method(value) instead, to perform the operation inplace on the original object.
+
+
+  feat[field].fillna(value=0, inplace=True)
+/Users/yagmurbetultugcu/Desktop/ostimtech/YZL516-YapayZeka/.venv/lib/python3.9/site-packages/recbole/data/dataset/dataset.py:650: FutureWarning: A value is trying to be set on a copy of a DataFrame or Series through chained assignment using an inplace method.
+The behavior will change in pandas 3.0. This inplace method will never work because the intermediate object on which we are setting values always behaves as a copy.
+
+For example, when doing 'df[col].method(value, inplace=True)', try using 'df.method({col: value}, inplace=True)' or df[col] = df[col].method(value) instead, to perform the operation inplace on the original object.
+
+
+  feat[field].fillna(value=feat[field].mean(), inplace=True)
+[d2] a1 kimlik: valid NDCG@10 0.137900 vs metrics.json 0.1379
+[d2] seed 2020: kesiksiz 0.1379 kırpık50 0.1379 L50 0.1393 | >50: dTU +0.0001 dTB -0.0052

@@ -1,0 +1,46 @@
+{
+  "zaman": "2026-10-07T20:28:39",
+  "makine": "Yagmur-MacBook-Pro.local",
+  "os": "Darwin 25.6.0 (arm64)",
+  "python": "3.9.6",
+  "python_yolu": "/Users/yagmurbetultugcu/Desktop/ostimtech/YZL516-YapayZeka/.venv/bin/python3",
+  "gpu": {
+    "nvidia_smi": false,
+    "gpular": [],
+    "surucu": null,
+    "cuda_surucu": null
+  },
+  "torch": {
+    "kurulu": true,
+    "surum": "2.8.0",
+    "cuda_derlenmis": null,
+    "cuda_kullanilabilir": false,
+    "mps": true
+  },
+  "kaynak": {
+    "ram_gb": 18.0,
+    "ram_bos_gb": 5.6,
+    "disk_bos_gb": 165.9
+  },
+  "paketler": {
+    "torch": "2.8.0",
+    "recbole": "1.2.1",
+    "sklearn": "1.6.1",
+    "numpy": "1.26.4",
+    "pandas": "2.3.3",
+    "scipy": "1.13.1"
+  },
+  "araclar": {
+    "git": true,
+    "uv": false,
+    "conda": false,
+    "pip": true,
+    "ssh": true,
+    "nvcc": false,
+    "docker": true
+  },
+  "karar": {
+    "cikis_kodu": 10,
+    "ozet": "GPU YOK — bu makinede yalnız CPU-uygun konular (konu_sec.py list --gpu-yok); GPU isteyen konu için hesaplama-hedefi.md menüsü (C uzak / D Colab / E konu değiştir)"
+  }
+}

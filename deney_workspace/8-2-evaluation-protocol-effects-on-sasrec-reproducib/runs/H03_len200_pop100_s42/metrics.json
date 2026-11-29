@@ -1,0 +1,28 @@
+{
+  "val_ndcg@10": 0.4726,
+  "val_hit@10": 0.6998,
+  "val_recall@10": 0.6998,
+  "val_mrr@10": 0.4009,
+  "val_precision@10": 0.07,
+  "egitim_sure_sn": null,
+  "epoch_sure_sn": null,
+  "tepe_bellek_mb": null,
+  "cihaz": "cpu (arm64) — yalnız değerlendirme; eğitim Colab A100 (H03 tam aşama)",
+  "param_sayisi": 350144,
+  "degerlendirme_mod": "pop100",
+  "MAX_ITEM_LIST_LENGTH": 200,
+  "degerlendirme_sure_sn": 1534.56,
+  "en_iyi_epoch": 49,
+  "val_ndcg@10_kullanici_bazli": 0.472563,
+  "ort_aday_sayisi": 97.177,
+  "uzunluk_tutarsiz": 0,
+  "alt_grup": {
+    "val_ndcg@10_gecmis_51_200": 0.476738,
+    "val_ndcg@10_gecmis_gt200": 0.394989,
+    "val_ndcg@10_gecmis_le50": 0.531377,
+    "n_gecmis_51_200": 2605,
+    "n_gecmis_gt200": 1561,
+    "n_gecmis_le50": 1874
+  },
+  "negatif_sha256": "177d56deedd03fc70e23e7db86587969787edd04f906c27747644f33304c696e"
+}

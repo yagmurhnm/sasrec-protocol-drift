@@ -1,0 +1,17 @@
+[d2] başlangıç 2026-10-13T21:23:05 satır        4
+[d2] 21:23:05 --run-id D2_teshis_s42
+[d2]   rc=0
+[d2] 21:23:28 --run-id D2_teshis_s1234
+[d2]   rc=0
+[d2] 21:23:50 --run-id D2_teshis_s2020
+[d2]   rc=0
+[d2] 21:24:13 birlestir
+[d2] tumu            n= 6040 U 0.1380 T 0.1373 B 0.1421 | T−U -0.0007 [-0.002314, 0.000807] | T−B -0.0048 [-0.007332, -0.002211]
+[d2] gecmis_le50     n= 1874 U 0.1758 T 0.1758 B 0.1768 | T−U +0.0000 [0.0, 0.0] | T−B -0.0010 [-0.005312, 0.003243]
+[d2] gecmis_51_200   n= 2605 U 0.1380 T 0.1385 B 0.1443 | T−U +0.0005 [-0.001971, 0.003082] | T−B -0.0058 [-0.010031, -0.001468]
+[d2] gecmis_gt200    n= 1561 U 0.0928 T 0.0891 B 0.0969 | T−U -0.0038 [-0.007878, 0.000345] | T−B -0.0079 [-0.012569, -0.003178]
+[d2] gecmis_gt50     n= 4166 U 0.1211 T 0.1200 B 0.1265 | T−U -0.0011 [-0.003301, 0.001168] | T−B -0.0066 [-0.00979, -0.003337]
+[d2] okuma: O1 ağırlık kaynaklı: aynı girdide L200 < L50; kırpma L200'ü düzeltmiyor | ARIZA: False → /Users/yagmurbetultugcu/Desktop/ostimtech/YZL516-YapayZeka/yzmakaleuretimskill/deney_workspace/8-2-evaluation-protocol-effects-on-sasrec-reproducib/sonuclar/D2_teshis.json
+[d2]   rc=0
+[d2] bitiş 2026-10-13T21:24:15
+D2 rc=0

@@ -1,0 +1,23 @@
+{
+  "_uyari": "K5'e kadar KİLİTLİ. Yalnız önceki raporla (RAPOR.md §1) tutarlılık için. Kartlar/kapı okumaz.",
+  "test_full": {
+    "recall@10": 0.254,
+    "mrr@10": 0.1011,
+    "ndcg@10": 0.1368,
+    "hit@10": 0.254,
+    "precision@10": 0.0254
+  },
+  "kayitli_test": {
+    "ndcg@10": 0.1368,
+    "recall@10": 0.254,
+    "mrr@10": 0.1011,
+    "precision@10": 0.0254
+  },
+  "fark": {
+    "ndcg@10": 0.0,
+    "recall@10": 0.0,
+    "mrr@10": 0.0,
+    "precision@10": 0.0
+  },
+  "sure_sn": 0.48
+}

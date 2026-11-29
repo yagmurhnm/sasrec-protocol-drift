@@ -1,0 +1,7 @@
+Fri 09 Oct 2026 12:07:01 INFO  [Training]: train_batch_size = [2048] train_neg_sample_args: [{'distribution': 'none', 'sample_num': 'none', 'alpha': 'none', 'dynamic': False, 'candidate_num': 0}]
+Fri 09 Oct 2026 12:07:01 INFO  [Evaluation]: eval_batch_size = [4096] eval_args: [{'split': {'RS': [0.8, 0.1, 0.1]}, 'order': 'TO', 'group_by': None, 'mode': {'valid': 'full', 'test': 'full'}}]
+Fri 09 Oct 2026 12:13:38 INFO  epoch 0 training [time: 396.10s, train loss: 2759.1979]
+Fri 09 Oct 2026 12:13:48 INFO  epoch 0 evaluating [time: 10.50s, valid_score: 0.064500]
+Fri 09 Oct 2026 12:13:48 INFO  valid result: 
+recall@10 : 0.1316    mrr@10 : 0.0444    ndcg@10 : 0.0645    hit@10 : 0.1316    precision@10 : 0.0132
+Fri 09 Oct 2026 12:13:48 INFO  Loading model structure and parameters from /Users/yagmurbetultugcu/Desktop/ostimtech/YZL516-YapayZeka/yzmakaleuretimskill/deney_workspace/8-2-evaluation-protocol-effects-on-sasrec-reproducib/runs/H02_P2_duman_s2020/ckpt/SASRec-best.pth

@@ -1,0 +1,222 @@
+{
+  "olusturma_utc": "2026-10-12T21:04:26+00:00",
+  "olusturan": "deney-gelistirici, Faz 1.5 kayıt boşluğu (a). Makale için sonradan eklendi.",
+  "aciklama": "K3.5 geçmiş-maskeli yeniden puanlama kosum.py ile koşulmadı (.done/config.json yok). Bu dosya, çıktıların sha256 değerlerini, üretici betiği ve komutu, girdi checkpoint mühürlerini ve isteğe bağlı bağımsız yeniden üretim sonucunu kayda geçirir. Valid maskesi = kullanıcının train öğeleri. Test çağrılmadı.",
+  "uretici_betik": {
+    "yol": "sonuclar/hata-analizi-betik/maskeli_yeniden_puanla.py",
+    "sha256": "2692692e4769d9d27284244b639aec40ca472cf3e7f5097d1bd29c729bdfc645",
+    "mtime": "2026-10-12T19:37:51+03:00",
+    "not": "Betik mtime'ı ilk çıktının mtime'ından önce. Çıktılar bu betik sürümüyle uyumlu."
+  },
+  "uretim_komutu": {
+    "komut": "<venv>/bin/python -I sonuclar/hata-analizi-betik/maskeli_yeniden_puanla.py --tmp <scratch>/recbole_tmp",
+    "venv": "/Users/yagmurbetultugcu/Desktop/ostimtech/YZL516-YapayZeka/.venv/bin/python",
+    "cwd": "workspace kökü",
+    "log_ilk_satiri": "command line args [--tmp /private/tmp/claude-501/-Users-yagmurbetultugcu-Desktop-ostimtech-YZL516-YapayZeka-yzmakaleuretimskill/1e82fe5b-0c1a-44b4-b8a7-a7f7ee39d491/scratchpad/recbole_tmp] will not be used in RecBole",
+    "not": "Komut, betik docstring'i ve maskeli_log.txt'deki argümanlardan çıkarıldı. Özgün koşumda -I bayrağının kullanılıp kullanılmadığı kayıtlı değil. Çıktıyı etkilemez, çünkü betik PYTHONHASHSEED=0 ile kendini yeniden başlatır.",
+    "ilk_uretim_zamani": "çıktı mtime'ları 2026-10-12 19:38:00–19:39:15 (+03:00)"
+  },
+  "ciktilar": {
+    "sonuclar/hata-analizi-betik/cikti/maskeli_H03_len200_tam_s1234.csv": {
+      "sha256": "080615d314dd9a2e038975f42c616351231d995e6d8ecd6a20bd14184a07bbce",
+      "bayt": 342886,
+      "mtime": "2026-10-12T19:38:48+03:00"
+    },
+    "sonuclar/hata-analizi-betik/cikti/maskeli_H03_len200_tam_s2020.csv": {
+      "sha256": "27dfa298a794c7d6aad0849633de3e359e7246adabaad557ba49f41b253495f5",
+      "bayt": 342848,
+      "mtime": "2026-10-12T19:39:15+03:00"
+    },
+    "sonuclar/hata-analizi-betik/cikti/maskeli_H03_len200_tam_s42.csv": {
+      "sha256": "4c7b5a5ef168ad2866704acbbc51bf5310bae2d0d8345391b360ea6f2ed09f8b",
+      "bayt": 342796,
+      "mtime": "2026-10-12T19:38:20+03:00"
+    },
+    "sonuclar/hata-analizi-betik/cikti/maskeli_baseline_L50_tam_s1234.csv": {
+      "sha256": "d689accf15e1dde09cdb637d42cd492b01a1544742a45c2e4c82be1e1801a3d1",
+      "bayt": 342837,
+      "mtime": "2026-10-12T19:38:35+03:00"
+    },
+    "sonuclar/hata-analizi-betik/cikti/maskeli_baseline_L50_tam_s2020.csv": {
+      "sha256": "3a2b22c281544cba3419cfb4cb01d82a5291b8ccbe2c45c53e3f52470e60da98",
+      "bayt": 343018,
+      "mtime": "2026-10-12T19:39:03+03:00"
+    },
+    "sonuclar/hata-analizi-betik/cikti/maskeli_baseline_L50_tam_s42.csv": {
+      "sha256": "e15b17457cd40b6e64814c366a104d72598cb80fee41bf422962dadce23755e4",
+      "bayt": 342659,
+      "mtime": "2026-10-12T19:38:07+03:00"
+    },
+    "sonuclar/hata-analizi-betik/cikti/maskeli_baseline_ithal_s1234.csv": {
+      "sha256": "cede8ba9851d2152c32aca71ed7dd974ec6a728ddbaa75c64163483fe5cf589c",
+      "bayt": 342580,
+      "mtime": "2026-10-12T19:38:28+03:00"
+    },
+    "sonuclar/hata-analizi-betik/cikti/maskeli_baseline_ithal_s2020.csv": {
+      "sha256": "feae9a1f526a796fcd4af1316cd79a866956b4bfceff5ed1a47b44c7962d21bd",
+      "bayt": 342636,
+      "mtime": "2026-10-12T19:38:55+03:00"
+    },
+    "sonuclar/hata-analizi-betik/cikti/maskeli_baseline_ithal_s42.csv": {
+      "sha256": "87992c12ad2795f6fda26e8702112e8b08e75f1be3d1214dcca9a4fc6d0d2636",
+      "bayt": 342657,
+      "mtime": "2026-10-12T19:38:00+03:00"
+    },
+    "sonuclar/hata-analizi-betik/cikti/maskeli_ozet.json": {
+      "sha256": "74211ff69e4d65a0634f170c075279e5d46e0f7776300b28716e9033e866844c",
+      "bayt": 3098,
+      "mtime": "2026-10-12T19:39:15+03:00"
+    },
+    "sonuclar/hata-analizi-betik/cikti/maskeli_log.txt": {
+      "sha256": "efead94f4ca21c45fdb93fc608a0eb2ff4a5c101076cfdfe43ea1476907ab225",
+      "bayt": 17156,
+      "mtime": "2026-10-12T19:39:15+03:00"
+    }
+  },
+  "girdiler": {
+    "baseline_ithal_s42": {
+      "checkpoint": "rakip/checkpoints/seed_42/SASRec-best.pth",
+      "sha256": "0e51d004e9a56ba255874613a6b59a4ba69875706a0d9ba3368d7bd3116cfae0",
+      "muhur": "sonuclar/muhurlu/MUHUR.json",
+      "muhur_eslesme": true,
+      "config_kaynagi": "rakip/checkpoints/seed_42/SASRec-last.pth",
+      "config_sha256": "6588ed3b016992bd5fbbdf4fce9df5094f6aa956f1abd2f6a0c5ebbfea0412c5"
+    },
+    "baseline_L50_tam_s42": {
+      "checkpoint": "ckpt/baseline_L50_tam_s42/SASRec-best.pth",
+      "sha256": "c7b936e4ef3041ef4c54a06033860d6016090e20732c736e5a1c8a15b0e3419e",
+      "muhur": "sonuclar/muhurlu/H03_MUHUR.json",
+      "muhur_eslesme": true,
+      "config_kaynagi": "runs/baseline_L50_tam_s42/h03_ayrinti.json",
+      "config_sha256": "f3987b6179e49f3a8f8a40d7a7260063d5bfc4c04e30b5ba43afc239b53693f0"
+    },
+    "H03_len200_tam_s42": {
+      "checkpoint": "ckpt/H03_len200_tam_s42/SASRec-best.pth",
+      "sha256": "351bb33550c87f7fd5caed1ab8f0a095f9f000611b02dfc1ade39b81d15b72d6",
+      "muhur": "sonuclar/muhurlu/H03_MUHUR.json",
+      "muhur_eslesme": true,
+      "config_kaynagi": "runs/H03_len200_tam_s42/h03_ayrinti.json",
+      "config_sha256": "9929c199c7bfb686a6972aa7e761be38b533a3794d3576ddc6471c6de2fa94da"
+    },
+    "baseline_ithal_s1234": {
+      "checkpoint": "rakip/checkpoints/seed_1234/SASRec-best.pth",
+      "sha256": "2a973105d36641d54374d78542559abd5d5bf2f8438c06bf10bd029d090f5e82",
+      "muhur": "sonuclar/muhurlu/MUHUR.json",
+      "muhur_eslesme": true,
+      "config_kaynagi": "rakip/checkpoints/seed_1234/SASRec-last.pth",
+      "config_sha256": "43a9c73511ec020d0c41e1bc9bc47ca45dcaf40d444f1ef57b517bbe92af26f3"
+    },
+    "baseline_L50_tam_s1234": {
+      "checkpoint": "ckpt/baseline_L50_tam_s1234/SASRec-best.pth",
+      "sha256": "e8ce6aacf791c9573276843f1fa881e5dca2ace25f51329bd612a23f66e77160",
+      "muhur": "sonuclar/muhurlu/H03_MUHUR.json",
+      "muhur_eslesme": true,
+      "config_kaynagi": "runs/baseline_L50_tam_s1234/h03_ayrinti.json",
+      "config_sha256": "d8440309f33f05acc2aff1779814eb3d896104e8d4a483f0a7ffef3417d57098"
+    },
+    "H03_len200_tam_s1234": {
+      "checkpoint": "ckpt/H03_len200_tam_s1234/SASRec-best.pth",
+      "sha256": "7ffc54f329506ad1b1037d55f4a263898834d8a05926178647ae194da260fff2",
+      "muhur": "sonuclar/muhurlu/H03_MUHUR.json",
+      "muhur_eslesme": true,
+      "config_kaynagi": "runs/H03_len200_tam_s1234/h03_ayrinti.json",
+      "config_sha256": "79d15df211c09a75fcb994204c6bb987484037869c6f29e981824ba04624af35"
+    },
+    "baseline_ithal_s2020": {
+      "checkpoint": "rakip/checkpoints/seed_2020/SASRec-best.pth",
+      "sha256": "63c054fc5bd735f42b53f9261604d5ba96718cbc5f2951fa5d1c3fa737cb9809",
+      "muhur": "sonuclar/muhurlu/MUHUR.json",
+      "muhur_eslesme": true,
+      "config_kaynagi": "rakip/checkpoints/seed_2020/SASRec-last.pth",
+      "config_sha256": "075a56ffaf0a9d248510bcd4a70af5525a8c1f23cde584281613c1765c1b7872"
+    },
+    "baseline_L50_tam_s2020": {
+      "checkpoint": "ckpt/baseline_L50_tam_s2020/SASRec-best.pth",
+      "sha256": "ff6ef90924d710cc85aad6308bd1df89d6b4d8f0f88b3f50195adc95e440501f",
+      "muhur": "sonuclar/muhurlu/H03_MUHUR.json",
+      "muhur_eslesme": true,
+      "config_kaynagi": "runs/baseline_L50_tam_s2020/h03_ayrinti.json",
+      "config_sha256": "a2a138a9f18b184b29dfdef00479ac9853c9df7a5aa04a08dc39e2d98f530b2c"
+    },
+    "H03_len200_tam_s2020": {
+      "checkpoint": "ckpt/H03_len200_tam_s2020/SASRec-best.pth",
+      "sha256": "9802c399c22c347f23d95bdf7cb204a6f76f45b1eaa8458927e3e52a75795cfa",
+      "muhur": "sonuclar/muhurlu/H03_MUHUR.json",
+      "muhur_eslesme": true,
+      "config_kaynagi": "runs/H03_len200_tam_s2020/h03_ayrinti.json",
+      "config_sha256": "becc78398c67ebebab35d7c83c2714412e243b45b5d5cfaff431d04f238a67e4"
+    }
+  },
+  "veri": {
+    "ml-1m.inter_sha256": "e943abb91013a54c385828fdf5ab4ce49e957ca3a772adb30cde2a7d5539b389"
+  },
+  "ortam": {
+    "python": "3.9.6",
+    "platform": "macOS-26.6.2-arm64-arm-64bit"
+  },
+  "yeniden_uretim": {
+    "zaman_utc": "2026-10-12T21:09:40+00:00",
+    "rc": 0,
+    "yontem": "maskeli_yeniden_puanla.py değiştirilmeden içe aktarıldı. Yalnız modül değişkeni CIKTI scratch dizinine çevrildi ve main() varsayılan 9 run ile çağrıldı.",
+    "karsilastirma": {
+      "maskeli_H03_len200_tam_s1234.csv": {
+        "var": true,
+        "sha256": "080615d314dd9a2e038975f42c616351231d995e6d8ecd6a20bd14184a07bbce",
+        "esit": true
+      },
+      "maskeli_H03_len200_tam_s2020.csv": {
+        "var": true,
+        "sha256": "27dfa298a794c7d6aad0849633de3e359e7246adabaad557ba49f41b253495f5",
+        "esit": true
+      },
+      "maskeli_H03_len200_tam_s42.csv": {
+        "var": true,
+        "sha256": "4c7b5a5ef168ad2866704acbbc51bf5310bae2d0d8345391b360ea6f2ed09f8b",
+        "esit": true
+      },
+      "maskeli_baseline_L50_tam_s1234.csv": {
+        "var": true,
+        "sha256": "d689accf15e1dde09cdb637d42cd492b01a1544742a45c2e4c82be1e1801a3d1",
+        "esit": true
+      },
+      "maskeli_baseline_L50_tam_s2020.csv": {
+        "var": true,
+        "sha256": "3a2b22c281544cba3419cfb4cb01d82a5291b8ccbe2c45c53e3f52470e60da98",
+        "esit": true
+      },
+      "maskeli_baseline_L50_tam_s42.csv": {
+        "var": true,
+        "sha256": "e15b17457cd40b6e64814c366a104d72598cb80fee41bf422962dadce23755e4",
+        "esit": true
+      },
+      "maskeli_baseline_ithal_s1234.csv": {
+        "var": true,
+        "sha256": "cede8ba9851d2152c32aca71ed7dd974ec6a728ddbaa75c64163483fe5cf589c",
+        "esit": true
+      },
+      "maskeli_baseline_ithal_s2020.csv": {
+        "var": true,
+        "sha256": "feae9a1f526a796fcd4af1316cd79a866956b4bfceff5ed1a47b44c7962d21bd",
+        "esit": true
+      },
+      "maskeli_baseline_ithal_s42.csv": {
+        "var": true,
+        "sha256": "87992c12ad2795f6fda26e8702112e8b08e75f1be3d1214dcca9a4fc6d0d2636",
+        "esit": true
+      },
+      "maskeli_ozet.json": {
+        "var": true,
+        "sha256": "74211ff69e4d65a0634f170c075279e5d46e0f7776300b28716e9033e866844c",
+        "esit": true
+      }
+    },
+    "tum_esit": true,
+    "ortam": {
+      "torch": "2.8.0",
+      "recbole": "1.2.1",
+      "numpy": "1.26.4",
+      "pandas": "2.3.3",
+      "PYTHONHASHSEED": "0"
+    }
+  }
+}

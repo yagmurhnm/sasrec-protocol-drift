@@ -1,0 +1,508 @@
+{
+  "zaman_utc": "2026-10-14T08:05:53+00:00",
+  "kontrol": "R11",
+  "etiket": "hakem sonrası, test sonrası ek kontrol (R11); yalnız valid",
+  "onkayit": {
+    "dosya": "varyantlar/HAKEM_R11/BEKLENTI.md",
+    "sha256": "bdde075478bc3a0eec0e08f5d8ceea4a8a68b1a48e3d4c5d52eb0517dce0b250"
+  },
+  "eksik_seed": [],
+  "kosum": {
+    "42": {
+      "kimlik": {
+        "pop100": {
+          "neg_gecmiste_birebir": true,
+          "neg_benzersiz_birebir": true,
+          "aday_birebir": true,
+          "sira": {
+            "n_karsilastirilan": 6040,
+            "sira_farkli": 0,
+            "max_abs": 0,
+            "ndcg_degisen": 0,
+            "ornek": [],
+            "gecti": true
+          },
+          "ndcg_4hane": true,
+          "hit_4hane": true,
+          "ref": [
+            0.4799,
+            0.7081
+          ],
+          "gecti": true
+        },
+        "uni100": {
+          "neg_gecmiste_birebir": true,
+          "neg_benzersiz_birebir": true,
+          "aday_birebir": true,
+          "sira": {
+            "n_karsilastirilan": 6040,
+            "sira_farkli": 0,
+            "max_abs": 0,
+            "ndcg_degisen": 0,
+            "ornek": [],
+            "gecti": true
+          },
+          "ndcg_4hane": true,
+          "hit_4hane": true,
+          "ref": [
+            0.6088,
+            0.8166
+          ],
+          "gecti": true
+        }
+      },
+      "duman": 0,
+      "ortam": {
+        "python": "3.9.6",
+        "torch": "2.8.0",
+        "numpy": "1.26.4",
+        "recbole": "1.2.1",
+        "platform": "macOS-26.6.2-arm64-arm-64bit",
+        "PYTHONHASHSEED": "0",
+        "deterministic": true,
+        "cuda": false
+      },
+      "muhur": {
+        "rakip/checkpoints/seed_42/SASRec-best.pth": {
+          "sha256": "0e51d004e9a56ba255874613a6b59a4ba69875706a0d9ba3368d7bd3116cfae0",
+          "muhur": "0e51d004e9a56ba255874613a6b59a4ba69875706a0d9ba3368d7bd3116cfae0",
+          "esit": true
+        },
+        "rakip/checkpoints/seed_42/SASRec-last.pth": {
+          "sha256": "6588ed3b016992bd5fbbdf4fce9df5094f6aa956f1abd2f6a0c5ebbfea0412c5",
+          "muhur": "6588ed3b016992bd5fbbdf4fce9df5094f6aa956f1abd2f6a0c5ebbfea0412c5",
+          "esit": true
+        }
+      }
+    },
+    "1234": {
+      "kimlik": {
+        "pop100": {
+          "neg_gecmiste_birebir": true,
+          "neg_benzersiz_birebir": true,
+          "aday_birebir": true,
+          "sira": {
+            "n_karsilastirilan": 6040,
+            "sira_farkli": 0,
+            "max_abs": 0,
+            "ndcg_degisen": 0,
+            "ornek": [],
+            "gecti": true
+          },
+          "ndcg_4hane": true,
+          "hit_4hane": true,
+          "ref": [
+            0.4837,
+            0.7078
+          ],
+          "gecti": true
+        },
+        "uni100": {
+          "neg_gecmiste_birebir": true,
+          "neg_benzersiz_birebir": true,
+          "aday_birebir": true,
+          "sira": {
+            "n_karsilastirilan": 6040,
+            "sira_farkli": 0,
+            "max_abs": 0,
+            "ndcg_degisen": 0,
+            "ornek": [],
+            "gecti": true
+          },
+          "ndcg_4hane": true,
+          "hit_4hane": true,
+          "ref": [
+            0.6111,
+            0.8197
+          ],
+          "gecti": true
+        }
+      },
+      "duman": 0,
+      "ortam": {
+        "python": "3.9.6",
+        "torch": "2.8.0",
+        "numpy": "1.26.4",
+        "recbole": "1.2.1",
+        "platform": "macOS-26.6.2-arm64-arm-64bit",
+        "PYTHONHASHSEED": "0",
+        "deterministic": true,
+        "cuda": false
+      },
+      "muhur": {
+        "rakip/checkpoints/seed_1234/SASRec-best.pth": {
+          "sha256": "2a973105d36641d54374d78542559abd5d5bf2f8438c06bf10bd029d090f5e82",
+          "muhur": "2a973105d36641d54374d78542559abd5d5bf2f8438c06bf10bd029d090f5e82",
+          "esit": true
+        },
+        "rakip/checkpoints/seed_1234/SASRec-last.pth": {
+          "sha256": "43a9c73511ec020d0c41e1bc9bc47ca45dcaf40d444f1ef57b517bbe92af26f3",
+          "muhur": "43a9c73511ec020d0c41e1bc9bc47ca45dcaf40d444f1ef57b517bbe92af26f3",
+          "esit": true
+        }
+      }
+    },
+    "2020": {
+      "kimlik": {
+        "pop100": {
+          "neg_gecmiste_birebir": true,
+          "neg_benzersiz_birebir": true,
+          "aday_birebir": true,
+          "sira": {
+            "n_karsilastirilan": 6040,
+            "sira_farkli": 0,
+            "max_abs": 0,
+            "ndcg_degisen": 0,
+            "ornek": [],
+            "gecti": true
+          },
+          "ndcg_4hane": true,
+          "hit_4hane": true,
+          "ref": [
+            0.4859,
+            0.7078
+          ],
+          "gecti": true
+        },
+        "uni100": {
+          "neg_gecmiste_birebir": true,
+          "neg_benzersiz_birebir": true,
+          "aday_birebir": true,
+          "sira": {
+            "n_karsilastirilan": 6040,
+            "sira_farkli": 0,
+            "max_abs": 0,
+            "ndcg_degisen": 0,
+            "ornek": [],
+            "gecti": true
+          },
+          "ndcg_4hane": true,
+          "hit_4hane": true,
+          "ref": [
+            0.6117,
+            0.8202
+          ],
+          "gecti": true
+        }
+      },
+      "duman": 0,
+      "ortam": {
+        "python": "3.9.6",
+        "torch": "2.8.0",
+        "numpy": "1.26.4",
+        "recbole": "1.2.1",
+        "platform": "macOS-26.6.2-arm64-arm-64bit",
+        "PYTHONHASHSEED": "0",
+        "deterministic": true,
+        "cuda": false
+      },
+      "muhur": {
+        "rakip/checkpoints/seed_2020/SASRec-best.pth": {
+          "sha256": "63c054fc5bd735f42b53f9261604d5ba96718cbc5f2951fa5d1c3fa737cb9809",
+          "muhur": "63c054fc5bd735f42b53f9261604d5ba96718cbc5f2951fa5d1c3fa737cb9809",
+          "esit": true
+        },
+        "rakip/checkpoints/seed_2020/SASRec-last.pth": {
+          "sha256": "075a56ffaf0a9d248510bcd4a70af5525a8c1f23cde584281613c1765c1b7872",
+          "muhur": "075a56ffaf0a9d248510bcd4a70af5525a8c1f23cde584281613c1765c1b7872",
+          "esit": true
+        }
+      }
+    }
+  },
+  "duman": false,
+  "seedler": [
+    42,
+    1234,
+    2020
+  ],
+  "protokol": {
+    "pop100": {
+      "ortak_negatif_ayni_sha": {
+        "101": true,
+        "202": true,
+        "303": true,
+        "404": true
+      },
+      "ndcg@10": {
+        "hucre": {
+          "42": {
+            "42": 0.47985,
+            "101": 0.481469,
+            "202": 0.480477,
+            "303": 0.481165,
+            "404": 0.483299,
+            "1234": NaN,
+            "2020": NaN
+          },
+          "1234": {
+            "42": NaN,
+            "101": 0.482026,
+            "202": 0.482898,
+            "303": 0.482261,
+            "404": 0.486336,
+            "1234": 0.483695,
+            "2020": NaN
+          },
+          "2020": {
+            "42": NaN,
+            "101": 0.482535,
+            "202": 0.484678,
+            "303": 0.484116,
+            "404": 0.487133,
+            "1234": NaN,
+            "2020": 0.485925
+          }
+        },
+        "sd_neg_model_basina": [
+          0.001305,
+          0.001742,
+          0.001753
+        ],
+        "sd_neg": 0.0016133519517534539,
+        "ort5_model_basina": [
+          0.481252,
+          0.483443,
+          0.484878
+        ],
+        "aralik5_model_basina": [
+          0.003449,
+          0.00431,
+          0.004598
+        ],
+        "sd_model_ana": 0.0030732129941154337,
+        "sd_model_ortak": 0.0016620248982867263,
+        "sd_model_ort5": 0.0018259258770804497,
+        "iki_yonlu": {
+          "MS_model": 9.177387735900167e-06,
+          "MS_negatif": 7.86088907047503e-06,
+          "MS_kalinti": 6.239731047333309e-07,
+          "var_model": 2.138353657791709e-06,
+          "var_negatif_ortak": 2.4123053219138997e-06,
+          "var_kalinti(model×cekilis)": 6.239731047333309e-07
+        },
+        "oran_sd_neg_sd_model_ana": 0.524972383900071,
+        "analitik_sd_R9": 0.0017738058473950782,
+        "oran_sd_neg_analitik": 0.9095425827594047
+      },
+      "hit@10": {
+        "hucre": {
+          "42": {
+            "42": 0.708113,
+            "101": 0.705132,
+            "202": 0.70447,
+            "303": 0.707285,
+            "404": 0.704139,
+            "1234": NaN,
+            "2020": NaN
+          },
+          "1234": {
+            "42": NaN,
+            "101": 0.705464,
+            "202": 0.706126,
+            "303": 0.703477,
+            "404": 0.708113,
+            "1234": 0.707781,
+            "2020": NaN
+          },
+          "2020": {
+            "42": NaN,
+            "101": 0.703974,
+            "202": 0.709437,
+            "303": 0.708444,
+            "404": 0.710265,
+            "1234": NaN,
+            "2020": 0.707781
+          }
+        },
+        "sd_neg_model_basina": [
+          0.001769,
+          0.001879,
+          0.002432
+        ],
+        "sd_neg": 0.002047230919212581,
+        "ort5_model_basina": [
+          0.705828,
+          0.706192,
+          0.70798
+        ],
+        "aralik5_model_basina": [
+          0.003974,
+          0.004636,
+          0.006291
+        ],
+        "sd_model_ana": 0.00019117222113407931,
+        "sd_model_ortak": 0.002419618815120119,
+        "sd_model_ort5": 0.0011519825119043082,
+        "iki_yonlu": {
+          "MS_model": 8.65048627253239e-06,
+          "MS_negatif": 3.6753620059418787e-06,
+          "MS_kalinti": 4.922578189800009e-06,
+          "var_model": 9.319770206830952e-07,
+          "var_negatif_ortak": 0.0,
+          "var_kalinti(model×cekilis)": 4.922578189800009e-06
+        },
+        "oran_sd_neg_sd_model_ana": 10.708830535461262,
+        "analitik_sd_R9": 0.0019235070694117362,
+        "oran_sd_neg_analitik": 1.064322014599449
+      },
+      "okuma": "N1 çekiliş bileşeni büyük (sd_neg ≥ 0.5·sd_model_ana)",
+      "analitik_uyari": null
+    },
+    "uni100": {
+      "ortak_negatif_ayni_sha": {
+        "101": true,
+        "202": true,
+        "303": true,
+        "404": true
+      },
+      "ndcg@10": {
+        "hucre": {
+          "42": {
+            "42": 0.608818,
+            "101": 0.614068,
+            "202": 0.608561,
+            "303": 0.611432,
+            "404": 0.608019,
+            "1234": NaN,
+            "2020": NaN
+          },
+          "1234": {
+            "42": NaN,
+            "101": 0.616114,
+            "202": 0.613432,
+            "303": 0.613838,
+            "404": 0.613402,
+            "1234": 0.611064,
+            "2020": NaN
+          },
+          "2020": {
+            "42": NaN,
+            "101": 0.613999,
+            "202": 0.610824,
+            "303": 0.610486,
+            "404": 0.610632,
+            "1234": NaN,
+            "2020": 0.611742
+          }
+        },
+        "sd_neg_model_basina": [
+          0.002541,
+          0.001794,
+          0.001461
+        ],
+        "sd_neg": 0.0019840831666229743,
+        "ort5_model_basina": [
+          0.61018,
+          0.61357,
+          0.611537
+        ],
+        "aralik5_model_basina": [
+          0.006049,
+          0.00505,
+          0.003513
+        ],
+        "sd_model_ana": 0.001530632333786721,
+        "sd_model_ortak": 0.002098748214769957,
+        "sd_model_ort5": 0.0017064845589273513,
+        "iki_yonlu": {
+          "MS_model": 1.453356590573332e-05,
+          "MS_negatif": 1.0282628288588718e-05,
+          "MS_kalinti": 1.0284701234222776e-06,
+          "var_model": 3.3762739455777608e-06,
+          "var_negatif_ortak": 3.084719388388814e-06,
+          "var_kalinti(model×cekilis)": 1.0284701234222776e-06
+        },
+        "oran_sd_neg_sd_model_ana": 1.2962506559066571,
+        "analitik_sd_R9": 0.0019050561586517229,
+        "oran_sd_neg_analitik": 1.0414827707899077
+      },
+      "hit@10": {
+        "hucre": {
+          "42": {
+            "42": 0.816556,
+            "101": 0.820861,
+            "202": 0.818046,
+            "303": 0.818874,
+            "404": 0.81755,
+            "1234": NaN,
+            "2020": NaN
+          },
+          "1234": {
+            "42": NaN,
+            "101": 0.821026,
+            "202": 0.818543,
+            "303": 0.820199,
+            "404": 0.820695,
+            "1234": 0.819702,
+            "2020": NaN
+          },
+          "2020": {
+            "42": NaN,
+            "101": 0.820695,
+            "202": 0.818543,
+            "303": 0.821026,
+            "404": 0.817881,
+            "1234": NaN,
+            "2020": 0.820199
+          }
+        },
+        "sd_neg_model_basina": [
+          0.001622,
+          0.000972,
+          0.001382
+        ],
+        "sd_neg": 0.0013524912961568403,
+        "ort5_model_basina": [
+          0.818377,
+          0.820033,
+          0.819669
+        ],
+        "aralik5_model_basina": [
+          0.004305,
+          0.002483,
+          0.003146
+        ],
+        "sd_model_ana": 0.001975227175044266,
+        "sd_model_ortak": 0.0010339398830364135,
+        "sd_model_ort5": 0.0008700066672732878,
+        "iki_yonlu": {
+          "MS_model": 1.6515168770083567e-06,
+          "MS_negatif": 4.022572138666362e-06,
+          "MS_kalinti": 8.748699499750096e-07,
+          "var_model": 1.9416173175833678e-07,
+          "var_negatif_ortak": 1.0492340628971175e-06,
+          "var_kalinti(model×cekilis)": 8.748699499750096e-07
+        },
+        "oran_sd_neg_sd_model_ana": 0.6847269586226356,
+        "analitik_sd_R9": 0.001792297049123615,
+        "oran_sd_neg_analitik": 0.7546133587722929
+      },
+      "okuma": "N1 çekiliş bileşeni büyük (sd_neg ≥ 0.5·sd_model_ana)",
+      "kol_farki_olcek": {
+        "valid_L200-L50_ndcg": {
+          "fark": 0.0005,
+          "2sd_neg": 0.003968166333245949,
+          "ayirt_edilemez": true
+        },
+        "valid_L200-L50_hr": {
+          "fark": 0.0038,
+          "2sd_neg": 0.0027049825923136806,
+          "ayirt_edilemez": false
+        },
+        "test_L200-L50_ndcg": {
+          "fark": 0.0016,
+          "2sd_neg": 0.003968166333245949,
+          "ayirt_edilemez": true
+        },
+        "test_L200-L50_hr": {
+          "fark": 0.0061,
+          "2sd_neg": 0.0027049825923136806,
+          "ayirt_edilemez": false
+        }
+      },
+      "kol_farki_siniri": "L50 ve L200 aynı seed'de aynı negatifleri paylaşır; eşli farkın çekiliş varyansı bu kontrolde ölçülmedi (yalnız ebeveyn düzeyi)",
+      "analitik_uyari": null
+    }
+  }
+}

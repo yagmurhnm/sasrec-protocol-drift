@@ -1,0 +1,7 @@
+[kosum] torch 2.11.0+cu130 cuda_available=True
+[kosum] başladı run=baseline_L50_tam_s2020 pid=10679
+[kosum] torch 2.11.0+cu130 cuda_available=True
+[kosum] başladı run=baseline_L50_tam_s2020 pid=1713
+[kosum] torch 2.11.0+cu130 cuda_available=True
+[kosum] başladı run=baseline_L50_tam_s2020 pid=4422
+[kosum] bitti run=baseline_L50_tam_s2020 rc=0 sure=2428.0s  val_recall@10=0.2611, val_mrr@10=0.1023, val_ndcg@10=0.1393, val_hit@10=0.2611, val_precision@10=0.0261, val_ornek_sayisi=6040

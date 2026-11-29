@@ -1,0 +1,14 @@
+{
+ "zaman_utc": "2026-10-14T07:40:15Z",
+ "kosum_yeri": "yerel CPU (M3 Pro), Colab yerine kullanıcı kararıyla (2026-10-14)",
+ "sha256": {
+  "varyantlar/HAKEM_R11/BEKLENTI.md": "bdde075478bc3a0eec0e08f5d8ceea4a8a68b1a48e3d4c5d52eb0517dce0b250",
+  "varyantlar/HAKEM_R12/BEKLENTI.md": "6b5922abca7e0aa9a2ae8de6c05e6e2cee884949fbe1721ccb87108d704984d3",
+  "varyantlar/HAKEM_R14/BEKLENTI.md": "4560485d91ef0d519d50548f1c17fcf686a6e13821ad2200952f2eab3aaff72b",
+  "varyantlar/HAKEM_ortak/ONKAYIT_MUHUR.txt": "3007f932d2c953bedef4f50f0710d1938136e49de0f2c4749fcd6a5dcf97db3b",
+  "varyantlar/HAKEM_ortak/ortak.py": "521b0a016bbbc4febc25490c6e62b96dcad9a0667c8b66c99d55cf1f12d325f3",
+  "varyantlar/HAKEM_ortak/revizyon_kontrol.py": "348877bddfa3bc499afc3272fa24d4024199510d50f6eaa53a987c92fd1f7a28",
+  "colab/revizyon-paket.zip": "8da4ee82025388857c31335151596557b63e844af680157bba754ec4e70d706b",
+  "colab/revizyon-kontrol.ipynb": "647108fbeffbf0962bad92d63edeef512927231afa23df8c85e3563b406377da"
+ }
+}

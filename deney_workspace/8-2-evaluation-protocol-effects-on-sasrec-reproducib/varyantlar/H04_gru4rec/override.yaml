@@ -1,0 +1,2 @@
+# H04 kartı "Uygulama notu": tek değişken model. Model hiperparametreleri RecBole 1.2.1 GRU4Rec.yaml'dan gelir.
+model: GRU4Rec

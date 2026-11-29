@@ -1,0 +1,20 @@
+[g2] mühür tamam: best 0e51d004e9a5…, last 6588ed3b0169…
+command line args [--tmp /private/tmp/claude-501/-Users-yagmurbetultugcu-Desktop-ostimtech-YZL516-YapayZeka-yzmakaleuretimskill/1e82fe5b-0c1a-44b4-b8a7-a7f7ee39d491/scratchpad/g2_tmp] will not be used in RecBole
+/Users/yagmurbetultugcu/Desktop/ostimtech/YZL516-YapayZeka/.venv/lib/python3.9/site-packages/recbole/data/dataset/dataset.py:648: FutureWarning: A value is trying to be set on a copy of a DataFrame or Series through chained assignment using an inplace method.
+The behavior will change in pandas 3.0. This inplace method will never work because the intermediate object on which we are setting values always behaves as a copy.
+
+For example, when doing 'df[col].method(value, inplace=True)', try using 'df.method({col: value}, inplace=True)' or df[col] = df[col].method(value) instead, to perform the operation inplace on the original object.
+
+
+  feat[field].fillna(value=0, inplace=True)
+/Users/yagmurbetultugcu/Desktop/ostimtech/YZL516-YapayZeka/.venv/lib/python3.9/site-packages/recbole/data/dataset/dataset.py:650: FutureWarning: A value is trying to be set on a copy of a DataFrame or Series through chained assignment using an inplace method.
+The behavior will change in pandas 3.0. This inplace method will never work because the intermediate object on which we are setting values always behaves as a copy.
+
+For example, when doing 'df[col].method(value, inplace=True)', try using 'df.method({col: value}, inplace=True)' or df[col] = df[col].method(value) instead, to perform the operation inplace on the original object.
+
+
+  feat[field].fillna(value=feat[field].mean(), inplace=True)
+[g2] 6040 kullanıcı puanlandı
+[g2] denetimler tamam: (i) 6040/6040, (ii) küme farkı 0, sıra farkı 0, (iii) 0
+[g2] seçim: [('T1', '2699'), ('T2', '3580'), ('K', '2356'), ('D', '2032')]  kümeler {'T': 48, 'K': 341, 'D': 490}
+[g2] yazıldı: G2_nitel_panel.csv (80 satır), G2_nitel_panel.md

@@ -1,0 +1,39 @@
+{
+  "run_id": "H02_P2_tam_s42",
+  "varyant": "H02_P2",
+  "seed": "42",
+  "etiket": "H02 tam T4 300 epoch",
+  "ebeveyn": null,
+  "hipotez": "H02",
+  "kuyruk": "h02-p2-split",
+  "asama": 3,
+  "kural": null,
+  "komut": [
+    "/usr/bin/python3",
+    "/content/drive/MyDrive/Colab Notebooks/yzl516_h02/ws/scripts/h02_egit.py",
+    "--ws",
+    "/content/drive/MyDrive/Colab Notebooks/yzl516_h02/ws",
+    "--protokol",
+    "P2",
+    "--seed",
+    "42",
+    "--epochs",
+    "300",
+    "--ckpt-dir",
+    "/content/drive/MyDrive/Colab Notebooks/yzl516_h02/ws/ckpt/H02_P2_tam_s42",
+    "--out-dir",
+    "/content/drive/MyDrive/Colab Notebooks/yzl516_h02/ws/runs/H02_P2_tam_s42",
+    "--gpu-zorunlu"
+  ],
+  "cwd": "/content/drive/MyDrive/Colab Notebooks/yzl516_h02/ws",
+  "baslangic": "2026-10-09T18:57:06",
+  "makine": "ae8dbae2b9a8",
+  "kaynak_turu": "egitim",
+  "zorunlu_anahtar": [
+    "epoch_sure_sn",
+    "tepe_bellek_mb"
+  ],
+  "python": "/usr/bin/python3",
+  "platform": "Linux-6.6.122+-x86_64-with-glibc2.39",
+  "sarmalayici": "WS/scripts/kosum.py"
+}

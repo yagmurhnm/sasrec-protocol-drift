@@ -1,0 +1,700 @@
+{
+ "olusturma_utc": "2026-10-12T21:31:40+00:00",
+ "olusturan": "deney-gelistirici, Faz 1.5 G1 (makale için sonradan eklendi)",
+ "aciklama": "Valid pop100 (RecBole 1.2.1 RepeatableSampler; popülerlik tüm veriden sayılır, yalnız hedef dışlanır, örnekleme yerine koyarak yapılır; varyantlar/H01_pop100/NOT.md). Yeniden eğitim yok. Mühürlü checkpoint'ler yerel CPU'da yalnız valid ile değerlendirildi. Test çağrılmadı.",
+ "beklenti_dosyasi": {
+  "yol": "sonuclar/faz15-betik/G1_G2_beklenti.md",
+  "sha256": "2affab61e1220b5b6050c8a5666697108f06e28397a48d71b4c5d77b9e5585b0"
+ },
+ "kollar": {
+  "ithal": {
+   "aciklama": "ebeveyn baseline_ithal (T4, L=50); H01 run'ları h01a3_pop100_s* (varyantlar/H01_ortak/degerlendir.py)",
+   "run_id": [
+    "h01a3_pop100_s42",
+    "h01a3_pop100_s1234",
+    "h01a3_pop100_s2020"
+   ],
+   "seed": {
+    "42": {
+     "val_ndcg@10": 0.4799,
+     "val_hit@10": 0.7081,
+     "val_mrr@10": 0.408,
+     "ort_aday_sayisi": 97.177,
+     "negatif_sha256": null,
+     "sure_sn": 65.0,
+     "run_id": "h01a3_pop100_s42"
+    },
+    "1234": {
+     "val_ndcg@10": 0.4837,
+     "val_hit@10": 0.7078,
+     "val_mrr@10": 0.4132,
+     "ort_aday_sayisi": 97.105,
+     "negatif_sha256": null,
+     "sure_sn": 55.3,
+     "run_id": "h01a3_pop100_s1234"
+    },
+    "2020": {
+     "val_ndcg@10": 0.4859,
+     "val_hit@10": 0.7078,
+     "val_mrr@10": 0.4162,
+     "ort_aday_sayisi": 97.142,
+     "negatif_sha256": null,
+     "sure_sn": 55.5,
+     "run_id": "h01a3_pop100_s2020"
+    }
+   },
+   "val_ndcg@10": {
+    "ort": 0.483167,
+    "std_ddof1": 0.003035
+   },
+   "val_hit@10": {
+    "ort": 0.7079,
+    "std_ddof1": 0.000173
+   },
+   "val_mrr@10": {
+    "ort": 0.412467,
+    "std_ddof1": 0.004149
+   }
+  },
+  "L50": {
+   "aciklama": "baseline_L50_tam (A100, L=50, donanım-eşli kontrol); bu çalışma, Faz 1.5 G1",
+   "run_id": [
+    "baseline_L50_pop100_s42",
+    "baseline_L50_pop100_s1234",
+    "baseline_L50_pop100_s2020"
+   ],
+   "seed": {
+    "42": {
+     "val_ndcg@10": 0.4818,
+     "val_hit@10": 0.7051,
+     "val_mrr@10": 0.4113,
+     "ort_aday_sayisi": 97.177,
+     "negatif_sha256": "177d56deedd03fc70e23e7db86587969787edd04f906c27747644f33304c696e",
+     "sure_sn": 73.7,
+     "run_id": "baseline_L50_pop100_s42"
+    },
+    "1234": {
+     "val_ndcg@10": 0.4826,
+     "val_hit@10": 0.701,
+     "val_mrr@10": 0.4138,
+     "ort_aday_sayisi": 97.105,
+     "negatif_sha256": "935a127444986df1692f3054f2ec82b6826f5f8700b05bbf417ca9ae5d96f510",
+     "sure_sn": 76.1,
+     "run_id": "baseline_L50_pop100_s1234"
+    },
+    "2020": {
+     "val_ndcg@10": 0.4724,
+     "val_hit@10": 0.696,
+     "val_mrr@10": 0.4021,
+     "ort_aday_sayisi": 97.142,
+     "negatif_sha256": "a45cfa8da84d3bdf8dfaec63b68c5ae1a61611b6cbc89fcdaa4d39913c6288cd",
+     "sure_sn": 83.2,
+     "run_id": "baseline_L50_pop100_s2020"
+    }
+   },
+   "val_ndcg@10": {
+    "ort": 0.478933,
+    "std_ddof1": 0.005672
+   },
+   "val_hit@10": {
+    "ort": 0.7007,
+    "std_ddof1": 0.004557
+   },
+   "val_mrr@10": {
+    "ort": 0.409067,
+    "std_ddof1": 0.006161
+   }
+  },
+  "L200": {
+   "aciklama": "H03_len200_tam (A100, L=200); bu çalışma, Faz 1.5 G1",
+   "run_id": [
+    "H03_len200_pop100_s42",
+    "H03_len200_pop100_s1234",
+    "H03_len200_pop100_s2020"
+   ],
+   "seed": {
+    "42": {
+     "val_ndcg@10": 0.4726,
+     "val_hit@10": 0.6998,
+     "val_mrr@10": 0.4009,
+     "ort_aday_sayisi": 97.177,
+     "negatif_sha256": "177d56deedd03fc70e23e7db86587969787edd04f906c27747644f33304c696e",
+     "sure_sn": 1552.7,
+     "run_id": "H03_len200_pop100_s42"
+    },
+    "1234": {
+     "val_ndcg@10": 0.4748,
+     "val_hit@10": 0.698,
+     "val_mrr@10": 0.4046,
+     "ort_aday_sayisi": 97.105,
+     "negatif_sha256": "935a127444986df1692f3054f2ec82b6826f5f8700b05bbf417ca9ae5d96f510",
+     "sure_sn": 214.1,
+     "run_id": "H03_len200_pop100_s1234"
+    },
+    "2020": {
+     "val_ndcg@10": 0.4791,
+     "val_hit@10": 0.7033,
+     "val_mrr@10": 0.4087,
+     "ort_aday_sayisi": 97.142,
+     "negatif_sha256": "a45cfa8da84d3bdf8dfaec63b68c5ae1a61611b6cbc89fcdaa4d39913c6288cd",
+     "sure_sn": 218.0,
+     "run_id": "H03_len200_pop100_s2020"
+    }
+   },
+   "val_ndcg@10": {
+    "ort": 0.4755,
+    "std_ddof1": 0.003306
+   },
+   "val_hit@10": {
+    "ort": 0.700367,
+    "std_ddof1": 0.002695
+   },
+   "val_mrr@10": {
+    "ort": 0.404733,
+    "std_ddof1": 0.003902
+   }
+  }
+ },
+ "denetim": {
+  "n_kullanici": 6040,
+  "negatif_sha256_L50_eq_L200": {
+   "42": true,
+   "1234": true,
+   "2020": true
+  },
+  "negatif_sha256_seedler_farkli": true,
+  "aday_sayisi_kullanici_bazinda_ithal_eq_L50_eq_L200": {
+   "42": true,
+   "1234": true,
+   "2020": true
+  },
+  "uzunluk_tutarsiz": {
+   "L50_s42": 0,
+   "L50_s1234": 0,
+   "L50_s2020": 0,
+   "L200_s42": 0,
+   "L200_s1234": 0,
+   "L200_s2020": 0
+  },
+  "kullanici_bazli_fark_max": 4.999999999999449e-05,
+  "sinama_ebeveyn_s42": {
+   "aciklama": "varyantlar/H03_ortak/uni100_degerlendir.py --ckpt rakip/checkpoints/seed_42/SASRec-best.pth --cfg rakip/checkpoints/seed_42/SASRec-last.pth --override varyantlar/H01_pop100/override.yaml --muhur sonuclar/muhurlu/MUHUR.json --seed 42 (scratch çıktısı; kopya: sonuclar/faz15-betik/sinama_ithal_pop100_s42/)",
+   "sinama": {
+    "val_ndcg@10": 0.4799,
+    "val_hit@10": 0.7081,
+    "val_mrr@10": 0.408
+   },
+   "h01a3_pop100_s42": {
+    "val_ndcg@10": 0.4799,
+    "val_hit@10": 0.7081,
+    "val_mrr@10": 0.408
+   },
+   "metrikler_esit": true,
+   "sira_0_esit_kullanici": 6040,
+   "aday_sayisi_esit_kullanici": 6040,
+   "ort_aday_sayisi": [
+    97.177,
+    97.177
+   ],
+   "negatif_sha256": "177d56deedd03fc70e23e7db86587969787edd04f906c27747644f33304c696e",
+   "negatif_sha256_eq_L50_s42": true
+  }
+ },
+ "delta": {
+  "L200_eksi_L50": {
+   "val_ndcg@10": {
+    "seed": {
+     "42": -0.0092,
+     "1234": -0.0078,
+     "2020": 0.0067
+    },
+    "ort": -0.003433,
+    "std_ddof1": 0.008804
+   },
+   "val_hit@10": {
+    "seed": {
+     "42": -0.0053,
+     "1234": -0.003,
+     "2020": 0.0073
+    },
+    "ort": -0.000333,
+    "std_ddof1": 0.00671
+   },
+   "val_mrr@10": {
+    "seed": {
+     "42": -0.0104,
+     "1234": -0.0092,
+     "2020": 0.0066
+    },
+    "ort": -0.004333,
+    "std_ddof1": 0.009488
+   }
+  },
+  "L200_eksi_ithal": {
+   "val_ndcg@10": {
+    "seed": {
+     "42": -0.0073,
+     "1234": -0.0089,
+     "2020": -0.0068
+    },
+    "ort": -0.007667,
+    "std_ddof1": 0.001097
+   },
+   "val_hit@10": {
+    "seed": {
+     "42": -0.0083,
+     "1234": -0.0098,
+     "2020": -0.0045
+    },
+    "ort": -0.007533,
+    "std_ddof1": 0.002732
+   },
+   "val_mrr@10": {
+    "seed": {
+     "42": -0.0071,
+     "1234": -0.0086,
+     "2020": -0.0075
+    },
+    "ort": -0.007733,
+    "std_ddof1": 0.000777
+   }
+  },
+  "L50_eksi_ithal": {
+   "val_ndcg@10": {
+    "seed": {
+     "42": 0.0019,
+     "1234": -0.0011,
+     "2020": -0.0135
+    },
+    "ort": -0.004233,
+    "std_ddof1": 0.008164
+   },
+   "val_hit@10": {
+    "seed": {
+     "42": -0.003,
+     "1234": -0.0068,
+     "2020": -0.0118
+    },
+    "ort": -0.0072,
+    "std_ddof1": 0.004414
+   },
+   "val_mrr@10": {
+    "seed": {
+     "42": 0.0033,
+     "1234": 0.0006,
+     "2020": -0.0141
+    },
+    "ort": -0.0034,
+    "std_ddof1": 0.009364
+   }
+  }
+ },
+ "kullanici_esli": {
+  "yontem": "kullanıcı başına metrik, her kolda 3 seed ortalaması; fark = kol A − kol B; %95 GA: kullanıcılar üzerinde yüzdelik bootstrap, B=10000, rng seed 20261012 (seed varyansı bu GA'ya girmez). H03_ikincil.json kullanici_esli_full ile aynı yöntem.",
+  "L200_eksi_L50": {
+   "val_ndcg@10": {
+    "tum": {
+     "n": 6040,
+     "fark_ort": -0.003439,
+     "ga95": [
+      -0.006061,
+      -0.000876
+     ]
+    },
+    "gecmis_le50": {
+     "n": 1874,
+     "fark_ort": 0.002432,
+     "ga95": [
+      -0.00187,
+      0.00667
+     ]
+    },
+    "gecmis_51_200": {
+     "n": 2605,
+     "fark_ort": -0.010167,
+     "ga95": [
+      -0.014532,
+      -0.005799
+     ]
+    },
+    "gecmis_gt200": {
+     "n": 1561,
+     "fark_ort": 0.000739,
+     "ga95": [
+      -0.003984,
+      0.005419
+     ]
+    }
+   },
+   "val_hit@10": {
+    "tum": {
+     "n": 6040,
+     "fark_ort": -0.000331,
+     "ga95": [
+      -0.004029,
+      0.003366
+     ]
+    },
+    "gecmis_le50": {
+     "n": 1874,
+     "fark_ort": 0.007826,
+     "ga95": [
+      0.002312,
+      0.013518
+     ]
+    },
+    "gecmis_51_200": {
+     "n": 2605,
+     "fark_ort": -0.010749,
+     "ga95": [
+      -0.017147,
+      -0.004351
+     ]
+    },
+    "gecmis_gt200": {
+     "n": 1561,
+     "fark_ort": 0.00726,
+     "ga95": [
+      0.000214,
+      0.014521
+     ]
+    }
+   },
+   "val_mrr@10": {
+    "tum": {
+     "n": 6040,
+     "fark_ort": -0.004312,
+     "ga95": [
+      -0.007295,
+      -0.0014
+     ]
+    },
+    "gecmis_le50": {
+     "n": 1874,
+     "fark_ort": 0.000886,
+     "ga95": [
+      -0.004247,
+      0.005977
+     ]
+    },
+    "gecmis_51_200": {
+     "n": 2605,
+     "fark_ort": -0.009951,
+     "ga95": [
+      -0.014874,
+      -0.005074
+     ]
+    },
+    "gecmis_gt200": {
+     "n": 1561,
+     "fark_ort": -0.001141,
+     "ga95": [
+      -0.006402,
+      0.004137
+     ]
+    }
+   },
+   "seed_esli_hit": {
+    "42": {
+     "kazanan": 130,
+     "kaybeden": 162
+    },
+    "1234": {
+     "kazanan": 150,
+     "kaybeden": 168
+    },
+    "2020": {
+     "kazanan": 195,
+     "kaybeden": 151
+    }
+   }
+  },
+  "L200_eksi_ithal": {
+   "val_ndcg@10": {
+    "tum": {
+     "n": 6040,
+     "fark_ort": -0.007675,
+     "ga95": [
+      -0.010215,
+      -0.005142
+     ]
+    },
+    "gecmis_le50": {
+     "n": 1874,
+     "fark_ort": -0.003848,
+     "ga95": [
+      -0.007984,
+      0.000354
+     ]
+    },
+    "gecmis_51_200": {
+     "n": 2605,
+     "fark_ort": -0.014254,
+     "ga95": [
+      -0.018556,
+      -0.009916
+     ]
+    },
+    "gecmis_gt200": {
+     "n": 1561,
+     "fark_ort": -0.001291,
+     "ga95": [
+      -0.005953,
+      0.003307
+     ]
+    }
+   },
+   "val_hit@10": {
+    "tum": {
+     "n": 6040,
+     "fark_ort": -0.007506,
+     "ga95": [
+      -0.011203,
+      -0.003808
+     ]
+    },
+    "gecmis_le50": {
+     "n": 1874,
+     "fark_ort": -0.004447,
+     "ga95": [
+      -0.009961,
+      0.001067
+     ]
+    },
+    "gecmis_51_200": {
+     "n": 2605,
+     "fark_ort": -0.015739,
+     "ga95": [
+      -0.022393,
+      -0.009469
+     ]
+    },
+    "gecmis_gt200": {
+     "n": 1561,
+     "fark_ort": 0.002562,
+     "ga95": [
+      -0.004484,
+      0.010036
+     ]
+    }
+   },
+   "val_mrr@10": {
+    "tum": {
+     "n": 6040,
+     "fark_ort": -0.007753,
+     "ga95": [
+      -0.010693,
+      -0.0049
+     ]
+    },
+    "gecmis_le50": {
+     "n": 1874,
+     "fark_ort": -0.003845,
+     "ga95": [
+      -0.008692,
+      0.000974
+     ]
+    },
+    "gecmis_51_200": {
+     "n": 2605,
+     "fark_ort": -0.01385,
+     "ga95": [
+      -0.018691,
+      -0.008935
+     ]
+    },
+    "gecmis_gt200": {
+     "n": 1561,
+     "fark_ort": -0.002269,
+     "ga95": [
+      -0.007564,
+      0.002937
+     ]
+    }
+   },
+   "seed_esli_hit": {
+    "42": {
+     "kazanan": 125,
+     "kaybeden": 175
+    },
+    "1234": {
+     "kazanan": 127,
+     "kaybeden": 186
+    },
+    "2020": {
+     "kazanan": 146,
+     "kaybeden": 173
+    }
+   }
+  },
+  "L50_eksi_ithal": {
+   "val_ndcg@10": {
+    "tum": {
+     "n": 6040,
+     "fark_ort": -0.004236,
+     "ga95": [
+      -0.006233,
+      -0.002297
+     ]
+    },
+    "gecmis_le50": {
+     "n": 1874,
+     "fark_ort": -0.00628,
+     "ga95": [
+      -0.010064,
+      -0.002433
+     ]
+    },
+    "gecmis_51_200": {
+     "n": 2605,
+     "fark_ort": -0.004088,
+     "ga95": [
+      -0.007086,
+      -0.001086
+     ]
+    },
+    "gecmis_gt200": {
+     "n": 1561,
+     "fark_ort": -0.00203,
+     "ga95": [
+      -0.005717,
+      0.00161
+     ]
+    }
+   },
+   "val_hit@10": {
+    "tum": {
+     "n": 6040,
+     "fark_ort": -0.007174,
+     "ga95": [
+      -0.010099,
+      -0.004305
+     ]
+    },
+    "gecmis_le50": {
+     "n": 1874,
+     "fark_ort": -0.012273,
+     "ga95": [
+      -0.017609,
+      -0.007115
+     ]
+    },
+    "gecmis_51_200": {
+     "n": 2605,
+     "fark_ort": -0.00499,
+     "ga95": [
+      -0.009341,
+      -0.00064
+     ]
+    },
+    "gecmis_gt200": {
+     "n": 1561,
+     "fark_ort": -0.004698,
+     "ga95": [
+      -0.010469,
+      0.001281
+     ]
+    }
+   },
+   "val_mrr@10": {
+    "tum": {
+     "n": 6040,
+     "fark_ort": -0.003441,
+     "ga95": [
+      -0.005801,
+      -0.001116
+     ]
+    },
+    "gecmis_le50": {
+     "n": 1874,
+     "fark_ort": -0.00473,
+     "ga95": [
+      -0.009278,
+      -0.000243
+     ]
+    },
+    "gecmis_51_200": {
+     "n": 2605,
+     "fark_ort": -0.003899,
+     "ga95": [
+      -0.007497,
+      -0.000308
+     ]
+    },
+    "gecmis_gt200": {
+     "n": 1561,
+     "fark_ort": -0.001128,
+     "ga95": [
+      -0.005383,
+      0.002964
+     ]
+    }
+   },
+   "seed_esli_hit": {
+    "42": {
+     "kazanan": 107,
+     "kaybeden": 125
+    },
+    "1234": {
+     "kazanan": 101,
+     "kaybeden": 142
+    },
+    "2020": {
+     "kazanan": 103,
+     "kaybeden": 174
+    }
+   }
+  }
+ },
+ "baglam_diger_protokoller_L200_eksi_L50": {
+  "kaynak": "sonuclar/H03_ikincil.json",
+  "full": {
+   "seed_ort_val_ndcg@10": -0.004067,
+   "kullanici_esli": {
+    "n": 6040,
+    "fark_ort": -0.004094,
+    "ga95": [
+     -0.006558,
+     -0.001658
+    ]
+   }
+  },
+  "uni100": {
+   "seed_ort_val_ndcg@10": 0.000467,
+   "kullanici_esli": {
+    "fark_ort": 0.00046,
+    "ga95": [
+     -0.001956,
+     0.002943
+    ]
+   }
+  },
+  "pop100": {
+   "seed_ort_val_ndcg@10": -0.003433,
+   "kullanici_esli": {
+    "n": 6040,
+    "fark_ort": -0.003439,
+    "ga95": [
+     -0.006061,
+     -0.000876
+    ]
+   }
+  }
+ },
+ "beklenti_denetimi": {
+  "E1_L50_pop100_ort_[0.465,0.500]": {
+   "deger": 0.478933,
+   "tuttu": true
+  },
+  "E2_L200-L50_pop100_ort_[-0.010,+0.005]": {
+   "deger": -0.003433,
+   "tuttu": true
+  },
+  "E3_full<pop100<uni100_her_kol_seed": {
+   "tuttu": true
+  },
+  "E4_HR>=NDCG>=MRR": {
+   "tuttu": true
+  }
+ }
+}

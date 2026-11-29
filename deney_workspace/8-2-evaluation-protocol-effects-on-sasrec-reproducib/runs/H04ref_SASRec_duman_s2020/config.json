@@ -1,0 +1,49 @@
+{
+  "run_id": "H04ref_SASRec_duman_s2020",
+  "varyant": "H04ref_SASRec",
+  "seed": "2020",
+  "etiket": "H04 duman yerel CPU SASRec L=50 1 epoch paralel=1",
+  "ebeveyn": null,
+  "hipotez": "H04",
+  "kuyruk": "h04-gru4rec",
+  "asama": 1,
+  "kural": {
+    "nan_kes": true,
+    "min_adim": 2,
+    "alt_sinir": {
+      "val_ndcg@10": 0.005
+    },
+    "sabit_sn": 3600,
+    "ilerleme_zorunlu_sn": 3600
+  },
+  "komut": [
+    "/Users/yagmurbetultugcu/Desktop/ostimtech/YZL516-YapayZeka/.venv/bin/python",
+    "scripts/h04_egit.py",
+    "--ws",
+    "/Users/yagmurbetultugcu/Desktop/ostimtech/YZL516-YapayZeka/yzmakaleuretimskill/deney_workspace/8-2-evaluation-protocol-effects-on-sasrec-reproducib",
+    "--model",
+    "SASRec",
+    "--seed",
+    "2020",
+    "--epochs",
+    "1",
+    "--ckpt-dir",
+    "/Users/yagmurbetultugcu/Desktop/ostimtech/YZL516-YapayZeka/yzmakaleuretimskill/deney_workspace/8-2-evaluation-protocol-effects-on-sasrec-reproducib/ckpt/H04ref_SASRec_duman_s2020",
+    "--out-dir",
+    "/Users/yagmurbetultugcu/Desktop/ostimtech/YZL516-YapayZeka/yzmakaleuretimskill/deney_workspace/8-2-evaluation-protocol-effects-on-sasrec-reproducib/runs/H04ref_SASRec_duman_s2020"
+  ],
+  "cwd": "/Users/yagmurbetultugcu/Desktop/ostimtech/YZL516-YapayZeka/yzmakaleuretimskill/deney_workspace/8-2-evaluation-protocol-effects-on-sasrec-reproducib",
+  "baslangic": "2026-10-14T22:28:35",
+  "makine": "Yagmur-MacBook-Pro.local",
+  "kaynak_turu": "egitim",
+  "zorunlu_anahtar": [
+    "epoch_sure_sn",
+    "epoch_egitim_sn",
+    "egitim_sure_sn",
+    "tepe_bellek_mb",
+    "param_sayisi"
+  ],
+  "python": "/Users/yagmurbetultugcu/Desktop/ostimtech/YZL516-YapayZeka/.venv/bin/python",
+  "platform": "macOS-26.6.2-arm64-arm-64bit",
+  "sarmalayici": "WS/scripts/kosum.py"
+}

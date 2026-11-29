@@ -1,0 +1,52 @@
+Mon 12 Oct 2026 12:54:41 INFO  [Training]: train_batch_size = [2048] train_neg_sample_args: [{'distribution': 'none', 'sample_num': 'none', 'alpha': 'none', 'dynamic': False, 'candidate_num': 0}]
+Mon 12 Oct 2026 12:54:41 INFO  [Evaluation]: eval_batch_size = [4096] eval_args: [{'split': {'LS': 'valid_and_test'}, 'order': 'TO', 'group_by': 'user', 'mode': {'valid': 'full', 'test': 'full'}}]
+Mon 12 Oct 2026 12:58:04 INFO  epoch 55 training [time: 201.07s, train loss: 2661.0510]
+Mon 12 Oct 2026 12:58:04 INFO  epoch 55 evaluating [time: 0.21s, valid_score: 0.144700]
+Mon 12 Oct 2026 12:58:04 INFO  valid result: 
+recall@10 : 0.2707    mrr@10 : 0.1065    ndcg@10 : 0.1447    hit@10 : 0.2707    precision@10 : 0.0271
+Mon 12 Oct 2026 13:01:32 INFO  epoch 56 training [time: 208.06s, train loss: 2659.3980]
+Mon 12 Oct 2026 13:01:32 INFO  epoch 56 evaluating [time: 0.18s, valid_score: 0.140700]
+Mon 12 Oct 2026 13:01:32 INFO  valid result: 
+recall@10 : 0.2661    mrr@10 : 0.1027    ndcg@10 : 0.1407    hit@10 : 0.2661    precision@10 : 0.0266
+Mon 12 Oct 2026 13:05:00 INFO  epoch 57 training [time: 207.59s, train loss: 2659.1108]
+Mon 12 Oct 2026 13:05:00 INFO  epoch 57 evaluating [time: 0.19s, valid_score: 0.141400]
+Mon 12 Oct 2026 13:05:00 INFO  valid result: 
+recall@10 : 0.2689    mrr@10 : 0.1027    ndcg@10 : 0.1414    hit@10 : 0.2689    precision@10 : 0.0269
+Mon 12 Oct 2026 13:08:28 INFO  epoch 58 training [time: 207.57s, train loss: 2659.6619]
+Mon 12 Oct 2026 13:08:28 INFO  epoch 58 evaluating [time: 0.18s, valid_score: 0.140600]
+Mon 12 Oct 2026 13:08:28 INFO  valid result: 
+recall@10 : 0.2632    mrr@10 : 0.1032    ndcg@10 : 0.1406    hit@10 : 0.2632    precision@10 : 0.0263
+Mon 12 Oct 2026 13:11:55 INFO  epoch 59 training [time: 207.55s, train loss: 2659.1850]
+Mon 12 Oct 2026 13:11:56 INFO  epoch 59 evaluating [time: 0.20s, valid_score: 0.143500]
+Mon 12 Oct 2026 13:11:56 INFO  valid result: 
+recall@10 : 0.2699    mrr@10 : 0.1051    ndcg@10 : 0.1435    hit@10 : 0.2699    precision@10 : 0.027
+Mon 12 Oct 2026 13:15:23 INFO  epoch 60 training [time: 207.62s, train loss: 2657.8580]
+Mon 12 Oct 2026 13:15:23 INFO  epoch 60 evaluating [time: 0.18s, valid_score: 0.142600]
+Mon 12 Oct 2026 13:15:23 INFO  valid result: 
+recall@10 : 0.2679    mrr@10 : 0.1045    ndcg@10 : 0.1426    hit@10 : 0.2679    precision@10 : 0.0268
+Mon 12 Oct 2026 13:17:31 INFO  epoch 61 training [time: 127.18s, train loss: 2658.0024]
+Mon 12 Oct 2026 13:17:31 INFO  epoch 61 evaluating [time: 0.11s, valid_score: 0.142400]
+Mon 12 Oct 2026 13:17:31 INFO  valid result: 
+recall@10 : 0.2695    mrr@10 : 0.1038    ndcg@10 : 0.1424    hit@10 : 0.2695    precision@10 : 0.027
+Mon 12 Oct 2026 13:19:33 INFO  epoch 62 training [time: 122.53s, train loss: 2657.6613]
+Mon 12 Oct 2026 13:19:33 INFO  epoch 62 evaluating [time: 0.12s, valid_score: 0.141400]
+Mon 12 Oct 2026 13:19:33 INFO  valid result: 
+recall@10 : 0.2666    mrr@10 : 0.1034    ndcg@10 : 0.1414    hit@10 : 0.2666    precision@10 : 0.0267
+Mon 12 Oct 2026 13:20:33 INFO  epoch 63 training [time: 59.43s, train loss: 2656.8276]
+Mon 12 Oct 2026 13:20:33 INFO  epoch 63 evaluating [time: 0.07s, valid_score: 0.142500]
+Mon 12 Oct 2026 13:20:33 INFO  valid result: 
+recall@10 : 0.2675    mrr@10 : 0.1045    ndcg@10 : 0.1425    hit@10 : 0.2675    precision@10 : 0.0268
+Mon 12 Oct 2026 13:21:25 INFO  epoch 64 training [time: 52.40s, train loss: 2656.3115]
+Mon 12 Oct 2026 13:21:26 INFO  epoch 64 evaluating [time: 0.07s, valid_score: 0.143000]
+Mon 12 Oct 2026 13:21:26 INFO  valid result: 
+recall@10 : 0.2694    mrr@10 : 0.1048    ndcg@10 : 0.143    hit@10 : 0.2694    precision@10 : 0.0269
+Mon 12 Oct 2026 13:22:18 INFO  epoch 65 training [time: 52.41s, train loss: 2656.0405]
+Mon 12 Oct 2026 13:22:18 INFO  epoch 65 evaluating [time: 0.08s, valid_score: 0.144000]
+Mon 12 Oct 2026 13:22:18 INFO  valid result: 
+recall@10 : 0.27    mrr@10 : 0.1057    ndcg@10 : 0.144    hit@10 : 0.27    precision@10 : 0.027
+Mon 12 Oct 2026 13:23:11 INFO  epoch 66 training [time: 53.30s, train loss: 2655.5620]
+Mon 12 Oct 2026 13:23:11 INFO  epoch 66 evaluating [time: 0.07s, valid_score: 0.144100]
+Mon 12 Oct 2026 13:23:11 INFO  valid result: 
+recall@10 : 0.2707    mrr@10 : 0.1056    ndcg@10 : 0.1441    hit@10 : 0.2707    precision@10 : 0.0271
+Mon 12 Oct 2026 13:23:12 INFO  Finished training, best eval result in epoch 55
+Mon 12 Oct 2026 13:23:12 INFO  Loading model structure and parameters from /content/drive/MyDrive/Colab Notebooks/yzl516_h03/ws/ckpt/baseline_L50_tam_s42/SASRec-best.pth

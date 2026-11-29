@@ -1,0 +1,22 @@
+# 2026-10-12T23:01:10 $ /Users/yagmurbetultugcu/Desktop/ostimtech/YZL516-YapayZeka/.venv/bin/python varyantlar/K5_test/test_degerlendir.py --ckpt ckpt/H03_len200_tam_s42/SASRec-best.pth --cfg runs/H03_len200_tam_s42/h03_ayrinti.json --muhur sonuclar/muhurlu/H03_MUHUR.json --protokol maskeli --seed 42 --kontrol-valid 0.1877 --kontrol-kaynak 'sonuclar/hata-analizi-betik/cikti/maskeli_ozet.json[H03_len200_tam_s42].ndcg_maskeli (K3.5)' --kontrol-maskeli-csv sonuclar/hata-analizi-betik/cikti/maskeli_H03_len200_tam_s42.csv --out /Users/yagmurbetultugcu/Desktop/ostimtech/YZL516-YapayZeka/yzmakaleuretimskill/deney_workspace/8-2-evaluation-protocol-effects-on-sasrec-reproducib/runs/H03_len200-test_maskeli_s42/metrics.json
+[k5] protokol=maskeli seed=42 ckpt=ckpt/H03_len200_tam_s42/SASRec-best.pth sha256 eşleşme: {'best': True}
+command line args [--ckpt ckpt/H03_len200_tam_s42/SASRec-best.pth --cfg runs/H03_len200_tam_s42/h03_ayrinti.json --muhur sonuclar/muhurlu/H03_MUHUR.json --protokol maskeli --seed 42 --kontrol-valid 0.1877 --kontrol-kaynak sonuclar/hata-analizi-betik/cikti/maskeli_ozet.json[H03_len200_tam_s42].ndcg_maskeli (K3.5) --kontrol-maskeli-csv sonuclar/hata-analizi-betik/cikti/maskeli_H03_len200_tam_s42.csv --out /Users/yagmurbetultugcu/Desktop/ostimtech/YZL516-YapayZeka/yzmakaleuretimskill/deney_workspace/8-2-evaluation-protocol-effects-on-sasrec-reproducib/runs/H03_len200-test_maskeli_s42/metrics.json] will not be used in RecBole
+[k5] config farkı (yol/cihaz hariç): []
+/Users/yagmurbetultugcu/Desktop/ostimtech/YZL516-YapayZeka/.venv/lib/python3.9/site-packages/recbole/data/dataset/dataset.py:648: FutureWarning: A value is trying to be set on a copy of a DataFrame or Series through chained assignment using an inplace method.
+The behavior will change in pandas 3.0. This inplace method will never work because the intermediate object on which we are setting values always behaves as a copy.
+
+For example, when doing 'df[col].method(value, inplace=True)', try using 'df.method({col: value}, inplace=True)' or df[col] = df[col].method(value) instead, to perform the operation inplace on the original object.
+
+
+  feat[field].fillna(value=0, inplace=True)
+/Users/yagmurbetultugcu/Desktop/ostimtech/YZL516-YapayZeka/.venv/lib/python3.9/site-packages/recbole/data/dataset/dataset.py:650: FutureWarning: A value is trying to be set on a copy of a DataFrame or Series through chained assignment using an inplace method.
+The behavior will change in pandas 3.0. This inplace method will never work because the intermediate object on which we are setting values always behaves as a copy.
+
+For example, when doing 'df[col].method(value, inplace=True)', try using 'df.method({col: value}, inplace=True)' or df[col] = df[col].method(value) instead, to perform the operation inplace on the original object.
+
+
+  feat[field].fillna(value=feat[field].mean(), inplace=True)
+[k5] valid(full) {'recall@10': 0.2637, 'mrr@10': 0.1013, 'ndcg@10': 0.1391, 'hit@10': 0.2637, 'precision@10': 0.0264}  (5.3s)
+[k5] test(full) {'recall@10': 0.2469, 'mrr@10': 0.0948, 'ndcg@10': 0.1303, 'hit@10': 0.2469, 'precision@10': 0.0247}  (5.4s)
+[k5] valid kontrolü: {'kaynak': 'sonuclar/hata-analizi-betik/cikti/maskeli_ozet.json[H03_len200_tam_s42].ndcg_maskeli (K3.5)', 'beklenen_valid_ndcg@10': 0.1877, 'olculen_valid_ndcg@10': 0.1877, 'maskeli_csv_kullanici_sira_farki': 0, 'valid_esit': True}
+[k5] seed 42 maskeli L=200: TEST NDCG@10 0.1782 HR@10 0.3031 MRR@10 0.1399 | valid kontrol 0.1877 vs 0.1877

@@ -1,0 +1,20 @@
+%% OTOMATİK ÜRETİLDİ — evidence/scripts/build_tables.py; elle düzenleme yapmayın.
+%% Kanıt id'leri: CFG-001, CFG-002, CFG-003, CFG-004, CFG-005, CFG-006, CFG-007, CFG-008, CFG-009, CFG-010, CFG-011, CFG-012, CFG-013, CFG-014, CFG-015, CFG-016, CFG-017
+\begin{table}[!htbp]
+\centering\small
+\caption{Orijinal SASRec~\cite{kang_2018_sasrec} ile RecBole 1.2.1 varsayılanı arasındaki yapısal ve protokol farkları.}\label{tab:protokol-farklari}
+\begin{tabularx}{\textwidth}{@{}>{\raggedright\arraybackslash}p{3.1cm} >{\raggedright\arraybackslash}X >{\raggedright\arraybackslash}X@{}}
+\toprule
+Boyut & Orijinal (Kang \& McAuley) & RecBole 1.2.1 (bu çalışma) \\
+\midrule
+Kayıp & BCE, adım başına 1 negatif & CE (tam katalog softmax) \\
+$d$ / blok / başlık & 50 / 2 / 1 & 64 / 2 / 2 \\
+Dropout / maks.\ uzunluk $L$ & 0.2 / 200 & 0.5 / 50 \\
+Öğrenme oranı / batch & 0.001 / 128 & 0.001 / 2048 \\
+Model seçimi & sabit epoch, en iyi model seçimi yok & doğrulama NDCG@10, erken durdurma (10) \\
+Değerlendirme & uni100; eğitim öğeleri aday dışı & full: 3,706 aday, geçmiş maskelenmez \\
+Örneklenmiş modlar & -- & uni100/pop100: yerine koyarak, yalnız hedef dışlanır; ort.\ aday 99.7 / 97.2 \\
+Bölme / sıralama & LOO & LOO, TO; zaman damgası float32, bağlar dosya sırasıyla \\
+\botrule
+\end{tabularx}
+\end{table}

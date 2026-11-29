@@ -1,0 +1,56 @@
+{
+  "zaman_utc": "2026-10-12T15:17:39+00:00",
+  "seed": 2020,
+  "mod": "full",
+  "override": {
+    "dosya": "varyantlar/baseline_full_reeval/override.yaml",
+    "sha256": "4c124d9dc4cafd428ff85cbca24aea4afb168b2eb6817f40c5d62ec894e5745d",
+    "icerik": {
+      "eval_args": {
+        "split": {
+          "LS": "valid_and_test"
+        },
+        "order": "TO",
+        "group_by": "user",
+        "mode": {
+          "valid": "full",
+          "test": "full"
+        }
+      }
+    }
+  },
+  "checkpoint": {
+    "yol": "ckpt/baseline_L50_tam_s2020/SASRec-best.pth",
+    "sha256": "ff6ef90924d710cc85aad6308bd1df89d6b4d8f0f88b3f50195adc95e440501f",
+    "en_iyi_epoch": 22,
+    "best_valid_score_ckpt": 0.1393
+  },
+  "config_kaynagi": "runs/baseline_L50_tam_s2020/h03_ayrinti.json",
+  "config_farki_yol_cihaz_haric": {},
+  "test_degerlendirmesi": "ÇAĞRILMADI (M4)",
+  "kullanici_bazli_kontrol": {
+    "ndcg@10": 0.13926851830509376,
+    "hit@10": 0.26109271523178806,
+    "mrr@10": 0.10233364869126459,
+    "max_abs_fark_recbole": 3.3648691264584474e-05
+  },
+  "veri": {
+    "user_num": 6041,
+    "item_num": 3707,
+    "n_valid": 6040,
+    "veri_hazirlama_sn": 5.9
+  },
+  "ortam": {
+    "python": "3.9.6",
+    "torch": "2.8.0",
+    "recbole": "1.2.1",
+    "numpy": "1.26.4",
+    "platform": "macOS-26.6.2-arm64-arm-64bit",
+    "PYTHONHASHSEED": "0",
+    "deterministic": true
+  },
+  "sure": {
+    "toplam_sn": 7.2,
+    "valid_eval_sn": 0.58
+  }
+}

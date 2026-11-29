@@ -1,0 +1,40 @@
+# 2026-10-09T19:23:44 $ /usr/bin/python3 '/content/drive/MyDrive/Colab Notebooks/yzl516_h02/ws/scripts/h02_egit.py' --ws '/content/drive/MyDrive/Colab Notebooks/yzl516_h02/ws' --protokol P2 --seed 2020 --epochs 300 --ckpt-dir '/content/drive/MyDrive/Colab Notebooks/yzl516_h02/ws/ckpt/H02_P2_tam_s2020' --out-dir '/content/drive/MyDrive/Colab Notebooks/yzl516_h02/ws/runs/H02_P2_tam_s2020' --gpu-zorunlu
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1791573827.788665    8620 cpu_feature_guard.cc:227] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.
+To enable the following instructions: AVX2 AVX512F FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags.
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1791573830.168111    8620 cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+command line args [--ws /content/drive/MyDrive/Colab Notebooks/yzl516_h02/ws --protokol P2 --seed 2020 --epochs 300 --ckpt-dir /content/drive/MyDrive/Colab Notebooks/yzl516_h02/ws/ckpt/H02_P2_tam_s2020 --out-dir /content/drive/MyDrive/Colab Notebooks/yzl516_h02/ws/runs/H02_P2_tam_s2020 --gpu-zorunlu] will not be used in RecBole
+/usr/local/lib/python3.13/dist-packages/recbole/data/dataset/dataset.py:648: FutureWarning: A value is trying to be set on a copy of a DataFrame or Series through chained assignment using an inplace method.
+The behavior will change in pandas 3.0. This inplace method will never work because the intermediate object on which we are setting values always behaves as a copy.
+
+For example, when doing 'df[col].method(value, inplace=True)', try using 'df.method({col: value}, inplace=True)' or df[col] = df[col].method(value) instead, to perform the operation inplace on the original object.
+
+
+  feat[field].fillna(value=0, inplace=True)
+/usr/local/lib/python3.13/dist-packages/recbole/data/dataset/dataset.py:650: FutureWarning: A value is trying to be set on a copy of a DataFrame or Series through chained assignment using an inplace method.
+The behavior will change in pandas 3.0. This inplace method will never work because the intermediate object on which we are setting values always behaves as a copy.
+
+For example, when doing 'df[col].method(value, inplace=True)', try using 'df.method({col: value}, inplace=True)' or df[col] = df[col].method(value) instead, to perform the operation inplace on the original object.
+
+
+  feat[field].fillna(value=feat[field].mean(), inplace=True)
+Traceback (most recent call last):
+  File "/content/drive/MyDrive/Colab Notebooks/yzl516_h02/ws/scripts/h02_egit.py", line 208, in <module>
+    train_data, valid_data, test_data = data_preparation(config, dataset)
+                                        ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.13/dist-packages/recbole/data/utils.py", line 166, in data_preparation
+    built_datasets = dataset.build()
+  File "/usr/local/lib/python3.13/dist-packages/recbole/data/dataset/sequential_dataset.py", line 225, in build
+    return super().build()
+           ~~~~~~~~~~~~~^^
+  File "/usr/local/lib/python3.13/dist-packages/recbole/data/dataset/dataset.py", line 1813, in build
+    self._change_feat_format()
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/usr/local/lib/python3.13/dist-packages/recbole/data/dataset/sequential_dataset.py", line 49, in _change_feat_format
+    self.data_augmentation()
+    ~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/usr/local/lib/python3.13/dist-packages/recbole/data/dataset/sequential_dataset.py", line 149, in data_augmentation
+    new_dict[list_field][i][:length] = value[index]
+    ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+KeyboardInterrupt

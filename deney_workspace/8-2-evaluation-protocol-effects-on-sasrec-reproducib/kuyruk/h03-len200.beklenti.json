@@ -1,0 +1,40 @@
+{
+  "_aciklama": "H03 — MAX_ITEM_LIST_LENGTH 50→200. Kurallar kart H03'teki öneriden birebir alındı; yazım tarihi 2026-10-10 (hiçbir H03 koşumundan ÖNCE). Değişiklikler (yalnız etiket/ortam, eşik yok): (i) L=50 kolu 'baseline' yerine 'baseline_L50' adını taşır (leaderboard'daki baseline hücresine karışmasın); (ii) donanım T4 → A100 (kullanıcı kararı 2026-10-10); (iii) aşama 1 yerel CPU yerine A100'de koşulur, çünkü CPU'da L200/L50 süre oranı bellek bant genişliği yüzünden 9.65 (sonuclar/duman-h03-yerel-cpu.json), kural 3 FLOP modelini sınar ve CPU'da anlamsızdır (T4: 4.56); (iv) aşama 3'e baseline_L50 için ek bir akıl sağlığı aralığı eklendi (yeni kural, gevşetme değil). Aşama 2'deki epoch_sure_sn kuralı bir BÜTÇE KAPISIDIR; T4'te İHLAL edildi ve kullanıcı 2026-10-09'da (a) seçeneğini verdi (bütçe uzatıldı), defter bu durumda yalnız bu kuralın İHLAL'ini kayda geçirip devam eder.",
+  "metrik": "val_ndcg@10",
+  "yon": "max",
+  "asama": {
+    "1": {
+      "aciklama": "DUMAN — Colab A100, seed 2020, 1 epoch; baseline_L50 1 epoch aynı kuyrukta",
+      "kurallar": [
+        {"tur": "sonlu"},
+        {"tur": "min_kosum", "n": 2},
+        {"tur": "aralik", "varyant": "baseline_L50", "alt": 0.068, "ust": 0.073, "kaynak": "önceki çalışma SUREC-RAPORU §1: yerel CPU epoch 0 valid NDCG@10 = 0.0706 (iki paralel koşum birebir aynı); T4 duman 0.0682 (sonuclar/duman-h03-t4.json)"},
+        {"tur": "aralik", "varyant": "H03_len200", "alt": 0.035, "ust": 0.145, "kaynak": "türetilmiş: alt = baseline epoch0 0.0706 × 0.5; üst = tam eğitilmiş baseline valid 0.1426 + pay"},
+        {"tur": "sure_orani", "referans": "baseline_L50", "en_cok": 6.0}
+      ]
+    },
+    "2": {
+      "aciklama": "ÖN-UÇUŞ — Colab A100, seed 42 ve 1234, 3 epoch, SIRALI (tek koşum, temiz süre ölçümü); baseline_kisa aynı ayarla.",
+      "kurallar": [
+        {"tur": "sonlu"},
+        {"tur": "farkli_seedler_farkli"},
+        {"tur": "kollar_farkli"},
+        {"tur": "aralik", "varyant": "baseline_kisa", "alt": 0.09, "ust": 0.146, "kaynak": "önceki çalışma: epoch 1 valid 0.0995 (CPU); tam eğitim en iyi valid 0.1426±0.0012 (RAPOR §1), üst = ort + 3 std"},
+        {"tur": "aralik", "varyant": "H03_len200", "alt": 0.05, "ust": 0.1776, "kaynak": "alt türetilmiş (kısa eğitim); üst = 0.1426 + 0.035 (literatur-cipa §5b İNCELE eşiği)"},
+        {"tur": "tavan", "varyant": "H03_len200", "referans": "baseline_kisa", "en_cok": 0.035, "kaynak": "literatur-cipa §5b: uzunluk değişikliğinden >+0.035 (bildirilen en büyük +0.021'in ~1.7 katı) → İNCELE"},
+        {"tur": "ikincil_aralik", "metrik": "epoch_sure_sn", "alt": 1, "ust": 252, "kaynak_not": "BÜTÇE KAPISI: 2.4 × baseline 105 s/epoch; kalan ~14.4 GPU-saat / (3 seed × 66 epoch)"},
+        {"tur": "sure_orani", "referans": "baseline_kisa", "en_cok": 6.0}
+      ]
+    },
+    "3": {
+      "aciklama": "TAM — Colab A100, 3 seed {42,1234,2020}, H03_len200 ve baseline_L50, erken durdurma P1 valid; aynı GPU'da eşzamanlı",
+      "kurallar": [
+        {"tur": "sonlu"},
+        {"tur": "farkli_seedler_farkli"},
+        {"tur": "min_kosum", "n": 6},
+        {"tur": "aralik", "varyant": "H03_len200", "alt": 0.134, "ust": 0.1776, "kaynak": "alt: 0.1426 − 0.005 − 3×0.0012 (literatürle çelişki sınırı, kart kural 5); üst: 0.1426 + 0.035 (literatur-cipa §5b)"},
+        {"tur": "aralik", "varyant": "baseline_L50", "alt": 0.1356, "ust": 0.1496, "kaynak": "ek kural: T4 baseline_ithal 0.1426 ± 0.007 (replikasyon kapısı toleransı, sonuclar/replikasyon-kapisi.md); A100 yeniden eğitimi bunun dışındaysa donanım etkisi incelenir"}
+      ]
+    }
+  }
+}

@@ -1,0 +1,136 @@
+{
+  "zaman_utc": "2026-10-14T07:41:35+00:00",
+  "kontrol": "R12",
+  "seed": 42,
+  "etiket": "hakem sonrası, test sonrası ek kontrol (R12); yalnız valid; eğitim yok, test yok",
+  "duman": 0,
+  "cihaz_istenen": "cpu",
+  "onkayit": {
+    "dosya": "varyantlar/HAKEM_R12/BEKLENTI.md",
+    "sha256": "6b5922abca7e0aa9a2ae8de6c05e6e2cee884949fbe1721ccb87108d704984d3"
+  },
+  "betik_sha256": "348877bddfa3bc499afc3272fa24d4024199510d50f6eaa53a987c92fd1f7a28",
+  "ortak_sha256": "521b0a016bbbc4febc25490c6e62b96dcad9a0667c8b66c99d55cf1f12d325f3",
+  "muhur": {
+    "rakip/checkpoints/seed_42/SASRec-best.pth": {
+      "sha256": "0e51d004e9a56ba255874613a6b59a4ba69875706a0d9ba3368d7bd3116cfae0",
+      "muhur": "0e51d004e9a56ba255874613a6b59a4ba69875706a0d9ba3368d7bd3116cfae0",
+      "esit": true
+    },
+    "rakip/checkpoints/seed_42/SASRec-last.pth": {
+      "sha256": "6588ed3b016992bd5fbbdf4fce9df5094f6aa956f1abd2f6a0c5ebbfea0412c5",
+      "muhur": "6588ed3b016992bd5fbbdf4fce9df5094f6aa956f1abd2f6a0c5ebbfea0412c5",
+      "esit": true
+    }
+  },
+  "config_farki": [],
+  "kimlik": {
+    "full_sira": {
+      "n_karsilastirilan": 6040,
+      "sira_farkli": 0,
+      "max_abs": 0,
+      "ndcg_degisen": 0,
+      "ornek": [],
+      "gecti": true
+    },
+    "full_ndcg_4hane": true,
+    "full_hit_4hane": true,
+    "maskeli_sira": {
+      "n_karsilastirilan": 6040,
+      "sira_farkli": 0,
+      "max_abs": 0,
+      "ndcg_degisen": 0,
+      "ornek": [],
+      "gecti": true
+    },
+    "hedef_gecmiste": 0,
+    "gecti": true
+  },
+  "hucre": [
+    {
+      "neg_seed": 42,
+      "ana": true,
+      "n": 6040,
+      "ndcg@10": 0.6389843311835702,
+      "hit@10": 0.8321192052980132,
+      "ndcg@10_kotumser": 0.6339090869580732,
+      "hit@10_kotumser": 0.831953642384106,
+      "hedef_kopyali_kullanici": 159,
+      "bagli_kullanici": 159,
+      "tekrar_oran": 0.013869205298013245
+    },
+    {
+      "neg_seed": 101,
+      "ana": false,
+      "n": 6040,
+      "ndcg@10": 0.6372000689008391,
+      "hit@10": 0.8279801324503311,
+      "ndcg@10_kotumser": 0.6310051531055842,
+      "hit@10_kotumser": 0.8276490066225165,
+      "hedef_kopyali_kullanici": 176,
+      "bagli_kullanici": 176,
+      "tekrar_oran": 0.014064569536423842
+    },
+    {
+      "neg_seed": 202,
+      "ana": false,
+      "n": 6040,
+      "ndcg@10": 0.639753802614598,
+      "hit@10": 0.8311258278145696,
+      "ndcg@10_kotumser": 0.6348302989474928,
+      "hit@10_kotumser": 0.8304635761589404,
+      "hedef_kopyali_kullanici": 163,
+      "bagli_kullanici": 163,
+      "tekrar_oran": 0.01400662251655629
+    },
+    {
+      "neg_seed": 303,
+      "ana": false,
+      "n": 6040,
+      "ndcg@10": 0.639344392302663,
+      "hit@10": 0.8324503311258278,
+      "ndcg@10_kotumser": 0.6338014529959186,
+      "hit@10_kotumser": 0.8317880794701987,
+      "hedef_kopyali_kullanici": 169,
+      "bagli_kullanici": 169,
+      "tekrar_oran": 0.013854304635761589
+    },
+    {
+      "neg_seed": 404,
+      "ana": false,
+      "n": 6040,
+      "ndcg@10": 0.6421535594024126,
+      "hit@10": 0.8306291390728476,
+      "ndcg@10_kotumser": 0.6354885198628069,
+      "hit@10_kotumser": 0.8302980132450332,
+      "hedef_kopyali_kullanici": 196,
+      "bagli_kullanici": 196,
+      "tekrar_oran": 0.014019867549668875
+    }
+  ],
+  "analitik": {
+    "E_ndcg@10": 0.6397828748364559,
+    "E_hit@10": 0.8310909837770599,
+    "se_tek_cekilis": 0.0018572242809605155,
+    "z_5cekilis_ort": -0.35595053797407583
+  },
+  "maskeli_full_ndcg@10": 0.18925583619992262,
+  "full_ndcg@10": 0.14194887711693221,
+  "ortam": {
+    "python": "3.9.6",
+    "torch": "2.8.0",
+    "numpy": "1.26.4",
+    "recbole": "1.2.1",
+    "platform": "macOS-26.6.2-arm64-arm-64bit",
+    "PYTHONHASHSEED": "0",
+    "deterministic": true,
+    "cuda": false
+  },
+  "sure": {
+    "veri_sn": 6.1,
+    "full_gecis_sn": 0.5,
+    "kang_5cekilis_sn": 3.8,
+    "toplam_sn": 12.7
+  },
+  "kang_kaynak": "kang205/SASRec@e3738967 util.py evaluate_valid (sha256 60d6ad4e…be51)"
+}

@@ -1,0 +1,24 @@
+# 2026-10-14T10:40:41 $ /Users/yagmurbetultugcu/Desktop/ostimtech/YZL516-YapayZeka/.venv/bin/python varyantlar/HAKEM_ortak/revizyon_kontrol.py r14 --seed 1234 --cihaz cpu --out /Users/yagmurbetultugcu/Desktop/ostimtech/YZL516-YapayZeka/yzmakaleuretimskill/deney_workspace/8-2-evaluation-protocol-effects-on-sasrec-reproducib/runs/HAKEM_R14_s1234/metrics.json
+command line args [r14 --seed 1234 --cihaz cpu --out /Users/yagmurbetultugcu/Desktop/ostimtech/YZL516-YapayZeka/yzmakaleuretimskill/deney_workspace/8-2-evaluation-protocol-effects-on-sasrec-reproducib/runs/HAKEM_R14_s1234/metrics.json] will not be used in RecBole
+/Users/yagmurbetultugcu/Desktop/ostimtech/YZL516-YapayZeka/.venv/lib/python3.9/site-packages/recbole/data/dataset/dataset.py:648: FutureWarning: A value is trying to be set on a copy of a DataFrame or Series through chained assignment using an inplace method.
+The behavior will change in pandas 3.0. This inplace method will never work because the intermediate object on which we are setting values always behaves as a copy.
+
+For example, when doing 'df[col].method(value, inplace=True)', try using 'df.method({col: value}, inplace=True)' or df[col] = df[col].method(value) instead, to perform the operation inplace on the original object.
+
+
+  feat[field].fillna(value=0, inplace=True)
+/Users/yagmurbetultugcu/Desktop/ostimtech/YZL516-YapayZeka/.venv/lib/python3.9/site-packages/recbole/data/dataset/dataset.py:650: FutureWarning: A value is trying to be set on a copy of a DataFrame or Series through chained assignment using an inplace method.
+The behavior will change in pandas 3.0. This inplace method will never work because the intermediate object on which we are setting values always behaves as a copy.
+
+For example, when doing 'df[col].method(value, inplace=True)', try using 'df.method({col: value}, inplace=True)' or df[col] = df[col].method(value) instead, to perform the operation inplace on the original object.
+
+
+  feat[field].fillna(value=feat[field].mean(), inplace=True)
+[r14] kimlik: V0 sıra farkı 1, K50@49↔D2 0, K200@199↔V0 (k≥200) 0 → GEÇTİ
+[r14] s1234 V0        NDCG 0.1372 | >50 0.1195
+[r14] s1234 K50@49    NDCG 0.1348 | >50 0.1191
+[r14] s1234 K50@99    NDCG 0.1301 | >50 0.1162
+[r14] s1234 K50@199   NDCG 0.1318 | >50 0.1177
+[r14] s1234 K100@99   NDCG 0.1316 | >50 0.1184
+[r14] s1234 K200@199  NDCG 0.1327 | >50 0.1190
+[r14] s1234 L50       NDCG 0.1424 | >50 0.1270

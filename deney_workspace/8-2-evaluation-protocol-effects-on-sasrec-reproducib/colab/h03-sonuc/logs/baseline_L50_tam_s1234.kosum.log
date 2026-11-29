@@ -1,0 +1,9 @@
+[kosum] torch 2.11.0+cu130 cuda_available=True
+[kosum] başladı run=baseline_L50_tam_s1234 pid=10671
+[kosum] torch 2.11.0+cu130 cuda_available=True
+[kosum] başladı run=baseline_L50_tam_s1234 pid=1709
+[kosum] torch 2.11.0+cu130 cuda_available=True
+[kosum] başladı run=baseline_L50_tam_s1234 pid=4437
+[kosum] torch 2.11.0+cu130 cuda_available=True
+[kosum] başladı run=baseline_L50_tam_s1234 pid=22459
+[kosum] bitti run=baseline_L50_tam_s1234 rc=0 sure=4188.8s  val_recall@10=0.2689, val_mrr@10=0.1041, val_ndcg@10=0.1424, val_hit@10=0.2689, val_precision@10=0.0269, val_ornek_sayisi=6040

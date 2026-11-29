@@ -1,0 +1,11 @@
+[kosum] torch 2.11.0+cu130 cuda_available=True
+[kosum] başladı run=H03_len200_tam_s42 pid=10667
+[kosum] torch 2.11.0+cu130 cuda_available=True
+[kosum] başladı run=H03_len200_tam_s42 pid=1711
+[kosum] torch 2.11.0+cu130 cuda_available=True
+[kosum] başladı run=H03_len200_tam_s42 pid=4417
+[kosum] torch 2.11.0+cu130 cuda_available=True
+[kosum] başladı run=H03_len200_tam_s42 pid=22443
+[kosum] torch 2.11.0+cu130 cuda_available=True
+[kosum] başladı run=H03_len200_tam_s42 pid=44076
+[kosum] bitti run=H03_len200_tam_s42 rc=0 sure=1540.6s  val_recall@10=0.2637, val_mrr@10=0.1013, val_ndcg@10=0.1391, val_hit@10=0.2637, val_precision@10=0.0264, val_ornek_sayisi=6040

@@ -1,0 +1,96 @@
+{
+  "zaman_utc": "2026-10-12T20:46:10+00:00",
+  "seed": 2020,
+  "protokol": "full",
+  "mod": "full",
+  "maske_tanimi": null,
+  "override": {
+    "dosya": "varyantlar/baseline_full_reeval/override.yaml",
+    "sha256": "4c124d9dc4cafd428ff85cbca24aea4afb168b2eb6817f40c5d62ec894e5745d",
+    "icerik": {
+      "eval_args": {
+        "split": {
+          "LS": "valid_and_test"
+        },
+        "order": "TO",
+        "group_by": "user",
+        "mode": {
+          "valid": "full",
+          "test": "full"
+        }
+      }
+    }
+  },
+  "checkpoint": {
+    "yol": "ckpt/H03_len200_tam_s2020/SASRec-best.pth",
+    "sha256": "9802c399c22c347f23d95bdf7cb204a6f76f45b1eaa8458927e3e52a75795cfa",
+    "cfg_kaynagi": "runs/H03_len200_tam_s2020/h03_ayrinti.json",
+    "cfg_sha256": null,
+    "muhur": "sonuclar/muhurlu/H03_MUHUR.json",
+    "en_iyi_epoch": 47,
+    "best_valid_score_ckpt": 0.1379
+  },
+  "config_farki_yol_cihaz_haric": {},
+  "recbole_valid": {
+    "recall@10": 0.2647,
+    "mrr@10": 0.0994,
+    "ndcg@10": 0.1379,
+    "hit@10": 0.2647,
+    "precision@10": 0.0265
+  },
+  "recbole_test": {
+    "recall@10": 0.2444,
+    "mrr@10": 0.0922,
+    "ndcg@10": 0.1277,
+    "hit@10": 0.2444,
+    "precision@10": 0.0244
+  },
+  "kullanici_bazli": {
+    "valid": {
+      "n": 6040,
+      "ndcg@10": 0.13787659193745158,
+      "hit@10": 0.26473509933774836,
+      "mrr@10": 0.09936783874697781,
+      "ndcg@10_maskeli": 0.18700499317237454,
+      "hit@10_maskeli": 0.3269867549668874,
+      "mrr@10_maskeli": 0.1442711289813939
+    },
+    "test": {
+      "n": 6040,
+      "ndcg@10": 0.12772733359364702,
+      "hit@10": 0.24437086092715232,
+      "mrr@10": 0.09224534847051404,
+      "ndcg@10_maskeli": 0.17430836622542845,
+      "hit@10_maskeli": 0.29834437086092713,
+      "mrr@10_maskeli": 0.13634276779144328
+    }
+  },
+  "max_abs_fark_recbole": 4.5348470514031125e-05,
+  "valid_kontrolu": {
+    "kaynak": "runs/H03_len200_tam_s2020/metrics.json val_ndcg@10",
+    "beklenen_valid_ndcg@10": 0.1379,
+    "olculen_valid_ndcg@10": 0.1379,
+    "valid_esit": true
+  },
+  "negatif_sha256": null,
+  "veri": {
+    "user_num": 6041,
+    "item_num": 3707,
+    "veri_hazirlama_sn": 8.0
+  },
+  "ortam": {
+    "python": "3.9.6",
+    "torch": "2.8.0",
+    "recbole": "1.2.1",
+    "numpy": "1.26.4",
+    "platform": "macOS-26.6.2-arm64-arm-64bit",
+    "PYTHONHASHSEED": "0",
+    "deterministic": true,
+    "torch_threads": 5
+  },
+  "sure": {
+    "toplam_sn": 21.2,
+    "valid_sn": 8.54,
+    "test_sn": 3.02
+  }
+}

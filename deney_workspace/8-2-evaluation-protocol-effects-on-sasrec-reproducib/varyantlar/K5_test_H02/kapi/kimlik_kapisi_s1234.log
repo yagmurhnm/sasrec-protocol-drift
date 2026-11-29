@@ -1,0 +1,12 @@
+[k5-h02] protokol=full seed=1234 sha256 eşleşme: {'best': True, 'cfg': True}
+command line args [--protokol full --seed 1234 --kimlik-kapisi --out /private/tmp/claude-501/-Users-yagmurbetultugcu-Desktop-ostimtech-YZL516-YapayZeka-yzmakaleuretimskill/1e82fe5b-0c1a-44b4-b8a7-a7f7ee39d491/scratchpad/kapi2/s1234/kimlik_kapisi_s1234.json] will not be used in RecBole
+[k5-h02] config farkı (yol/cihaz hariç): []
+
+
+
+
+
+
+[k5-h02] valid(full) RecBole {'recall@10': 0.277, 'mrr@10': 0.1069, 'ndcg@10': 0.1465, 'hit@10': 0.277, 'precision@10': 0.0277}  (11.3s)
+[k5-h02] KİMLİK KAPISI: {"kaynak": "runs/H02_P2_tam_s1234/metrics.json + valid_per_sample.csv", "uygulandi": true, "metrik_4ondalik": {"ndcg@10": [0.1465, 0.1465], "hit@10": [0.277, 0.277], "mrr@10": [0.1069, 0.1069], "recall@10": [0.277, 0.277], "precision@10": [0.0277, 0.0277]}, "kullanici_ort_6ondalik": [0.12662, 0.12662], "n_ornek": [99416, 99416, 99416], "anahtar_kumesi_esit": true, "sira_farki_ornek": 2, "esit_skor_farki_ornek": 3, "sira_farki_ilk": [["604", "1680", [817, 0], [816, 1]], ["1470", "27", [492, 0], [493, 0]]], "en_iyi_epoch_ckpt": 88, "en_iyi_epoch_metrics": 88, "best_valid_score_ckpt": 0.1465, "tolerans": {"tanim": "metrikler (NDCG/HR/MRR/recall/precision@10) 4 ondalıkta ve kullanıcı-ort NDCG@10 6 ondalıkta aynı; valid_per_sample.csv'den farklı örneklerde |Δsıra| ≤ 1, top-10 sınırını geçen 0, örnek NDCG@10 farkı toplamı 0; örnek anahtar kümesi ve sayısı aynı; checkpoint en iyi epoch = metrics.json en_iyi_epoch", "gerekce": "Colab GPU ↔ yerel CPU float32 farkı: ilk kapıda 5/4/9 örnek, hepsi göreli skor farkı ≤1e-6 eşik-yakını öğelerde, |Δsıra|=1; karşıt last.pth %88 örnekte farklı (kapi/kapi_tani_s*.json)", "onay": "kullanıcı onayı, 2026-10-13 (koordinatör iletisi)", "onceki_olcut": "örnek düzeyinde birebir (sıra + eşit skor sayısı); 2026-10-13 00:41–00:42 üç seed'de GEÇMEDİ, test çağrılmadı"}, "tolerans_olcum": {"farkli_ornek": 4, "max_abs_delta_sira": 1, "top10_siniri_gecen": 0, "ornek_ndcg_farki_toplam": 0.0}, "gecti": true}
+[k5-h02] KİMLİK KAPISI GEÇTİ (test çağrılmadı) → /private/tmp/claude-501/-Users-yagmurbetultugcu-Desktop-ostimtech-YZL516-YapayZeka-yzmakaleuretimskill/1e82fe5b-0c1a-44b4-b8a7-a7f7ee39d491/scratchpad/kapi2/s1234/kimlik_kapisi_s1234.json

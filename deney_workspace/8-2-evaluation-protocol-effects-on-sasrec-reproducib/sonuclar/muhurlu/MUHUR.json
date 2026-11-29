@@ -1,0 +1,124 @@
+{
+  "olusturma_utc": "2026-10-09T08:48:53+00:00",
+  "betik": "scripts/muhurle_kaynak.py",
+  "aciklama": "K3 içe aktarım mührü. Yeniden eğitim yok (kullanıcı kararı 2026-10-07). Değerler önceki çalışmadan; checkpoint'ler Drive zip'inden bayt-bayt.",
+  "kaynak_dosyalar": {
+    "colab_pdf_seed_tablosu.txt": {
+      "sha256": "07c6f48cd7be16bd8414a1a2e7893f09125b1309b7160eeaadf8f3a950eeac45",
+      "bayt": 894
+    },
+    "onceki_RAPOR.md": {
+      "sha256": "60a2d26d9266325c7912a39e8a01acbd8fc05caaf6bc1e5b649b106891800d7d",
+      "bayt": 8525
+    },
+    "onceki_sampled100_3seed.json": {
+      "sha256": "a1e2cad0b120832feb40fc9cf8546febbe577886992c4cd2babc20eb38fb1096",
+      "bayt": 2805
+    },
+    "onceki_sampled100_degerlendirme.py": {
+      "sha256": "76f766458676b186fb3a70db601c4f3be167bd4edd7639a9555536cb12c2793d",
+      "bayt": 2785
+    },
+    "onceki_sonuclar.json": {
+      "sha256": "2f3bd1b83f1e27ad6492c1c2427809a2618ac6d342437fb6492c3c31ea058ea8",
+      "bayt": 5944
+    },
+    "turetilmis_seed_1234_results.json": {
+      "sha256": "efe5122c2fb5e3e8fb1bfda10f89fcae820c6fced0f689ac0b4791cbaa11236c",
+      "bayt": 1544
+    },
+    "turetilmis_seed_2020_results.json": {
+      "sha256": "e45f9ed5be3dee93380b3ac00afbe00d2091df4f19105333691bde660f880968",
+      "bayt": 1546
+    },
+    "zip_seed_42_results.json": {
+      "sha256": "db10123b767ff07edb63db01166da8b6b7e1521fbcae90eed11de7d231566e48",
+      "bayt": 693
+    }
+  },
+  "checkpointler": {
+    "seed_42/SASRec-best.pth": {
+      "sha256": "0e51d004e9a56ba255874613a6b59a4ba69875706a0d9ba3368d7bd3116cfae0",
+      "bayt": 4134415,
+      "zip_uyesi": "seed_42/SASRec-best.pth",
+      "zip_sha256": "0e51d004e9a56ba255874613a6b59a4ba69875706a0d9ba3368d7bd3116cfae0",
+      "zip_ile_ayni": true,
+      "zip_tarih": "2026-10-04 18:42"
+    },
+    "seed_42/SASRec-last.pth": {
+      "sha256": "6588ed3b016992bd5fbbdf4fce9df5094f6aa956f1abd2f6a0c5ebbfea0412c5",
+      "bayt": 4145825,
+      "zip_uyesi": "seed_42/SASRec-last.pth",
+      "zip_sha256": "6588ed3b016992bd5fbbdf4fce9df5094f6aa956f1abd2f6a0c5ebbfea0412c5",
+      "zip_ile_ayni": true,
+      "zip_tarih": "2026-10-04 19:01"
+    },
+    "seed_1234/SASRec-best.pth": {
+      "sha256": "2a973105d36641d54374d78542559abd5d5bf2f8438c06bf10bd029d090f5e82",
+      "bayt": 4134415,
+      "zip_uyesi": "seed_1234/SASRec-best.pth",
+      "zip_sha256": "2a973105d36641d54374d78542559abd5d5bf2f8438c06bf10bd029d090f5e82",
+      "zip_ile_ayni": true,
+      "zip_tarih": "2026-10-06 07:46"
+    },
+    "seed_1234/SASRec-last.pth": {
+      "sha256": "43a9c73511ec020d0c41e1bc9bc47ca45dcaf40d444f1ef57b517bbe92af26f3",
+      "bayt": 4145761,
+      "zip_uyesi": "seed_1234/SASRec-last.pth",
+      "zip_sha256": "43a9c73511ec020d0c41e1bc9bc47ca45dcaf40d444f1ef57b517bbe92af26f3",
+      "zip_ile_ayni": true,
+      "zip_tarih": "2026-10-06 08:06"
+    },
+    "seed_2020/SASRec-best.pth": {
+      "sha256": "63c054fc5bd735f42b53f9261604d5ba96718cbc5f2951fa5d1c3fa737cb9809",
+      "bayt": 4134415,
+      "zip_uyesi": "seed_2020/SASRec-best.pth",
+      "zip_sha256": "63c054fc5bd735f42b53f9261604d5ba96718cbc5f2951fa5d1c3fa737cb9809",
+      "zip_ile_ayni": true,
+      "zip_tarih": "2026-10-06 09:46"
+    },
+    "seed_2020/SASRec-last.pth": {
+      "sha256": "075a56ffaf0a9d248510bcd4a70af5525a8c1f23cde584281613c1765c1b7872",
+      "bayt": 4145761,
+      "zip_uyesi": "seed_2020/SASRec-last.pth",
+      "zip_sha256": "075a56ffaf0a9d248510bcd4a70af5525a8c1f23cde584281613c1765c1b7872",
+      "zip_ile_ayni": true,
+      "zip_tarih": "2026-10-06 10:06"
+    }
+  },
+  "workspace_disi_ham_kanit": {
+    "drive-download-20261006T192724Z-1-001.zip": {
+      "sha256": "034130a365bb888dfd3ec5c66575c83d984511ce3e8519c5667d2658af0a7e83",
+      "bayt": 22733343,
+      "yol": "/Users/yagmurbetultugcu/Desktop/ostimtech/YZL516-YapayZeka/drive-download-20261006T192724Z-1-001.zip"
+    },
+    "SASRec_ml1m_colab.ipynb": {
+      "sha256": "0cd4d95e1802ae5dd6bdcd83b49061844f5812158c0f41e9c7d526304010e4a3",
+      "bayt": 29026,
+      "yol": "/Users/yagmurbetultugcu/Desktop/ostimtech/YZL516-YapayZeka/SASRec_ml1m_colab.ipynb"
+    },
+    "SASRec_ml1m_colab.ipynb - Colab.pdf": {
+      "sha256": "3784fda080182ece0be5f20dac125d6cf3a7cb54a51c5787daecaf35ffcca33d",
+      "bayt": 668871,
+      "yol": "/Users/yagmurbetultugcu/Desktop/ostimtech/YZL516-YapayZeka/SASRec_ml1m_colab.ipynb - Colab.pdf"
+    },
+    "ilkegitim.pdf": {
+      "sha256": "b58e4db93002c3cba295735a7b7ab2f5d794ae0962cd97744d2b147442179dc7",
+      "bayt": 405089,
+      "yol": "/Users/yagmurbetultugcu/Desktop/ostimtech/YZL516-YapayZeka/ilkegitim.pdf"
+    }
+  },
+  "tutarlilik": {
+    "42_zip_vs_onceki_sonuclar": true
+  },
+  "olaylar": {
+    "onceki_sonuclar.json": "yazildi",
+    "onceki_sampled100_3seed.json": "yazildi",
+    "onceki_sampled100_degerlendirme.py": "yazildi",
+    "onceki_RAPOR.md": "yazildi",
+    "zip_seed_42_results.json": "zaten-ayni",
+    "colab_pdf_seed_tablosu.txt": "yazildi",
+    "turetilmis_seed_1234_results.json": "yazildi",
+    "turetilmis_seed_2020_results.json": "yazildi"
+  }
+}

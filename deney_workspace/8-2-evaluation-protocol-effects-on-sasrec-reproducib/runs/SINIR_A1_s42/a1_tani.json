@@ -1,0 +1,607 @@
+{
+  "zaman_utc": "2026-10-14T19:28:59+00:00",
+  "kontrol": "SINIR_A1",
+  "seed": 42,
+  "etiket": "makale sonrası sınırlılık kontrolü",
+  "duman": 0,
+  "cihaz_istenen": "cpu",
+  "onkayit": {
+    "dosya": "varyantlar/SINIR_A1/BEKLENTI.md",
+    "sha256": "9c3a475bd22062575736c3cbebf88b6207c7cfa833d1d2b99d53bf6b8eda7e79",
+    "muhurle_esit": true
+  },
+  "betik_sha256": "176f875231cedeb05778c0fd5c94dce67aced80681a2196e670d97fbcb59ae6e",
+  "ortak_sha256": "521b0a016bbbc4febc25490c6e62b96dcad9a0667c8b66c99d55cf1f12d325f3",
+  "config_farki_ebeveyn_pop100": [
+    "eval_args",
+    "test_neg_sample_args",
+    "valid_neg_sample_args"
+  ],
+  "L_ebeveyn": 50,
+  "config_farki_L50_pop100": [
+    "eval_args",
+    "test_neg_sample_args",
+    "valid_neg_sample_args"
+  ],
+  "L_L50": 50,
+  "config_farki_L200_pop100": [
+    "eval_args",
+    "test_neg_sample_args",
+    "valid_neg_sample_args"
+  ],
+  "L_L200": 200,
+  "config_farki_ebeveyn_uni100": [
+    "eval_args",
+    "test_neg_sample_args",
+    "valid_neg_sample_args"
+  ],
+  "config_farki_L50_uni100": [
+    "eval_args",
+    "test_neg_sample_args",
+    "valid_neg_sample_args"
+  ],
+  "config_farki_L200_uni100": [
+    "eval_args",
+    "test_neg_sample_args",
+    "valid_neg_sample_args"
+  ],
+  "kimlik": {
+    "pop100": {
+      "K1_ebeveyn_R11_sira_farkli": {
+        "n42": 0,
+        "n101": 0,
+        "n202": 0,
+        "n303": 0,
+        "n404": 0
+      },
+      "K1_ebeveyn_4hane": [
+        true,
+        true
+      ],
+      "K2_L50": {
+        "sira_farkli": 0,
+        "4hane": [
+          true,
+          true
+        ],
+        "ref": [
+          0.4818,
+          0.7051
+        ],
+        "gecti": true
+      },
+      "K2_L200": {
+        "sira_farkli": 0,
+        "4hane": [
+          true,
+          true
+        ],
+        "ref": [
+          0.4726,
+          0.6998
+        ],
+        "gecti": true
+      },
+      "K3_negatif": {
+        "n42": {
+          "kollar_ayni": true,
+          "R11_ile_ayni": true
+        },
+        "n101": {
+          "kollar_ayni": true,
+          "R11_ile_ayni": true
+        },
+        "n202": {
+          "kollar_ayni": true,
+          "R11_ile_ayni": true
+        },
+        "n303": {
+          "kollar_ayni": true,
+          "R11_ile_ayni": true
+        },
+        "n404": {
+          "kollar_ayni": true,
+          "R11_ile_ayni": true
+        }
+      },
+      "gecti": true
+    },
+    "uni100": {
+      "K1_ebeveyn_R11_sira_farkli": {
+        "n42": 0,
+        "n101": 0,
+        "n202": 0,
+        "n303": 0,
+        "n404": 0
+      },
+      "K1_ebeveyn_4hane": [
+        true,
+        true
+      ],
+      "K2_L50": {
+        "sira_farkli": 0,
+        "4hane": [
+          true,
+          true
+        ],
+        "ref": [
+          0.6102,
+          0.8184
+        ],
+        "gecti": true
+      },
+      "K2_L200": {
+        "sira_farkli": 0,
+        "4hane": [
+          true,
+          true
+        ],
+        "ref": [
+          0.6105,
+          0.823
+        ],
+        "gecti": true
+      },
+      "K3_negatif": {
+        "n42": {
+          "kollar_ayni": true,
+          "R11_ile_ayni": true
+        },
+        "n101": {
+          "kollar_ayni": true,
+          "R11_ile_ayni": true
+        },
+        "n202": {
+          "kollar_ayni": true,
+          "R11_ile_ayni": true
+        },
+        "n303": {
+          "kollar_ayni": true,
+          "R11_ile_ayni": true
+        },
+        "n404": {
+          "kollar_ayni": true,
+          "R11_ile_ayni": true
+        }
+      },
+      "gecti": true
+    }
+  },
+  "muhur": {
+    "ebeveyn": {
+      "rakip/checkpoints/seed_42/SASRec-best.pth": {
+        "sha256": "0e51d004e9a56ba255874613a6b59a4ba69875706a0d9ba3368d7bd3116cfae0",
+        "muhur": "0e51d004e9a56ba255874613a6b59a4ba69875706a0d9ba3368d7bd3116cfae0",
+        "esit": true
+      },
+      "rakip/checkpoints/seed_42/SASRec-last.pth": {
+        "sha256": "6588ed3b016992bd5fbbdf4fce9df5094f6aa956f1abd2f6a0c5ebbfea0412c5",
+        "muhur": "6588ed3b016992bd5fbbdf4fce9df5094f6aa956f1abd2f6a0c5ebbfea0412c5",
+        "esit": true
+      }
+    },
+    "L50": {
+      "ckpt/baseline_L50_tam_s42/SASRec-best.pth": {
+        "sha256": "c7b936e4ef3041ef4c54a06033860d6016090e20732c736e5a1c8a15b0e3419e",
+        "muhur": "c7b936e4ef3041ef4c54a06033860d6016090e20732c736e5a1c8a15b0e3419e",
+        "esit": true
+      }
+    },
+    "L200": {
+      "ckpt/H03_len200_tam_s42/SASRec-best.pth": {
+        "sha256": "351bb33550c87f7fd5caed1ab8f0a095f9f000611b02dfc1ade39b81d15b72d6",
+        "muhur": "351bb33550c87f7fd5caed1ab8f0a095f9f000611b02dfc1ade39b81d15b72d6",
+        "esit": true
+      }
+    }
+  },
+  "param_sayisi": {
+    "ebeveyn": 340544,
+    "L50": 340544,
+    "L200": 350144
+  },
+  "hucre": [
+    {
+      "kol": "ebeveyn",
+      "protokol": "pop100",
+      "neg_seed": 42,
+      "ana": true,
+      "n": 6040,
+      "ndcg@10": 0.4798500064979885,
+      "hit@10": 0.708112582781457,
+      "aday_ort": 97.1773178807947,
+      "esitli_kullanici": 0,
+      "neg_sha256": "076d9cb294e8096e9535f16f840de09a947b07d885eb042d641e6ef90273fb5d",
+      "sure_sn": 2.34
+    },
+    {
+      "kol": "ebeveyn",
+      "protokol": "pop100",
+      "neg_seed": 101,
+      "ana": false,
+      "n": 6040,
+      "ndcg@10": 0.4814685844645766,
+      "hit@10": 0.7051324503311258,
+      "aday_ort": 97.16092715231788,
+      "esitli_kullanici": 0,
+      "neg_sha256": "a8961b3c1ced1532bf4fe449da488248b9e3424314144e2efb4fd6aeaceacd62",
+      "sure_sn": 2.37
+    },
+    {
+      "kol": "ebeveyn",
+      "protokol": "pop100",
+      "neg_seed": 202,
+      "ana": false,
+      "n": 6040,
+      "ndcg@10": 0.48047742118857867,
+      "hit@10": 0.7044701986754967,
+      "aday_ort": 97.16539735099337,
+      "esitli_kullanici": 0,
+      "neg_sha256": "d1845a2a1e09de83692b8edb833ed7c43b7700f45632e08f45508019c04e0cbf",
+      "sure_sn": 2.36
+    },
+    {
+      "kol": "ebeveyn",
+      "protokol": "pop100",
+      "neg_seed": 303,
+      "ana": false,
+      "n": 6040,
+      "ndcg@10": 0.4811652784176699,
+      "hit@10": 0.7072847682119205,
+      "aday_ort": 97.18642384105961,
+      "esitli_kullanici": 0,
+      "neg_sha256": "c767f338598aaa970dde3e120f976fafc54fca201b77737c2d3d4d4608b393d3",
+      "sure_sn": 2.34
+    },
+    {
+      "kol": "ebeveyn",
+      "protokol": "pop100",
+      "neg_seed": 404,
+      "ana": false,
+      "n": 6040,
+      "ndcg@10": 0.4832985315779425,
+      "hit@10": 0.7041390728476821,
+      "aday_ort": 97.16721854304636,
+      "esitli_kullanici": 0,
+      "neg_sha256": "f960354b2f1c8796afda64506225c45a2b5b7f1fc1601fae5ab9d0e75090fed4",
+      "sure_sn": 2.39
+    },
+    {
+      "kol": "L50",
+      "protokol": "pop100",
+      "neg_seed": 42,
+      "ana": true,
+      "n": 6040,
+      "ndcg@10": 0.48178017009110435,
+      "hit@10": 0.7051324503311258,
+      "aday_ort": 97.1773178807947,
+      "esitli_kullanici": 0,
+      "neg_sha256": "076d9cb294e8096e9535f16f840de09a947b07d885eb042d641e6ef90273fb5d",
+      "sure_sn": 2.38
+    },
+    {
+      "kol": "L50",
+      "protokol": "pop100",
+      "neg_seed": 101,
+      "ana": false,
+      "n": 6040,
+      "ndcg@10": 0.48278123470439527,
+      "hit@10": 0.7009933774834437,
+      "aday_ort": 97.16092715231788,
+      "esitli_kullanici": 0,
+      "neg_sha256": "a8961b3c1ced1532bf4fe449da488248b9e3424314144e2efb4fd6aeaceacd62",
+      "sure_sn": 2.38
+    },
+    {
+      "kol": "L50",
+      "protokol": "pop100",
+      "neg_seed": 202,
+      "ana": false,
+      "n": 6040,
+      "ndcg@10": 0.48313572837795477,
+      "hit@10": 0.7033112582781457,
+      "aday_ort": 97.16539735099337,
+      "esitli_kullanici": 0,
+      "neg_sha256": "d1845a2a1e09de83692b8edb833ed7c43b7700f45632e08f45508019c04e0cbf",
+      "sure_sn": 2.34
+    },
+    {
+      "kol": "L50",
+      "protokol": "pop100",
+      "neg_seed": 303,
+      "ana": false,
+      "n": 6040,
+      "ndcg@10": 0.48595256649496166,
+      "hit@10": 0.7076158940397351,
+      "aday_ort": 97.18642384105961,
+      "esitli_kullanici": 0,
+      "neg_sha256": "c767f338598aaa970dde3e120f976fafc54fca201b77737c2d3d4d4608b393d3",
+      "sure_sn": 2.4
+    },
+    {
+      "kol": "L50",
+      "protokol": "pop100",
+      "neg_seed": 404,
+      "ana": false,
+      "n": 6040,
+      "ndcg@10": 0.48559154133290366,
+      "hit@10": 0.7054635761589404,
+      "aday_ort": 97.16721854304636,
+      "esitli_kullanici": 0,
+      "neg_sha256": "f960354b2f1c8796afda64506225c45a2b5b7f1fc1601fae5ab9d0e75090fed4",
+      "sure_sn": 2.36
+    },
+    {
+      "kol": "L200",
+      "protokol": "pop100",
+      "neg_seed": 42,
+      "ana": true,
+      "n": 6040,
+      "ndcg@10": 0.47256317377396917,
+      "hit@10": 0.6998344370860927,
+      "aday_ort": 97.1773178807947,
+      "esitli_kullanici": 0,
+      "neg_sha256": "076d9cb294e8096e9535f16f840de09a947b07d885eb042d641e6ef90273fb5d",
+      "sure_sn": 5.07
+    },
+    {
+      "kol": "L200",
+      "protokol": "pop100",
+      "neg_seed": 101,
+      "ana": false,
+      "n": 6040,
+      "ndcg@10": 0.47477220023073935,
+      "hit@10": 0.7,
+      "aday_ort": 97.16092715231788,
+      "esitli_kullanici": 0,
+      "neg_sha256": "a8961b3c1ced1532bf4fe449da488248b9e3424314144e2efb4fd6aeaceacd62",
+      "sure_sn": 5.04
+    },
+    {
+      "kol": "L200",
+      "protokol": "pop100",
+      "neg_seed": 202,
+      "ana": false,
+      "n": 6040,
+      "ndcg@10": 0.4749569859059041,
+      "hit@10": 0.6991721854304636,
+      "aday_ort": 97.16539735099337,
+      "esitli_kullanici": 0,
+      "neg_sha256": "d1845a2a1e09de83692b8edb833ed7c43b7700f45632e08f45508019c04e0cbf",
+      "sure_sn": 5.04
+    },
+    {
+      "kol": "L200",
+      "protokol": "pop100",
+      "neg_seed": 303,
+      "ana": false,
+      "n": 6040,
+      "ndcg@10": 0.4776089886037277,
+      "hit@10": 0.7016556291390729,
+      "aday_ort": 97.18642384105961,
+      "esitli_kullanici": 0,
+      "neg_sha256": "c767f338598aaa970dde3e120f976fafc54fca201b77737c2d3d4d4608b393d3",
+      "sure_sn": 5.03
+    },
+    {
+      "kol": "L200",
+      "protokol": "pop100",
+      "neg_seed": 404,
+      "ana": false,
+      "n": 6040,
+      "ndcg@10": 0.47767355304458675,
+      "hit@10": 0.7014900662251655,
+      "aday_ort": 97.16721854304636,
+      "esitli_kullanici": 0,
+      "neg_sha256": "f960354b2f1c8796afda64506225c45a2b5b7f1fc1601fae5ab9d0e75090fed4",
+      "sure_sn": 5.01
+    },
+    {
+      "kol": "ebeveyn",
+      "protokol": "uni100",
+      "neg_seed": 42,
+      "ana": true,
+      "n": 6040,
+      "ndcg@10": 0.6088178995273837,
+      "hit@10": 0.8165562913907285,
+      "aday_ort": 99.69221854304635,
+      "esitli_kullanici": 0,
+      "neg_sha256": "c6ebdc5d7d9650007d236b8b3a96d134b709a531bab2c99a69de6278b6a1b20f",
+      "sure_sn": 2.02
+    },
+    {
+      "kol": "ebeveyn",
+      "protokol": "uni100",
+      "neg_seed": 101,
+      "ana": false,
+      "n": 6040,
+      "ndcg@10": 0.614068140551739,
+      "hit@10": 0.8208609271523178,
+      "aday_ort": 99.67764900662252,
+      "esitli_kullanici": 0,
+      "neg_sha256": "b2231834c3afc0ddf99fae679ee647f9a8d221ce9098dcc3ef6be311266fe43d",
+      "sure_sn": 2.05
+    },
+    {
+      "kol": "ebeveyn",
+      "protokol": "uni100",
+      "neg_seed": 202,
+      "ana": false,
+      "n": 6040,
+      "ndcg@10": 0.6085606389947071,
+      "hit@10": 0.8180463576158941,
+      "aday_ort": 99.66407284768212,
+      "esitli_kullanici": 0,
+      "neg_sha256": "9859db025717c300a8610aac8a984439270d5ab47643394bd652562095fa3a08",
+      "sure_sn": 2.05
+    },
+    {
+      "kol": "ebeveyn",
+      "protokol": "uni100",
+      "neg_seed": 303,
+      "ana": false,
+      "n": 6040,
+      "ndcg@10": 0.6114317041373435,
+      "hit@10": 0.8188741721854305,
+      "aday_ort": 99.67864238410596,
+      "esitli_kullanici": 0,
+      "neg_sha256": "55d8e4e87f55a20e61c9c2af4c6ede76879e81d33c27bc62c250f61a641fedd5",
+      "sure_sn": 2.04
+    },
+    {
+      "kol": "ebeveyn",
+      "protokol": "uni100",
+      "neg_seed": 404,
+      "ana": false,
+      "n": 6040,
+      "ndcg@10": 0.6080192619353422,
+      "hit@10": 0.8175496688741721,
+      "aday_ort": 99.64884105960265,
+      "esitli_kullanici": 0,
+      "neg_sha256": "77077e0be1bb8ff39feac76d709f567db7acf6330788022428eea39d033d716b",
+      "sure_sn": 2.06
+    },
+    {
+      "kol": "L50",
+      "protokol": "uni100",
+      "neg_seed": 42,
+      "ana": true,
+      "n": 6040,
+      "ndcg@10": 0.6102072203787926,
+      "hit@10": 0.8183774834437086,
+      "aday_ort": 99.69221854304635,
+      "esitli_kullanici": 0,
+      "neg_sha256": "c6ebdc5d7d9650007d236b8b3a96d134b709a531bab2c99a69de6278b6a1b20f",
+      "sure_sn": 2.05
+    },
+    {
+      "kol": "L50",
+      "protokol": "uni100",
+      "neg_seed": 101,
+      "ana": false,
+      "n": 6040,
+      "ndcg@10": 0.610945802897486,
+      "hit@10": 0.8177152317880795,
+      "aday_ort": 99.67764900662252,
+      "esitli_kullanici": 0,
+      "neg_sha256": "b2231834c3afc0ddf99fae679ee647f9a8d221ce9098dcc3ef6be311266fe43d",
+      "sure_sn": 2.04
+    },
+    {
+      "kol": "L50",
+      "protokol": "uni100",
+      "neg_seed": 202,
+      "ana": false,
+      "n": 6040,
+      "ndcg@10": 0.6106274342729099,
+      "hit@10": 0.8178807947019867,
+      "aday_ort": 99.66407284768212,
+      "esitli_kullanici": 0,
+      "neg_sha256": "9859db025717c300a8610aac8a984439270d5ab47643394bd652562095fa3a08",
+      "sure_sn": 2.09
+    },
+    {
+      "kol": "L50",
+      "protokol": "uni100",
+      "neg_seed": 303,
+      "ana": false,
+      "n": 6040,
+      "ndcg@10": 0.6116848107474585,
+      "hit@10": 0.8198675496688742,
+      "aday_ort": 99.67864238410596,
+      "esitli_kullanici": 0,
+      "neg_sha256": "55d8e4e87f55a20e61c9c2af4c6ede76879e81d33c27bc62c250f61a641fedd5",
+      "sure_sn": 2.05
+    },
+    {
+      "kol": "L50",
+      "protokol": "uni100",
+      "neg_seed": 404,
+      "ana": false,
+      "n": 6040,
+      "ndcg@10": 0.6109603261590538,
+      "hit@10": 0.8200331125827814,
+      "aday_ort": 99.64884105960265,
+      "esitli_kullanici": 0,
+      "neg_sha256": "77077e0be1bb8ff39feac76d709f567db7acf6330788022428eea39d033d716b",
+      "sure_sn": 2.04
+    },
+    {
+      "kol": "L200",
+      "protokol": "uni100",
+      "neg_seed": 42,
+      "ana": true,
+      "n": 6040,
+      "ndcg@10": 0.6105441757424716,
+      "hit@10": 0.8230132450331126,
+      "aday_ort": 99.69221854304635,
+      "esitli_kullanici": 0,
+      "neg_sha256": "c6ebdc5d7d9650007d236b8b3a96d134b709a531bab2c99a69de6278b6a1b20f",
+      "sure_sn": 4.74
+    },
+    {
+      "kol": "L200",
+      "protokol": "uni100",
+      "neg_seed": 101,
+      "ana": false,
+      "n": 6040,
+      "ndcg@10": 0.6103637193015035,
+      "hit@10": 0.8230132450331126,
+      "aday_ort": 99.67764900662252,
+      "esitli_kullanici": 0,
+      "neg_sha256": "b2231834c3afc0ddf99fae679ee647f9a8d221ce9098dcc3ef6be311266fe43d",
+      "sure_sn": 4.73
+    },
+    {
+      "kol": "L200",
+      "protokol": "uni100",
+      "neg_seed": 202,
+      "ana": false,
+      "n": 6040,
+      "ndcg@10": 0.6079101013981875,
+      "hit@10": 0.8163907284768211,
+      "aday_ort": 99.66407284768212,
+      "esitli_kullanici": 0,
+      "neg_sha256": "9859db025717c300a8610aac8a984439270d5ab47643394bd652562095fa3a08",
+      "sure_sn": 4.68
+    },
+    {
+      "kol": "L200",
+      "protokol": "uni100",
+      "neg_seed": 303,
+      "ana": false,
+      "n": 6040,
+      "ndcg@10": 0.6101034734020679,
+      "hit@10": 0.8213576158940398,
+      "aday_ort": 99.67864238410596,
+      "esitli_kullanici": 0,
+      "neg_sha256": "55d8e4e87f55a20e61c9c2af4c6ede76879e81d33c27bc62c250f61a641fedd5",
+      "sure_sn": 4.81
+    },
+    {
+      "kol": "L200",
+      "protokol": "uni100",
+      "neg_seed": 404,
+      "ana": false,
+      "n": 6040,
+      "ndcg@10": 0.6070650017684789,
+      "hit@10": 0.8188741721854305,
+      "aday_ort": 99.64884105960265,
+      "esitli_kullanici": 0,
+      "neg_sha256": "77077e0be1bb8ff39feac76d709f567db7acf6330788022428eea39d033d716b",
+      "sure_sn": 4.69
+    }
+  ],
+  "ortam": {
+    "python": "3.9.6",
+    "torch": "2.8.0",
+    "numpy": "1.26.4",
+    "recbole": "1.2.1",
+    "platform": "macOS-26.6.2-arm64-arm-64bit",
+    "PYTHONHASHSEED": "0",
+    "deterministic": true,
+    "cuda": false
+  },
+  "skor_yolu": "hızlı: yükleyici aynen dolaşılır; forward kullanıcı başına bir kez; mul(seq_output, item_emb).sum(1)",
+  "toplam_sn": 144.1
+}

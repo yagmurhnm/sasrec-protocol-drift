@@ -1,0 +1,182 @@
+{
+ "onkayit": {
+  "A1": "SNR-001",
+  "A2": "SNR-002",
+  "A3": "SNR-003"
+ },
+ "a1_kimlik": "SNR-004",
+ "a1": {
+  "fark": {
+   "pop100|ndcg@10|L200-L50": "SNR-197",
+   "pop100|ndcg@10|L200-ebeveyn": "SNR-198",
+   "pop100|ndcg@10|L50-ebeveyn": "SNR-199",
+   "pop100|hit@10|L200-L50": "SNR-200",
+   "pop100|hit@10|L200-ebeveyn": "SNR-201",
+   "pop100|hit@10|L50-ebeveyn": "SNR-202",
+   "uni100|ndcg@10|L200-L50": "SNR-203",
+   "uni100|ndcg@10|L200-ebeveyn": "SNR-204",
+   "uni100|ndcg@10|L50-ebeveyn": "SNR-205",
+   "uni100|hit@10|L200-L50": "SNR-206",
+   "uni100|hit@10|L200-ebeveyn": "SNR-207",
+   "uni100|hit@10|L50-ebeveyn": "SNR-208"
+  },
+  "okuma": "SNR-209",
+  "duzey": {
+   "pop100|ndcg@10|ebeveyn": "SNR-185",
+   "pop100|ndcg@10|L50": "SNR-186",
+   "pop100|ndcg@10|L200": "SNR-187",
+   "pop100|hit@10|ebeveyn": "SNR-188",
+   "pop100|hit@10|L50": "SNR-189",
+   "pop100|hit@10|L200": "SNR-190",
+   "uni100|ndcg@10|ebeveyn": "SNR-191",
+   "uni100|ndcg@10|L50": "SNR-192",
+   "uni100|ndcg@10|L200": "SNR-193",
+   "uni100|hit@10|ebeveyn": "SNR-194",
+   "uni100|hit@10|L50": "SNR-195",
+   "uni100|hit@10|L200": "SNR-196"
+  }
+ },
+ "a2": {
+  "t3": "SNR-690",
+  "t1": {
+   "valid|ebeveyn": "SNR-691",
+   "valid|L50": "SNR-692",
+   "valid|L200": "SNR-693",
+   "test|ebeveyn": "SNR-694",
+   "test|L50": "SNR-695",
+   "test|L200": "SNR-696"
+  },
+  "t2": {
+   "valid": "SNR-697",
+   "test": "SNR-698"
+  },
+  "ozel": {
+   "valid": "SNR-550",
+   "test": "SNR-622"
+  }
+ },
+ "a3": {
+  "satir": {
+   "S1_tumu|full|ndcg@10": "SNR-707",
+   "S1_tumu|full|hit@10": "SNR-708",
+   "S1_tumu|maskeli|ndcg@10": "SNR-709",
+   "S1_tumu|maskeli|hit@10": "SNR-710",
+   "S2_tumu_sizintisiz|full|ndcg@10": "SNR-711",
+   "S2_tumu_sizintisiz|full|hit@10": "SNR-712",
+   "S2_tumu_sizintisiz|maskeli|ndcg@10": "SNR-713",
+   "S2_tumu_sizintisiz|maskeli|hit@10": "SNR-714",
+   "S3_degisen|full|ndcg@10": "SNR-715",
+   "S3_degisen|full|hit@10": "SNR-716",
+   "S3_degisen|maskeli|ndcg@10": "SNR-717",
+   "S3_degisen|maskeli|hit@10": "SNR-718",
+   "S4_degisen_sizintisiz|full|ndcg@10": "SNR-719",
+   "S4_degisen_sizintisiz|full|hit@10": "SNR-720",
+   "S4_degisen_sizintisiz|maskeli|ndcg@10": "SNR-721",
+   "S4_degisen_sizintisiz|maskeli|hit@10": "SNR-722",
+   "S5_degisen_sizintili|full|ndcg@10": "SNR-723",
+   "S5_degisen_sizintili|full|hit@10": "SNR-724",
+   "S5_degisen_sizintili|maskeli|ndcg@10": "SNR-725",
+   "S5_degisen_sizintili|maskeli|hit@10": "SNR-726",
+   "S6_hedef_ayni|full|ndcg@10": "SNR-727",
+   "S6_hedef_ayni|full|hit@10": "SNR-728",
+   "S6_hedef_ayni|maskeli|ndcg@10": "SNR-729",
+   "S6_hedef_ayni|maskeli|hit@10": "SNR-730"
+  },
+  "sayim": {
+   "n": "SNR-699",
+   "degisen": "SNR-700",
+   "sizintili": "SNR-701",
+   "sizinti_orani_degisende": "SNR-702",
+   "sizinti_orani_tumunde": "SNR-703",
+   "hedef_ham_test_f32": "SNR-704",
+   "hedef_ayni_girdi_degisen": "SNR-705",
+   "girdi_degisen_tumu": "SNR-706"
+  }
+ },
+ "h04": {
+  "valid": {
+   "ndcg@10": "G4R-005",
+   "hit@10": "G4R-006",
+   "mrr@10": "G4R-007",
+   "recall@10": "G4R-008",
+   "precision@10": "G4R-009"
+  },
+  "kapi": "G4R-014",
+  "teshis": {
+   "nd_full": "G4R-020",
+   "nd_mask": "G4R-021",
+   "hit_full": "G4R-022",
+   "hit_mask": "G4R-023",
+   "gecmis_top10": "G4R-024",
+   "maske_kazanci": "G4R-025",
+   "h10_GRU4Rec": "G4R-026",
+   "h10_SASRec_L50": "G4R-027"
+  },
+  "betimsel": {
+   "deger|ndcg@10|GRU4Rec|full": "G4R-041",
+   "deger|ndcg@10|GRU4Rec|maskeli": "G4R-042",
+   "deger|ndcg@10|GRU4Rec|pop100": "G4R-043",
+   "deger|ndcg@10|GRU4Rec|uni100": "G4R-044",
+   "deger|ndcg@10|GRU4Rec|kang": "G4R-045",
+   "oran|ndcg@10|GRU4Rec|maskeli/full": "G4R-046",
+   "oran|ndcg@10|GRU4Rec|pop100/full": "G4R-047",
+   "oran|ndcg@10|GRU4Rec|uni100/full": "G4R-048",
+   "oran|ndcg@10|GRU4Rec|kang/full": "G4R-049",
+   "deger|ndcg@10|SASRec_L50|full": "G4R-050",
+   "deger|ndcg@10|SASRec_L50|maskeli": "G4R-051",
+   "deger|ndcg@10|SASRec_L50|pop100": "G4R-052",
+   "deger|ndcg@10|SASRec_L50|uni100": "G4R-053",
+   "deger|ndcg@10|SASRec_L50|kang": "G4R-054",
+   "oran|ndcg@10|SASRec_L50|maskeli/full": "G4R-055",
+   "oran|ndcg@10|SASRec_L50|pop100/full": "G4R-056",
+   "oran|ndcg@10|SASRec_L50|uni100/full": "G4R-057",
+   "oran|ndcg@10|SASRec_L50|kang/full": "G4R-058",
+   "fark_G-S|ndcg@10|G-S|full": "G4R-059",
+   "fark_G-S|ndcg@10|G-S|maskeli": "G4R-060",
+   "fark_G-S|ndcg@10|G-S|pop100": "G4R-061",
+   "fark_G-S|ndcg@10|G-S|uni100": "G4R-062",
+   "fark_G-S|ndcg@10|G-S|kang": "G4R-063",
+   "oran_fark_G-S|ndcg@10|G-S|maskeli/full": "G4R-064",
+   "oran_fark_G-S|ndcg@10|G-S|pop100/full": "G4R-065",
+   "oran_fark_G-S|ndcg@10|G-S|uni100/full": "G4R-066",
+   "oran_fark_G-S|ndcg@10|G-S|kang/full": "G4R-067",
+   "deger|hit@10|GRU4Rec|full": "G4R-068",
+   "deger|hit@10|GRU4Rec|maskeli": "G4R-069",
+   "deger|hit@10|GRU4Rec|pop100": "G4R-070",
+   "deger|hit@10|GRU4Rec|uni100": "G4R-071",
+   "deger|hit@10|GRU4Rec|kang": "G4R-072",
+   "oran|hit@10|GRU4Rec|maskeli/full": "G4R-073",
+   "oran|hit@10|GRU4Rec|pop100/full": "G4R-074",
+   "oran|hit@10|GRU4Rec|uni100/full": "G4R-075",
+   "oran|hit@10|GRU4Rec|kang/full": "G4R-076",
+   "deger|hit@10|SASRec_L50|full": "G4R-077",
+   "deger|hit@10|SASRec_L50|maskeli": "G4R-078",
+   "deger|hit@10|SASRec_L50|pop100": "G4R-079",
+   "deger|hit@10|SASRec_L50|uni100": "G4R-080",
+   "deger|hit@10|SASRec_L50|kang": "G4R-081",
+   "oran|hit@10|SASRec_L50|maskeli/full": "G4R-082",
+   "oran|hit@10|SASRec_L50|pop100/full": "G4R-083",
+   "oran|hit@10|SASRec_L50|uni100/full": "G4R-084",
+   "oran|hit@10|SASRec_L50|kang/full": "G4R-085",
+   "fark_G-S|hit@10|G-S|full": "G4R-086",
+   "fark_G-S|hit@10|G-S|maskeli": "G4R-087",
+   "fark_G-S|hit@10|G-S|pop100": "G4R-088",
+   "fark_G-S|hit@10|G-S|uni100": "G4R-089",
+   "fark_G-S|hit@10|G-S|kang": "G4R-090",
+   "oran_fark_G-S|hit@10|G-S|maskeli/full": "G4R-091",
+   "oran_fark_G-S|hit@10|G-S|pop100/full": "G4R-092",
+   "oran_fark_G-S|hit@10|G-S|uni100/full": "G4R-093",
+   "oran_fark_G-S|hit@10|G-S|kang/full": "G4R-094"
+  }
+ },
+ "kay": {
+  "gruplar": {
+   "Sınırlılık kontrolleri A1–A3 (makale sonrası; 9 çıkarım, yerel CPU)": "KAY-046",
+   "H04 duman (aşama 1, yerel CPU; GRU4Rec + SASRec ref)": "KAY-047",
+   "H04 ön-uçuş + tam eğitim (Colab A100-40GB; KIRMIZI kart)": "KAY-048",
+   "H04 betimsel merdiven (yerel CPU; KIRMIZI kart, betimsel)": "KAY-049"
+  },
+  "toplam": "KAY-051",
+  "gpu": "KAY-050"
+ }
+}

@@ -1,0 +1,391 @@
+{
+  "zaman_utc": "2026-10-13T21:25:56+00:00",
+  "etiket": "hakem sonrası, test sonrası ek kontrol (R9); yalnız valid",
+  "onkayit": "varyantlar/HAKEM_R9/BEKLENTI.md",
+  "seedler": [
+    42,
+    1234,
+    2020
+  ],
+  "R_monte_carlo": 1000,
+  "okuma": {
+    "uni100": {
+      "okuma": "M1 şişme heterojenliği mekanik (tam sıra dağılımından öngörülür)",
+      "birincil_z_hepsi_le3": true,
+      "birincil_mekanik_pay_aralikta": true,
+      "birincil": [
+        {
+          "eksen": "k_kademe",
+          "kova": "a_head",
+          "n": 3738,
+          "full": 0.167496,
+          "gozlenen": 0.658886,
+          "beklenen": 0.658623,
+          "z": 0.184753,
+          "mekanik_pay": 0.999466,
+          "oran_gozlenen": 3.933733,
+          "oran_beklenen": 3.932166
+        },
+        {
+          "eksen": "k_kademe",
+          "kova": "b_torso",
+          "n": 1699,
+          "full": 0.114618,
+          "gozlenen": 0.564005,
+          "beklenen": 0.568902,
+          "z": -2.387166,
+          "mekanik_pay": 1.010896,
+          "oran_gozlenen": 4.920733,
+          "oran_beklenen": 4.963452
+        },
+        {
+          "eksen": "k_kademe",
+          "kova": "c_tail",
+          "n": 603,
+          "full": 0.067441,
+          "gozlenen": 0.441974,
+          "beklenen": 0.435944,
+          "z": 1.866322,
+          "mekanik_pay": 0.9839,
+          "oran_gozlenen": 6.553508,
+          "oran_beklenen": 6.464099
+        },
+        {
+          "eksen": "k_uzunluk3",
+          "kova": "a_<=50",
+          "n": 1874,
+          "full": 0.176568,
+          "gozlenen": 0.694631,
+          "beklenen": 0.695531,
+          "z": -0.442443,
+          "mekanik_pay": 1.001738,
+          "oran_gozlenen": 3.934074,
+          "oran_beklenen": 3.939172
+        },
+        {
+          "eksen": "k_uzunluk3",
+          "kova": "b_51-200",
+          "n": 2605,
+          "full": 0.145932,
+          "gozlenen": 0.625917,
+          "beklenen": 0.626899,
+          "z": -0.578802,
+          "mekanik_pay": 1.002047,
+          "oran_gozlenen": 4.289109,
+          "oran_beklenen": 4.295842
+        },
+        {
+          "eksen": "k_uzunluk3",
+          "kova": "c_>200",
+          "n": 1561,
+          "full": 0.096389,
+          "gozlenen": 0.483932,
+          "beklenen": 0.483583,
+          "z": 0.171865,
+          "mekanik_pay": 0.9991,
+          "oran_gozlenen": 5.020595,
+          "oran_beklenen": 5.016975
+        }
+      ],
+      "toplam": {
+        "gozlenen": 0.610541,
+        "beklenen": 0.611154,
+        "fark": -0.000613,
+        "z": -0.557,
+        "toplam_fark_le_0.005": true
+      },
+      "binom_eksi_kesin_max_abs": 0.003254620416666576
+    },
+    "pop100": {
+      "okuma": "M1 şişme heterojenliği mekanik (tam sıra dağılımından öngörülür)",
+      "birincil_z_hepsi_le3": true,
+      "birincil_mekanik_pay_aralikta": true,
+      "birincil": [
+        {
+          "eksen": "k_kademe",
+          "kova": "a_head",
+          "n": 3738,
+          "full": 0.167496,
+          "gozlenen": 0.503955,
+          "beklenen": 0.502691,
+          "z": 0.950539,
+          "mekanik_pay": 0.996244,
+          "oran_gozlenen": 3.008754,
+          "oran_beklenen": 3.001209
+        },
+        {
+          "eksen": "k_kademe",
+          "kova": "b_torso",
+          "n": 1699,
+          "full": 0.114618,
+          "gozlenen": 0.471981,
+          "beklenen": 0.470499,
+          "z": 0.779041,
+          "mekanik_pay": 0.995855,
+          "oran_gozlenen": 4.117854,
+          "oran_beklenen": 4.104929
+        },
+        {
+          "eksen": "k_kademe",
+          "kova": "c_tail",
+          "n": 603,
+          "full": 0.067441,
+          "gozlenen": 0.385718,
+          "beklenen": 0.386996,
+          "z": -0.435859,
+          "mekanik_pay": 1.004015,
+          "oran_gozlenen": 5.719357,
+          "oran_beklenen": 5.738308
+        },
+        {
+          "eksen": "k_uzunluk3",
+          "kova": "a_<=50",
+          "n": 1874,
+          "full": 0.176568,
+          "gozlenen": 0.536514,
+          "beklenen": 0.536569,
+          "z": -0.028179,
+          "mekanik_pay": 1.000152,
+          "oran_gozlenen": 3.038572,
+          "oran_beklenen": 3.038882
+        },
+        {
+          "eksen": "k_uzunluk3",
+          "kova": "b_51-200",
+          "n": 2605,
+          "full": 0.145932,
+          "gozlenen": 0.494604,
+          "beklenen": 0.49517,
+          "z": -0.35962,
+          "mekanik_pay": 1.001623,
+          "oran_gozlenen": 3.389285,
+          "oran_beklenen": 3.393163
+        },
+        {
+          "eksen": "k_uzunluk3",
+          "kova": "c_>200",
+          "n": 1561,
+          "full": 0.096389,
+          "gozlenen": 0.399997,
+          "beklenen": 0.394842,
+          "z": 2.809261,
+          "mekanik_pay": 0.983021,
+          "oran_gozlenen": 4.149809,
+          "oran_beklenen": 4.096329
+        }
+      ],
+      "toplam": {
+        "gozlenen": 0.483157,
+        "beklenen": 0.482086,
+        "fark": 0.001071,
+        "z": 1.046,
+        "toplam_fark_le_0.005": true
+      },
+      "binom_eksi_kesin_max_abs": 0.01761986933333337
+    }
+  },
+  "kimlik": {
+    "42": {
+      "ndcg@10": 0.14194887711693221,
+      "hit@10": 0.271523178807947,
+      "ref_ndcg@10": 0.1419,
+      "ref_hit@10": 0.2715,
+      "ndcg_4hane": true,
+      "hit_4hane": true,
+      "n": 6040,
+      "esit_skorlu_kullanici": 0,
+      "sira": {
+        "n_karsilastirilan": 6040,
+        "sira_farkli": 0,
+        "max_abs": 0,
+        "ndcg_degisen": 0,
+        "ornek": [],
+        "gecti": true
+      },
+      "gecti": true
+    },
+    "1234": {
+      "ndcg@10": 0.1439521201818353,
+      "hit@10": 0.2720198675496689,
+      "ref_ndcg@10": 0.144,
+      "ref_hit@10": 0.272,
+      "ndcg_4hane": true,
+      "hit_4hane": true,
+      "n": 6040,
+      "esit_skorlu_kullanici": 0,
+      "sira": {
+        "n_karsilastirilan": 6040,
+        "sira_farkli": 0,
+        "max_abs": 0,
+        "ndcg_degisen": 0,
+        "ornek": [],
+        "gecti": true
+      },
+      "gecti": true
+    },
+    "2020": {
+      "ndcg@10": 0.14199840697676835,
+      "hit@10": 0.2716887417218543,
+      "ref_ndcg@10": 0.142,
+      "ref_hit@10": 0.2717,
+      "ndcg_4hane": true,
+      "hit_4hane": true,
+      "n": 6040,
+      "esit_skorlu_kullanici": 0,
+      "sira": {
+        "n_karsilastirilan": 6040,
+        "sira_farkli": 0,
+        "max_abs": 0,
+        "ndcg_degisen": 0,
+        "ornek": [],
+        "gecti": true
+      },
+      "gecti": true
+    }
+  },
+  "toplam_seed": {
+    "42": {
+      "uni_ndcg": {
+        "gozlenen": 0.6088178995273836,
+        "beklenen": 0.610380630175772,
+        "se": 0.001903143089524877,
+        "z": -0.8211314519595839,
+        "full": 0.14194887711693221,
+        "mekanik_pay": 1.0033472570964765,
+        "binom": 0.6092557351028763,
+        "markov_eksi_mc": -3.057664470185184e-05
+      },
+      "uni_hr": {
+        "gozlenen": 0.8165562913907285,
+        "beklenen": 0.8170357518673164,
+        "se": 0.0018085655710217952,
+        "z": -0.26510538753482077,
+        "full": 0.271523178807947,
+        "mekanik_pay": 1.000879690546352,
+        "binom": 0.8154627916890496
+      },
+      "pop_ndcg": {
+        "gozlenen": 0.4798500064979885,
+        "beklenen": 0.4810770172556587,
+        "se": 0.0017779887857030626,
+        "z": -0.6901116404876767,
+        "full": 0.14194887711693221,
+        "mekanik_pay": 1.0036312715495144,
+        "binom": 0.4756942359413395
+      },
+      "pop_hr": {
+        "gozlenen": 0.708112582781457,
+        "beklenen": 0.7059215231788079,
+        "se": 0.0019287378692894506,
+        "z": 1.1360069388051584,
+        "full": 0.271523178807947,
+        "mekanik_pay": 0.9949814182783464,
+        "binom": 0.6973618642848209
+      },
+      "aday": {
+        "uni_kesin": 99.67567059145995,
+        "uni_mc": 99.67553427152319,
+        "uni_gozlenen": 99.69221854304635,
+        "pop_kesin": 97.14854248232723,
+        "pop_mc": 97.15018013245033,
+        "pop_gozlenen": 97.1773178807947
+      }
+    },
+    "1234": {
+      "uni_ndcg": {
+        "gozlenen": 0.6110641088892004,
+        "beklenen": 0.6124050436554093,
+        "se": 0.0019063797135922636,
+        "z": -0.7033933253948217,
+        "full": 0.1439521201818353,
+        "mekanik_pay": 1.0028706922507375,
+        "binom": 0.6112845868069144,
+        "markov_eksi_mc": 6.781976681691226e-05
+      },
+      "uni_hr": {
+        "gozlenen": 0.8197019867549669,
+        "beklenen": 0.8198458853913544,
+        "se": 0.0017864046932169239,
+        "z": -0.08055209266630367,
+        "full": 0.2720198675496689,
+        "mekanik_pay": 1.0002627411619651,
+        "binom": 0.8183014348824719
+      },
+      "pop_ndcg": {
+        "gozlenen": 0.4836954097067881,
+        "beklenen": 0.48205109810390095,
+        "se": 0.0017681832677122,
+        "z": 0.9299441030310532,
+        "full": 0.1439521201818353,
+        "mekanik_pay": 0.9951601351562048,
+        "binom": 0.4769316628767921
+      },
+      "pop_hr": {
+        "gozlenen": 0.7077814569536424,
+        "beklenen": 0.7070485099337749,
+        "se": 0.0019156825604995412,
+        "z": 0.38260358734818467,
+        "full": 0.2720198675496689,
+        "mekanik_pay": 0.9983180091185412,
+        "binom": 0.6986017230921965
+      },
+      "aday": {
+        "uni_kesin": 99.67567059145995,
+        "uni_mc": 99.67534337748344,
+        "uni_gozlenen": 99.67400662251656,
+        "pop_kesin": 97.14854248232723,
+        "pop_mc": 97.14845811258279,
+        "pop_gozlenen": 97.10513245033113
+      }
+    },
+    "2020": {
+      "uni_ndcg": {
+        "gozlenen": 0.6117422290090999,
+        "beklenen": 0.6106772341268119,
+        "se": 0.0019056441617595244,
+        "z": 0.5588634560739439,
+        "full": 0.14199840697676835,
+        "mekanik_pay": 0.9977328176926726,
+        "binom": 0.6095597951652554,
+        "markov_eksi_mc": -4.143693952562977e-05
+      },
+      "uni_hr": {
+        "gozlenen": 0.8201986754966888,
+        "beklenen": 0.8177991768830869,
+        "se": 0.0017818066629852998,
+        "z": 1.3466660909111707,
+        "full": 0.2716887417218543,
+        "mekanik_pay": 0.9956254235960895,
+        "binom": 0.8162630374116729
+      },
+      "pop_ndcg": {
+        "gozlenen": 0.4859252487477675,
+        "beklenen": 0.48312891339800057,
+        "se": 0.001775231072974915,
+        "z": 1.5751951350653464,
+        "full": 0.14199840697676835,
+        "mekanik_pay": 0.9918693890381814,
+        "binom": 0.4779087803209893
+      },
+      "pop_hr": {
+        "gozlenen": 0.7077814569536424,
+        "beklenen": 0.7075491721854305,
+        "se": 0.0019260760361931432,
+        "z": 0.1205999990898682,
+        "full": 0.2716887417218543,
+        "mekanik_pay": 0.999467350037965,
+        "binom": 0.6990216281349331
+      },
+      "aday": {
+        "uni_kesin": 99.67567059145995,
+        "uni_mc": 99.67609337748345,
+        "uni_gozlenen": 99.65347682119206,
+        "pop_kesin": 97.14854248232723,
+        "pop_mc": 97.14864354304636,
+        "pop_gozlenen": 97.14172185430463
+      }
+    }
+  },
+  "tablo": "sonuclar/HAKEM_R9_kova.csv",
+  "not": "SE yalnız negatif çekiliş varyansını içerir (analitik); z = (gözlenen − beklenen)/SE, seed ortalaması SE = sqrt(Σ SE_s²)/3. Mekanik pay = (beklenen − full)/(gözlenen − full)."
+}

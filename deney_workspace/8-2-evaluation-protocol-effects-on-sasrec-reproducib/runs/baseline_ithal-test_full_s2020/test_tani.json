@@ -1,0 +1,96 @@
+{
+  "zaman_utc": "2026-10-12T20:38:06+00:00",
+  "seed": 2020,
+  "protokol": "full",
+  "mod": "full",
+  "maske_tanimi": null,
+  "override": {
+    "dosya": "varyantlar/baseline_full_reeval/override.yaml",
+    "sha256": "4c124d9dc4cafd428ff85cbca24aea4afb168b2eb6817f40c5d62ec894e5745d",
+    "icerik": {
+      "eval_args": {
+        "split": {
+          "LS": "valid_and_test"
+        },
+        "order": "TO",
+        "group_by": "user",
+        "mode": {
+          "valid": "full",
+          "test": "full"
+        }
+      }
+    }
+  },
+  "checkpoint": {
+    "yol": "rakip/checkpoints/seed_2020/SASRec-best.pth",
+    "sha256": "63c054fc5bd735f42b53f9261604d5ba96718cbc5f2951fa5d1c3fa737cb9809",
+    "cfg_kaynagi": "rakip/checkpoints/seed_2020/SASRec-last.pth",
+    "cfg_sha256": "075a56ffaf0a9d248510bcd4a70af5525a8c1f23cde584281613c1765c1b7872",
+    "muhur": "sonuclar/muhurlu/MUHUR.json",
+    "en_iyi_epoch": 54,
+    "best_valid_score_ckpt": 0.142
+  },
+  "config_farki_yol_cihaz_haric": {},
+  "recbole_valid": {
+    "recall@10": 0.2717,
+    "mrr@10": 0.1026,
+    "ndcg@10": 0.142,
+    "hit@10": 0.2717,
+    "precision@10": 0.0272
+  },
+  "recbole_test": {
+    "recall@10": 0.2485,
+    "mrr@10": 0.0976,
+    "ndcg@10": 0.1329,
+    "hit@10": 0.2485,
+    "precision@10": 0.0249
+  },
+  "kullanici_bazli": {
+    "valid": {
+      "n": 6040,
+      "ndcg@10": 0.14199840697676835,
+      "hit@10": 0.2716887417218543,
+      "mrr@10": 0.10264578734363504,
+      "ndcg@10_maskeli": 0.18876543905620338,
+      "hit@10_maskeli": 0.327317880794702,
+      "mrr@10_maskeli": 0.1462633370125092
+    },
+    "test": {
+      "n": 6040,
+      "ndcg@10": 0.13286652771002122,
+      "hit@10": 0.24850993377483444,
+      "mrr@10": 0.09764972931777566,
+      "ndcg@10_maskeli": 0.17933159197142343,
+      "hit@10_maskeli": 0.3044701986754967,
+      "mrr@10_maskeli": 0.1410467912330495
+    }
+  },
+  "max_abs_fark_recbole": 4.972931777565137e-05,
+  "valid_kontrolu": {
+    "kaynak": "runs/baseline_ithal_s2020/metrics.json val_ndcg@10",
+    "beklenen_valid_ndcg@10": 0.142,
+    "olculen_valid_ndcg@10": 0.142,
+    "valid_esit": true
+  },
+  "negatif_sha256": null,
+  "veri": {
+    "user_num": 6041,
+    "item_num": 3707,
+    "veri_hazirlama_sn": 6.2
+  },
+  "ortam": {
+    "python": "3.9.6",
+    "torch": "2.8.0",
+    "recbole": "1.2.1",
+    "numpy": "1.26.4",
+    "platform": "macOS-26.6.2-arm64-arm-64bit",
+    "PYTHONHASHSEED": "0",
+    "deterministic": true,
+    "torch_threads": 5
+  },
+  "sure": {
+    "toplam_sn": 9.0,
+    "valid_sn": 0.79,
+    "test_sn": 0.73
+  }
+}

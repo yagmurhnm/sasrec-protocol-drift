@@ -1,0 +1,28 @@
+%% OTOMATİK ÜRETİLDİ — evidence/scripts/build_tables.py; elle düzenleme yapmayın.
+%% Kanıt id'leri: FRK-002, FRK-003, FRK-005, FRK-006, FRK-008, FRK-009, FRK-011, FRK-012, FRK-014, FRK-015, FRK-017, FRK-018, FRK-020, FRK-021, FRK-023, FRK-024, FRK-026, FRK-027, FRK-029, FRK-030, FRK-032, FRK-033, FRK-035, FRK-036
+\begin{table}[!htbp]
+\centering\small
+\caption{Test HR@10 ve MRR@10 kol farkları ($\Delta$, kullanıcı GA, seed-eşli $p$). \iyi{Artış}/\kotu{düşüş}: GA sıfırı dışlar ve $p<0.05$; $^{\dagger}$: yalnız GA.}\label{tab:kol-farklari-test}
+\begin{tabularx}{\textwidth}{@{}l l Y c Y c@{}}
+\toprule
+Protokol & Fark & HR@10 $\Delta$ [\%95 GA] & $p$ & MRR@10 $\Delta$ [\%95 GA] & $p$ \\
+\midrule
+full & L200 $-$ L50 & $-$0.0052$^{\dagger}$\newline [$-$0.0096, $-$0.0006] & 0.251 & \kotu{$-$0.0051}\newline [$-$0.0074, $-$0.0028] & 0.040 \\
+ & L200 $-$ ebeveyn & $-$0.0053$^{\dagger}$\newline [$-$0.0095, $-$0.0010] & 0.051 & $-$0.0053$^{\dagger}$\newline [$-$0.0076, $-$0.0029] & 0.075 \\
+ & L50 $-$ ebeveyn & $-$0.0001\newline [$-$0.0040, $+$0.0038] & 0.982 & $-$0.0002\newline [$-$0.0024, $+$0.0019] & 0.941 \\
+\midrule
+maskeli$^{\mathrm{PH}}$ & L200 $-$ L50 & $-$0.0036\newline [$-$0.0081, $+$0.0008] & 0.069 & $-$0.0018\newline [$-$0.0045, $+$0.0009] & 0.154 \\
+ & L200 $-$ ebeveyn & $-$0.0057$^{\dagger}$\newline [$-$0.0102, $-$0.0010] & 0.059 & $-$0.0048$^{\dagger}$\newline [$-$0.0074, $-$0.0021] & 0.069 \\
+ & L50 $-$ ebeveyn & $-$0.0020\newline [$-$0.0055, $+$0.0015] & 0.491 & $-$0.0030$^{\dagger}$\newline [$-$0.0052, $-$0.0007] & 0.283 \\
+\midrule
+pop100 & L200 $-$ L50 & $+$0.0007\newline [$-$0.0034, $+$0.0047] & 0.838 & $-$0.0053$^{\dagger}$\newline [$-$0.0081, $-$0.0025] & 0.254 \\
+ & L200 $-$ ebeveyn & $-$0.0033\newline [$-$0.0074, $+$0.0007] & 0.144 & $-$0.0081$^{\dagger}$\newline [$-$0.0111, $-$0.0052] & 0.098 \\
+ & L50 $-$ ebeveyn & $-$0.0040$^{\dagger}$\newline [$-$0.0070, $-$0.0010] & 0.388 & $-$0.0028$^{\dagger}$\newline [$-$0.0052, $-$0.0006] & 0.557 \\
+\midrule
+uni100 & L200 $-$ L50 & $+$0.0061$^{\dagger}$\newline [$+$0.0025, $+$0.0097] & 0.193 & $+$0.0003\newline [$-$0.0024, $+$0.0031] & 0.912 \\
+ & L200 $-$ ebeveyn & $+$0.0024\newline [$-$0.0012, $+$0.0058] & 0.090 & $-$0.0025\newline [$-$0.0052, $+$0.0004] & 0.063 \\
+ & L50 $-$ ebeveyn & $-$0.0037$^{\dagger}$\newline [$-$0.0063, $-$0.0010] & 0.298 & $-$0.0028$^{\dagger}$\newline [$-$0.0050, $-$0.0006] & 0.278 \\
+\botrule
+\end{tabularx}
+\footnotetext{$^{\dagger}$Kullanıcı-düzeyi GA sıfırı dışlıyor, ancak seed-eşli $p\ge0.05$ ya da $p$ hesaplanmadı: renksiz. GA'lar seed varyansını içermez; $p$ yuvarlanmamış seed değerlerinden hesaplandı; çoklu karşılaştırma düzeltmesi yapılmadı, aralıklar ve $p$ değerleri betimseldir. Ön-kayıt durumu: işaretsiz satırlar ön-kayıtlı; $^{\mathrm{K}}$ keşifsel (ön-kayıtsız ölçüm); $^{\mathrm{PH}}$ post-hoc (ön-kayıtsız, sonuçlar görüldükten sonra eklenen protokol ya da ayrıştırma); $^{\mathrm{TS}}$ test kümesi açıldıktan sonra eklendi.}
+\end{table}

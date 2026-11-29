@@ -1,0 +1,753 @@
+{
+  "betik": "scripts/veri_hazirla.py",
+  "komut": "python -I scripts/veri_hazirla.py --ws .",
+  "kosum_utc": "2026-10-07T18:21:12+00:00",
+  "python": "3.9.6",
+  "recbole": "1.2.1",
+  "torch": "2.8.0",
+  "pandas": "2.3.3",
+  "numpy": "1.26.4",
+  "platform": "darwin",
+  "indirme": {
+    "indirme_kaydi": {
+      "recbole": {
+        "kullanilan_url": "https://drive.usercontent.google.com/download?id=1sqgFpwHNWNPaMlVFHbQQXIRaAN9i3KUJ&export=download&confirm=t",
+        "denemeler": [
+          {
+            "url": "https://recbole.s3-accelerate.amazonaws.com/ProcessedDatasets/MovieLens/ml-1m.zip",
+            "sonuc": "HATA: HTTPError: HTTP Error 403: Forbidden"
+          },
+          {
+            "url": "https://drive.usercontent.google.com/download?id=1sqgFpwHNWNPaMlVFHbQQXIRaAN9i3KUJ&export=download&confirm=t",
+            "sonuc": "OK"
+          }
+        ],
+        "indirme_utc": "2026-10-07T18:10:42+00:00"
+      },
+      "grouplens": {
+        "kullanilan_url": "https://files.grouplens.org/datasets/movielens/ml-1m.zip",
+        "indirme_utc": "2026-10-07T18:10:45+00:00"
+      },
+      "grouplens_md5": {
+        "kullanilan_url": "https://files.grouplens.org/datasets/movielens/ml-1m.zip.md5",
+        "indirme_utc": "2026-10-07T18:10:46+00:00"
+      }
+    },
+    "dosyalar": {
+      "recbole_ml-1m.zip": {
+        "bayt": 5857569,
+        "sha256": "b7f51d429a07560b0d0edcd9fb4b23b3ca8bf537062d8e5145898d55328de328",
+        "md5": "2dc00d2f7b384fc460a5dec4d0127ef8",
+        "uyeler": [
+          {
+            "ad": "ml-1m.inter",
+            "bayt": 21593561,
+            "crc32": "a0f2f503"
+          },
+          {
+            "ad": "ml-1m.item",
+            "bayt": 155909,
+            "crc32": "557d9f58"
+          },
+          {
+            "ad": "README.md",
+            "bayt": 1901,
+            "crc32": "41ccb621"
+          },
+          {
+            "ad": "ml-1m.user",
+            "bayt": 110277,
+            "crc32": "9e71a4b4"
+          }
+        ],
+        "resmi_hash": "yayinlanmamis (RecBole hash yayinlamiyor)"
+      },
+      "grouplens_ml-1m.zip": {
+        "bayt": 5917549,
+        "sha256": "a6898adb50b9ca05aa231689da44c217cb524e7ebd39d264c56e2832f2c54e20",
+        "md5": "c4d9eecfca2ab87c1945afe126590906",
+        "uyeler": [
+          {
+            "ad": "ml-1m/",
+            "bayt": 0,
+            "crc32": "00000000"
+          },
+          {
+            "ad": "ml-1m/movies.dat",
+            "bayt": 171308,
+            "crc32": "7b5ffa78"
+          },
+          {
+            "ad": "ml-1m/ratings.dat",
+            "bayt": 24594131,
+            "crc32": "f911bf4d"
+          },
+          {
+            "ad": "ml-1m/README",
+            "bayt": 5577,
+            "crc32": "18596426"
+          },
+          {
+            "ad": "ml-1m/users.dat",
+            "bayt": 134368,
+            "crc32": "caffd6af"
+          }
+        ],
+        "resmi_md5": "c4d9eecfca2ab87c1945afe126590906",
+        "md5_eslesme": true
+      }
+    },
+    "acilan": {
+      "atomik": {
+        "README.md": {
+          "bayt": 1901,
+          "sha256": "a6c23e9d5328281ffdb48691e33d7d5a337b44bc3b506351dff814c1a5db8679"
+        },
+        "ml-1m.inter": {
+          "bayt": 21593561,
+          "sha256": "e943abb91013a54c385828fdf5ab4ce49e957ca3a772adb30cde2a7d5539b389"
+        },
+        "ml-1m.item": {
+          "bayt": 155909,
+          "sha256": "6eff097333db47adf003039eb90cb6ab13978fa9577d915d2366e4d073844dc3"
+        },
+        "ml-1m.user": {
+          "bayt": 110277,
+          "sha256": "bbc7b4f8d3204d00e0465cf1451b8e8bae2c9e94378292223603c229cf2df09f"
+        }
+      },
+      "grouplens": {
+        "README": {
+          "bayt": 5577,
+          "sha256": "2d5ddce86ccbd247207456165827b4b9ddf27282bca93807d4c763e28414f133"
+        },
+        "movies.dat": {
+          "bayt": 171308,
+          "sha256": "0140fc2356357c1a851d0f52e893a1e4d3696df632c4141cea8d5bc3d621f0b9"
+        },
+        "ratings.dat": {
+          "bayt": 24594131,
+          "sha256": "506d64ca44484487c11dc2d9a28de5c54948213e6b96285e298afe28d6ea4e0f"
+        },
+        "users.dat": {
+          "bayt": 134368,
+          "sha256": "1dc3a95300cb19f7c10e027daf29b8cdf1d908dab65b5edfb45950aa389a10a3"
+        }
+      }
+    }
+  },
+  "capraz_dogrulama": {
+    "ratings_dat_satir": 1000209,
+    "ml1m_inter_satir": 1000209,
+    "satir_sirasi_birebir_ayni": true,
+    "kume_esit_(u,i,r,t)": true,
+    "movies_dat_satir": 3883,
+    "ml1m_item_satir": 3883,
+    "ml1m_item_baslik": [
+      "item_id:token",
+      "movie_title:token_seq",
+      "release_year:token",
+      "genre:token_seq"
+    ],
+    "item_id_kumesi_esit": true,
+    "users_dat_satir": 6040,
+    "ml1m_user_satir": 6040,
+    "ml1m_user_baslik": [
+      "user_id:token",
+      "age:token",
+      "gender:token",
+      "occupation:token",
+      "zip_code:token"
+    ],
+    "user_id_kumesi_esit": true,
+    "ml1m_inter_baslik": [
+      "user_id:token",
+      "item_id:token",
+      "rating:float",
+      "timestamp:float"
+    ]
+  },
+  "ham": {
+    "kullanici": 6040,
+    "oge_etkilesimli": 3706,
+    "etkilesim": 1000209,
+    "yogunluk": 0.044683625622312845,
+    "seyreklik": 0.9553163743776871,
+    "rating_dagilimi": {
+      "1": 56174,
+      "2": 107557,
+      "3": 261197,
+      "4": 348971,
+      "5": 226310
+    },
+    "rating_ortalama": 3.581564453029317,
+    "kullanici_basina_etkilesim": {
+      "min": 20,
+      "q25": 44.0,
+      "medyan": 96.0,
+      "ortalama": 165.5975165562914,
+      "q75": 208.0,
+      "maks": 2314
+    },
+    "oge_basina_etkilesim": {
+      "min": 1,
+      "q25": 33.0,
+      "medyan": 123.5,
+      "ortalama": 269.88909875876953,
+      "q75": 350.0,
+      "maks": 3428
+    },
+    "kullanici_<20_etkilesim": 0,
+    "oge_<5_etkilesim": 290,
+    "oge_tek_etkilesim": 114,
+    "zaman_min": "2000-04-25 23:05:32 UTC",
+    "zaman_max": "2003-02-28 17:49:50 UTC",
+    "zaman_min_unix": 956703932,
+    "zaman_max_unix": 1046454590,
+    "yil_dagilimi": {
+      "2000": 904757,
+      "2001": 68058,
+      "2002": 24046,
+      "2003": 3348
+    },
+    "bilgi_5core_sonrasi": {
+      "kullanici": 6040,
+      "oge": 3416,
+      "etkilesim": 999611
+    }
+  },
+  "ham_sizinti": {
+    "(c)_tekrar_(user,item)_cifti": 0,
+    "(c)_tekrar_(user,item,timestamp)": 0,
+    "(c)_tam_satir_tekrari": 0,
+    "(d)_float32_yuvarlama_maks_sapma_sn": 32,
+    "(d)_float32_yuvarlama_ortalama_sapma_sn": 16.01770130042821,
+    "(d)_float32_degisen_timestamp_orani": 0.9843332743456618,
+    "(d)_benzersiz_timestamp_saniye": 458455,
+    "(d)_benzersiz_timestamp_float32": 166779,
+    "(d)_dosya_sirasi_kullanici_ici_zamanca_azalmayan_orani": 0.513082785723554,
+    "(d)_ardisik_cift_sayisi": 994169,
+    "(d)_ayni_timestamp_ardisik_cift_saniye": 529046,
+    "(d)_tie_orani_saniye": 0.5321489605891956,
+    "(d)_ayni_timestamp_ardisik_cift_float32": 725992,
+    "(d)_tie_orani_float32": 0.7302500882646713,
+    "(d)_baska_etkilesimle_ayni_saniyede_olan_etkilesim": 774028,
+    "(d)_bu_etkilesimlerin_orani": 0.7738662619512522,
+    "(d)_global_ayni_timestamp_paylasan_etkilesim_orani": 0.7841171195220199
+  },
+  "lisans_readme_alinti": "USAGE LICENSE\n================================================================================\n\nNeither the University of Minnesota nor any of the researchers\ninvolved can guarantee the correctness of the data, its suitability\nfor any particular purpose, or the validity of results based on the\nuse of the data set.  The data set may be used for any research\npurposes under the following conditions:\n\n     * The user may not state or imply any endorsement from the\n       University of Minnesota or the GroupLens Research Group.\n\n     * The user must acknowledge the use of the data set in\n       publications resulting from the use of the data set\n       (see below for citation information).\n\n     * The user may not redistribute the data without separate\n       permission.\n\n     * The user may not use this information for any commercial or\n       revenue-bearing purposes without first obtaining permission\n       from a faculty member of the GroupLens Research Project at the\n       University of Minnesota.\n\nIf you have any further questions or comments, please contact GroupLens\n<grouplens-info@cs.umn.edu>. \n\nCITATION\n================================================================================\n\nTo acknowledge use of the dataset in publications, please cite the following\npaper:\n\nF. Maxwell Harper and Joseph A. Konstan. 2015. The MovieLens Datasets: History\nand Context. ACM Transactions on Interactive Intelligent Systems (TiiS) 5, 4,\nArticle 19 (December 2015), 19 pages. DOI=http://dx.doi.org/10.1145/2827872",
+  "atif_readme_alinti": "CITATION\n================================================================================\n\nTo acknowledge use of the dataset in publications, please cite the following\npaper:\n\nF. Maxwell Harper and Joseph A. Konstan. 2015. The MovieLens Datasets: History\nand Context. ACM Transactions on Interactive Intelligent Systems (TiiS) 5, 4,\nArticle 19 (December 2015), 19 pages. DOI=http://dx.doi.org/10.1145/2827872\n\n\nACKNOWLEDGEMENTS\n================================================================================\n\nThanks to Shyong Lam and Jon Herlocker for cleaning up and generating the data\nset.\n\nFURTHER INFORMATION ABOUT THE GROUPLENS RESEARCH PROJECT\n================================================================================\n\nThe GroupLens Research Project is a research group in the Department of \nComputer Science and Engineering at the University of Minnesota. Members of \nthe GroupLens Re",
+  "recbole_saf_varsayilan": {
+    "hic_override_yok_Config": "ValueError: train_neg_sample_args [{'distribution': 'uniform', 'sample_num': 1, 'alpha': 1.0, 'dynamic': False, 'candidate_num': 0}] should be None when the loss_type is CE.",
+    "yalniz_neg_none_config": {
+      "load_col": {
+        "inter": [
+          "user_id",
+          "item_id"
+        ]
+      },
+      "unload_col": null,
+      "unused_col": null,
+      "rm_dup_inter": null,
+      "val_interval": null,
+      "filter_inter_by_user_or_item": true,
+      "user_inter_num_interval": "[0,inf)",
+      "item_inter_num_interval": "[0,inf)",
+      "threshold": null,
+      "normalize_all": null,
+      "normalize_field": null,
+      "MAX_ITEM_LIST_LENGTH": 50,
+      "eval_args": {
+        "split": {
+          "LS": "valid_and_test"
+        },
+        "order": "TO",
+        "group_by": "user",
+        "mode": {
+          "valid": "full",
+          "test": "full"
+        }
+      },
+      "repeatable": true,
+      "train_neg_sample_args": {
+        "distribution": "none",
+        "sample_num": "none",
+        "alpha": "none",
+        "dynamic": false,
+        "candidate_num": 0
+      },
+      "eval_neg_sample_args": null,
+      "metrics": [
+        "Recall",
+        "MRR",
+        "NDCG",
+        "Hit",
+        "Precision"
+      ],
+      "topk": [
+        10
+      ],
+      "valid_metric": "MRR@10",
+      "seed": 2020,
+      "reproducibility": true,
+      "loss_type": "CE",
+      "MODEL_TYPE": "ModelType.SEQUENTIAL",
+      "benchmark_filename": null,
+      "USER_ID_FIELD": "user_id",
+      "ITEM_ID_FIELD": "item_id",
+      "TIME_FIELD": "timestamp"
+    },
+    "yalniz_neg_none_kalan_alanlar": [
+      "user_id",
+      "item_id"
+    ],
+    "yalniz_neg_none_build": "ValueError: [timestamp] is not exist in interaction [The batch_size of interaction: 1000209"
+  },
+  "recbole_config_P1": {
+    "load_col": {
+      "inter": [
+        "user_id",
+        "item_id",
+        "timestamp"
+      ]
+    },
+    "unload_col": null,
+    "unused_col": null,
+    "rm_dup_inter": null,
+    "val_interval": null,
+    "filter_inter_by_user_or_item": true,
+    "user_inter_num_interval": "[0,inf)",
+    "item_inter_num_interval": "[0,inf)",
+    "threshold": null,
+    "normalize_all": null,
+    "normalize_field": null,
+    "MAX_ITEM_LIST_LENGTH": 50,
+    "eval_args": {
+      "split": {
+        "LS": "valid_and_test"
+      },
+      "order": "TO",
+      "group_by": "user",
+      "mode": {
+        "valid": "full",
+        "test": "full"
+      }
+    },
+    "repeatable": true,
+    "train_neg_sample_args": {
+      "distribution": "none",
+      "sample_num": "none",
+      "alpha": "none",
+      "dynamic": false,
+      "candidate_num": 0
+    },
+    "eval_neg_sample_args": null,
+    "metrics": [
+      "Recall",
+      "MRR",
+      "NDCG",
+      "Hit",
+      "Precision"
+    ],
+    "topk": [
+      10
+    ],
+    "valid_metric": "MRR@10",
+    "seed": 2020,
+    "reproducibility": true,
+    "loss_type": "CE",
+    "MODEL_TYPE": "ModelType.SEQUENTIAL",
+    "benchmark_filename": null,
+    "USER_ID_FIELD": "user_id",
+    "ITEM_ID_FIELD": "item_id",
+    "TIME_FIELD": "timestamp"
+  },
+  "recbole_create_dataset": {
+    "user_num_(padding_dahil)": 6041,
+    "item_num_(padding_dahil)": 3707,
+    "inter_num": 1000209,
+    "avg_actions_of_users": 165.5975165562914,
+    "avg_actions_of_items": 269.88909875876953,
+    "sparsity": 0.9553358229599758,
+    "alanlar": [
+      "user_id",
+      "item_id",
+      "timestamp"
+    ]
+  },
+  "recbole_create_dataset_str": "\u001b[1;35mml-1m\u001b[0m\n\u001b[1;34mThe number of users\u001b[0m: 6041\n\u001b[1;34mAverage actions of users\u001b[0m: 165.5975165562914\n\u001b[1;34mThe number of items\u001b[0m: 3707\n\u001b[1;34mAverage actions of items\u001b[0m: 269.88909875876953\n\u001b[1;34mThe number of inters\u001b[0m: 1000209\n\u001b[1;34mThe sparsity of the dataset\u001b[0m: 95.53358229599758%\n\u001b[1;34mRemain Fields\u001b[0m: ['user_id', 'item_id', 'timestamp']",
+  "P1_LOO": {
+    "eval_args": {
+      "split": {
+        "LS": "valid_and_test"
+      },
+      "order": "TO",
+      "group_by": "user",
+      "mode": {
+        "valid": "full",
+        "test": "full"
+      }
+    },
+    "sayilar": {
+      "train": {
+        "ornek_(hedef_etkilesim)": 982089,
+        "kullanici": 6040,
+        "oge_(hedef)": 3701,
+        "zaman_min": "2000-04-25 23:05:32 UTC",
+        "zaman_max": "2003-02-28 17:49:08 UTC",
+        "zaman_min_unix": 956703932,
+        "zaman_max_unix": 1046454548,
+        "float32_zaman_min_unix": 956703936,
+        "float32_zaman_max_unix": 1046454528,
+        "parmak_izi_sha256": "1fc849676975ac2eb15a225de43a79149bcb6e2aa8723cb74e13b76f9f04ae07"
+      },
+      "valid": {
+        "ornek_(hedef_etkilesim)": 6040,
+        "kullanici": 6040,
+        "oge_(hedef)": 1907,
+        "zaman_min": "2000-04-26 01:26:28 UTC",
+        "zaman_max": "2003-02-28 17:49:08 UTC",
+        "zaman_min_unix": 956712388,
+        "zaman_max_unix": 1046454548,
+        "float32_zaman_min_unix": 956712384,
+        "float32_zaman_max_unix": 1046454528,
+        "parmak_izi_sha256": "63e407bbf0b60038652cdfbb1f682ec5cae96cf95a2648851d85d02ba232187c"
+      },
+      "test": {
+        "ornek_(hedef_etkilesim)": 6040,
+        "kullanici": 6040,
+        "oge_(hedef)": 1806,
+        "zaman_min": "2000-04-26 01:26:28 UTC",
+        "zaman_max": "2003-02-28 17:49:50 UTC",
+        "zaman_min_unix": 956712388,
+        "zaman_max_unix": 1046454590,
+        "float32_zaman_min_unix": 956712384,
+        "float32_zaman_max_unix": 1046454592,
+        "parmak_izi_sha256": "270661492de745bef3224035461167fd27e6f455ce8e85fcd238e96e4f572bb3"
+      }
+    },
+    "build_saniye": 4.8,
+    "sizinti": {
+      "etkilesim_duzeyi": {
+        "train_etkilesim_(ilk_etkilesim_dahil)": 988129,
+        "valid": 6040,
+        "test": 6040,
+        "train_kullanici": 6040,
+        "valid_kullanici": 6040,
+        "test_kullanici": 6040
+      },
+      "RecBole_train_ornek_=_train_etkilesim_-_kullanici": true,
+      "referans_LOO_ile_RecBole_test_ayni": true,
+      "referans_LOO_ile_RecBole_valid_ayni": true,
+      "(a)_test_ogesi_ayni_kullanicinin_trainde": 0,
+      "(a)_valid_ogesi_ayni_kullanicinin_trainde": 0,
+      "(a)_test_ogesi_ayni_kullanicinin_validinde": 0,
+      "(a')_test_ogesi_trainde_hic_yok": 1,
+      "(a')_valid_ogesi_trainde_hic_yok": 0,
+      "(b)_test_ornek_sayisi": 6040,
+      "(b)_test_en_az_1_sonraki_train_etkilesimi_olan": 6039,
+      "(b)_test_en_az_1_sonraki_train_orani": 0.9998344370860928,
+      "(b)_test_sonraki_train_payi_ortalama": 0.4448713167387541,
+      "(b)_test_sonraki_train_payi_medyan": 0.44314355716713105,
+      "(b)_test_sonraki_train_payi_>=%50_olan_oran": 0.4337748344370861,
+      "(b)_test_zaman_min": "2000-04-26 01:26:28 UTC",
+      "(b)_test_zaman_medyan": "2000-11-17 23:07:00 UTC",
+      "(b)_test_zaman_max": "2003-02-28 17:49:50 UTC",
+      "(b)_valid_ornek_sayisi": 6040,
+      "(b)_valid_en_az_1_sonraki_train_etkilesimi_olan": 6039,
+      "(b)_valid_en_az_1_sonraki_train_orani": 0.9998344370860928,
+      "(b)_valid_sonraki_train_payi_ortalama": 0.44912185484348277,
+      "(b)_valid_sonraki_train_payi_medyan": 0.4456796632828305,
+      "(b)_valid_sonraki_train_payi_>=%50_olan_oran": 0.4375827814569536,
+      "(b)_valid_zaman_min": "2000-04-26 01:26:28 UTC",
+      "(b)_valid_zaman_medyan": "2000-11-17 10:32:35 UTC",
+      "(b)_valid_zaman_max": "2003-02-28 17:49:08 UTC",
+      "(b')_train_etkilesimi_test_medyan_zamanindan_sonra": 437899,
+      "(b')_train_etkilesimi_test_medyan_zamanindan_sonra_orani": 0.44315974938494873,
+      "(b')_train_zaman_max": "2003-02-28 17:49:08 UTC",
+      "(d)_son_zaman_damgasinda_>1_etkilesimi_olan_kullanici_(test_belirsiz)": 2544,
+      "(d)_test_valid_ayni_timestamp_kullanici": 2201,
+      "(d)_valid_son_train_ayni_timestamp_kullanici": 1886,
+      "(d)_son_float32_damgasinda_>1_etkilesimi_olan_kullanici": 3664,
+      "(d)_saniye_LOO_vs_RecBole_LOO_test_ogesi_farkli_kullanici": 1191,
+      "(d)_saniye_LOO_vs_RecBole_LOO_valid_ogesi_farkli_kullanici": 1978,
+      "(d)_RecBole_test_ogesi_gercekte_kullanicinin_son_saniyesinde_degil": 1191,
+      "(d)_tie_ters_cozulurse_test_ogesi_degisen_kullanici": 3664,
+      "(d)_tie_ters_cozulurse_valid_ogesi_degisen_kullanici": 4122
+    },
+    "seed_bagimsizligi": {
+      "parmak_izleri": {
+        "2021": {
+          "train": "1fc849676975ac2eb15a225de43a79149bcb6e2aa8723cb74e13b76f9f04ae07",
+          "valid": "63e407bbf0b60038652cdfbb1f682ec5cae96cf95a2648851d85d02ba232187c",
+          "test": "270661492de745bef3224035461167fd27e6f455ce8e85fcd238e96e4f572bb3"
+        },
+        "2022": {
+          "train": "1fc849676975ac2eb15a225de43a79149bcb6e2aa8723cb74e13b76f9f04ae07",
+          "valid": "63e407bbf0b60038652cdfbb1f682ec5cae96cf95a2648851d85d02ba232187c",
+          "test": "270661492de745bef3224035461167fd27e6f455ce8e85fcd238e96e4f572bb3"
+        },
+        "2020": {
+          "train": "1fc849676975ac2eb15a225de43a79149bcb6e2aa8723cb74e13b76f9f04ae07",
+          "valid": "63e407bbf0b60038652cdfbb1f682ec5cae96cf95a2648851d85d02ba232187c",
+          "test": "270661492de745bef3224035461167fd27e6f455ce8e85fcd238e96e4f572bb3"
+        }
+      },
+      "tum_seedlerde_ayni": true
+    }
+  },
+  "P2_global_TO_RS811": {
+    "eval_args": {
+      "split": {
+        "RS": [
+          0.8,
+          0.1,
+          0.1
+        ]
+      },
+      "order": "TO",
+      "group_by": null,
+      "mode": {
+        "valid": "full",
+        "test": "full"
+      }
+    },
+    "sayilar": {
+      "train": {
+        "ornek_(hedef_etkilesim)": 795337,
+        "kullanici": 5403,
+        "oge_(hedef)": 3658,
+        "zaman_min": "2000-04-25 23:05:32 UTC",
+        "zaman_max": "2000-12-02 17:23:15 UTC",
+        "zaman_min_unix": 956703932,
+        "zaman_max_unix": 975777795,
+        "float32_zaman_min_unix": 956703936,
+        "float32_zaman_max_unix": 975777792,
+        "parmak_izi_sha256": "553927591d4740e9ac22a8bce371f6bf417c7066ec455a225b36a5634a3f2740"
+      },
+      "valid": {
+        "ornek_(hedef_etkilesim)": 99416,
+        "kullanici": 1135,
+        "oge_(hedef)": 3298,
+        "zaman_min": "2000-12-02 17:23:15 UTC",
+        "zaman_max": "2000-12-30 02:48:58 UTC",
+        "zaman_min_unix": 975777795,
+        "zaman_max_unix": 978144538,
+        "float32_zaman_min_unix": 975777792,
+        "float32_zaman_max_unix": 978144512,
+        "parmak_izi_sha256": "ee29aa709f2565b654ef3932a71b9c41ecef92d3896a8fdb2b94add7b481084e"
+      },
+      "test": {
+        "ornek_(hedef_etkilesim)": 99416,
+        "kullanici": 1206,
+        "oge_(hedef)": 3407,
+        "zaman_min": "2000-12-30 02:48:09 UTC",
+        "zaman_max": "2003-02-28 17:49:50 UTC",
+        "zaman_min_unix": 978144489,
+        "zaman_max_unix": 1046454590,
+        "float32_zaman_min_unix": 978144512,
+        "float32_zaman_max_unix": 1046454592,
+        "parmak_izi_sha256": "5bc335a541b98a9808957e4ac3a39a6355c2297a84302d5d9e52d64657798bb2"
+      }
+    },
+    "sizinti": {
+      "float32_train_max_<=_valid_min": true,
+      "float32_valid_max_<=_test_min": true,
+      "saniye_train_max_<=_valid_min": true,
+      "saniye_valid_max_<=_test_min": false,
+      "saniye_valid_min_sonrasi_train_ornegi": 0,
+      "saniye_test_min_sonrasi_valid_ornegi": 1,
+      "saniye_test_min_sonrasi_train_ornegi": 0,
+      "train_max_ts": "2000-12-02 17:23:15 UTC",
+      "valid_min_ts": "2000-12-02 17:23:15 UTC",
+      "valid_max_ts": "2000-12-30 02:48:58 UTC",
+      "test_min_ts": "2000-12-30 02:48:09 UTC",
+      "sinir_train/valid_ayni_float32_kovasi_train_tarafi": 3,
+      "sinir_train/valid_ayni_float32_kovasi_valid_tarafi": 7,
+      "sinir_valid/test_ayni_float32_kovasi_valid_tarafi": 1,
+      "sinir_valid/test_ayni_float32_kovasi_test_tarafi": 3,
+      "test_kullanicisi_trainde_hedefi_olmayan": 197,
+      "test_ornegi_kullanicisi_trainde_yok": 18774,
+      "valid_kullanicisi_trainde_hedefi_olmayan": 612,
+      "test_hedef_ogesi_train_hedeflerinde_yok": 98,
+      "valid_hedef_ogesi_train_hedeflerinde_yok": 17,
+      "test_(user,item)_trainde_de_var": 0,
+      "test_ornegi_basina_kullanici_sayisi_dagilimi": {
+        "kullanici_basina_test_ornegi_medyan": 39.0,
+        "kullanici_basina_test_ornegi_maks": 1014
+      }
+    },
+    "build_saniye": 5.1
+  },
+  "P2b_recbole_TS811": {
+    "eval_args": {
+      "split": {
+        "TS": [
+          0.8,
+          0.1,
+          0.1
+        ]
+      },
+      "order": "TO",
+      "group_by": "user",
+      "mode": {
+        "valid": "full",
+        "test": "full"
+      }
+    },
+    "sayilar": {
+      "train": {
+        "ornek_(hedef_etkilesim)": 792608,
+        "kullanici": 6014,
+        "oge_(hedef)": 3655,
+        "zaman_min": "2000-04-25 23:05:32 UTC",
+        "zaman_max": "2000-12-30 02:42:03 UTC",
+        "zaman_min_unix": 956703932,
+        "zaman_max_unix": 978144123,
+        "float32_zaman_min_unix": 956703936,
+        "float32_zaman_max_unix": 978144128,
+        "parmak_izi_sha256": "f598251382734395ba6d278bc077cd6f7ef5da7f9a3b8f31be3d6ebc8cff3324"
+      },
+      "valid": {
+        "ornek_(hedef_etkilesim)": 102144,
+        "kullanici": 6015,
+        "oge_(hedef)": 3363,
+        "zaman_min": "2000-04-25 23:43:02 UTC",
+        "zaman_max": "2000-12-30 02:45:55 UTC",
+        "zaman_min_unix": 956706182,
+        "zaman_max_unix": 978144355,
+        "float32_zaman_min_unix": 956706176,
+        "float32_zaman_max_unix": 978144384,
+        "parmak_izi_sha256": "b3cb527ec5c1ee357e90fa971ce1050d9d079823011ad60cb714c3919aae7800"
+      },
+      "test": {
+        "ornek_(hedef_etkilesim)": 99417,
+        "kullanici": 1206,
+        "oge_(hedef)": 3407,
+        "zaman_min": "2000-12-30 02:48:09 UTC",
+        "zaman_max": "2003-02-28 17:49:50 UTC",
+        "zaman_min_unix": 978144489,
+        "zaman_max_unix": 1046454590,
+        "float32_zaman_min_unix": 978144512,
+        "float32_zaman_max_unix": 1046454592,
+        "parmak_izi_sha256": "6ccbb97626d1dc80699ccc9450783a34f73aa67921ebc1ab66de7ec98e1441bb"
+      }
+    }
+  },
+  "P1_LOO_5core_bilgi": {
+    "override": {
+      "user_inter_num_interval": "[5,inf)",
+      "item_inter_num_interval": "[5,inf)"
+    },
+    "create_dataset": {
+      "user_num_(padding_dahil)": 6041,
+      "item_num_(padding_dahil)": 3417,
+      "inter_num": 999611,
+      "avg_actions_of_users": 165.49850993377484,
+      "avg_actions_of_items": 292.6261709601874,
+      "sparsity": 0.9515741545057171,
+      "alanlar": [
+        "user_id",
+        "item_id",
+        "timestamp"
+      ]
+    },
+    "sayilar": {
+      "train": {
+        "ornek_(hedef_etkilesim)": 981491,
+        "kullanici": 6040,
+        "oge_(hedef)": 3416,
+        "zaman_min": "2000-04-25 23:05:32 UTC",
+        "zaman_max": "2003-02-28 17:49:08 UTC",
+        "zaman_min_unix": 956703932,
+        "zaman_max_unix": 1046454548,
+        "float32_zaman_min_unix": 956703936,
+        "float32_zaman_max_unix": 1046454528,
+        "parmak_izi_sha256": "4a3fa94e1d3148108958e842765e2a85885c40de3b264d48e064cfa2b5cdb3de"
+      },
+      "valid": {
+        "ornek_(hedef_etkilesim)": 6040,
+        "kullanici": 6040,
+        "oge_(hedef)": 1904,
+        "zaman_min": "2000-04-26 01:26:28 UTC",
+        "zaman_max": "2003-02-28 17:49:08 UTC",
+        "zaman_min_unix": 956712388,
+        "zaman_max_unix": 1046454548,
+        "float32_zaman_min_unix": 956712384,
+        "float32_zaman_max_unix": 1046454528,
+        "parmak_izi_sha256": "805f46a7e423ddd2999af651843f9a15c6c08edea224708c865935740dec9eff"
+      },
+      "test": {
+        "ornek_(hedef_etkilesim)": 6040,
+        "kullanici": 6040,
+        "oge_(hedef)": 1805,
+        "zaman_min": "2000-04-26 01:26:28 UTC",
+        "zaman_max": "2003-02-28 17:49:50 UTC",
+        "zaman_min_unix": 956712388,
+        "zaman_max_unix": 1046454590,
+        "float32_zaman_min_unix": 956712384,
+        "float32_zaman_max_unix": 1046454592,
+        "parmak_izi_sha256": "89883b40bd454b4c3c97507666e7ffc539f6405a6b5bec40b08dc595ad288d9f"
+      }
+    }
+  },
+  "data_dizini": [
+    {
+      "yol": "ml-1m/README.md",
+      "bayt": 1901
+    },
+    {
+      "yol": "ml-1m/ml-1m.inter",
+      "bayt": 21593561
+    },
+    {
+      "yol": "ml-1m/ml-1m.item",
+      "bayt": 155909
+    },
+    {
+      "yol": "ml-1m/ml-1m.user",
+      "bayt": 110277
+    },
+    {
+      "yol": "raw/grouplens/ml-1m/README",
+      "bayt": 5577
+    },
+    {
+      "yol": "raw/grouplens/ml-1m/movies.dat",
+      "bayt": 171308
+    },
+    {
+      "yol": "raw/grouplens/ml-1m/ratings.dat",
+      "bayt": 24594131
+    },
+    {
+      "yol": "raw/grouplens/ml-1m/users.dat",
+      "bayt": 134368
+    },
+    {
+      "yol": "raw/grouplens_ml-1m.zip",
+      "bayt": 5917549
+    },
+    {
+      "yol": "raw/grouplens_ml-1m.zip.md5",
+      "bayt": 51
+    },
+    {
+      "yol": "raw/indirme_kaydi.json",
+      "bayt": 883
+    },
+    {
+      "yol": "raw/recbole_ml-1m.zip",
+      "bayt": 5857569
+    },
+    {
+      "yol": "splits/ml-1m_P1_LOO.json",
+      "bayt": 299004
+    },
+    {
+      "yol": "splits/ml-1m_P2_TO_RS811.json",
+      "bayt": 4835208
+    }
+  ],
+  "data_dizini_toplam_bayt": 63677296
+}

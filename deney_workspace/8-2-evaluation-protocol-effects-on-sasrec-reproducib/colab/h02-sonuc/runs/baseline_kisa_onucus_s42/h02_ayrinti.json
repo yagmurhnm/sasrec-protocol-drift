@@ -1,0 +1,65 @@
+{
+  "zaman_utc": "2026-10-09T10:20:13+00:00",
+  "config_dict": {
+    "reproducibility": true,
+    "data_path": "/content/drive/MyDrive/Colab Notebooks/yzl516_h02/ws/data/",
+    "load_col": {
+      "inter": [
+        "user_id",
+        "item_id",
+        "timestamp"
+      ]
+    },
+    "train_neg_sample_args": null,
+    "epochs": 3,
+    "stopping_step": 10,
+    "metrics": [
+      "Recall",
+      "MRR",
+      "NDCG",
+      "Hit",
+      "Precision"
+    ],
+    "topk": [
+      10
+    ],
+    "valid_metric": "NDCG@10",
+    "seed": 42,
+    "checkpoint_dir": "/content/drive/MyDrive/Colab Notebooks/yzl516_h02/ws/ckpt/baseline_kisa_onucus_s42",
+    "show_progress": false
+  },
+  "veri_kurulum_sn": 26.1,
+  "bu_oturum_fit_sn": 284.4,
+  "epoch_kaydi": [
+    {
+      "epoch": 0,
+      "egitim_sn": 95.42,
+      "kayip": 3360.3903,
+      "valid_sn": 0.23,
+      "valid_ndcg@10": 0.0675
+    },
+    {
+      "epoch": 1,
+      "egitim_sn": 94.05,
+      "kayip": 2954.1805,
+      "valid_sn": 0.18,
+      "valid_ndcg@10": 0.1002
+    },
+    {
+      "epoch": 2,
+      "egitim_sn": 93.99,
+      "kayip": 2851.1831,
+      "valid_sn": 0.15,
+      "valid_ndcg@10": 0.1099
+    }
+  ],
+  "hedef_sayilari": {
+    "train": 982089,
+    "valid": 6040,
+    "test": 6040
+  },
+  "torch": "2.11.0+cu130",
+  "python": "3.13.15",
+  "platform": "Linux-6.6.122+-x86_64-with-glibc2.39",
+  "gecmis_maskeleme": "YOK — RecBole 1.2.1 sıralı modelde full sort geçmişi maskelemez (K3 bulgusu)"
+}

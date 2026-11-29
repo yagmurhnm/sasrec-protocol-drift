@@ -1,0 +1,87 @@
+{
+  "rc": 0,
+  "sure_sn": 208.4,
+  "bitis": "2026-10-14T20:09:26",
+  "metrics_var": true,
+  "metrics": {
+    "val_recall@10": 0.2172,
+    "val_mrr@10": 0.0766,
+    "val_ndcg@10": 0.1092,
+    "val_hit@10": 0.2172,
+    "val_precision@10": 0.0217,
+    "val_ndcg@10_kullanici_ort": 0.109239,
+    "val_ornek_sayisi": 6040,
+    "ornek_ndcg_resmi_farki": 3.9e-05,
+    "alt_grup": {
+      "val_ndcg@10_gecmis_51_200": 0.113869,
+      "val_ndcg@10_gecmis_gt200": 0.075375,
+      "val_ndcg@10_gecmis_le50": 0.13101,
+      "n_gecmis_51_200": 2605,
+      "n_gecmis_gt200": 1561,
+      "n_gecmis_le50": 1874
+    },
+    "uzunluk_tutarsiz": 0,
+    "model": "SASRec",
+    "MAX_ITEM_LIST_LENGTH": 50,
+    "model_hiper": {
+      "n_layers": 2,
+      "n_heads": 2,
+      "hidden_size": 64,
+      "inner_size": 256,
+      "hidden_dropout_prob": 0.5,
+      "attn_dropout_prob": 0.5,
+      "hidden_act": "gelu",
+      "layer_norm_eps": 1e-12,
+      "initializer_range": 0.02,
+      "loss_type": "CE"
+    },
+    "en_iyi_epoch": 2,
+    "toplam_epoch": 3,
+    "epoch_sure_sn": 56.97,
+    "epoch_egitim_sn": 56.88,
+    "egitim_sure_sn": 170.9,
+    "tepe_bellek_mb": 1917,
+    "cihaz": "NVIDIA A100-SXM4-40GB",
+    "gpu_adi": "NVIDIA A100-SXM4-40GB",
+    "torch_surum": "2.11.0+cu130",
+    "cuda_surum": "13.0",
+    "cudnn_surum": 92700,
+    "paralel_kosum": 1,
+    "tf32": false,
+    "tf32_matmul": false,
+    "tf32_cudnn": false,
+    "amp": false,
+    "param_sayisi": 340544,
+    "param_beklenen": 340544,
+    "param_esit": true,
+    "devam_sayisi": 0,
+    "sizinti_valid": 0.0,
+    "sizinti_test": 0.0,
+    "epoch_kaydi": [
+      {
+        "epoch": 0,
+        "egitim_sn": 58.66,
+        "kayip": 3361.7413,
+        "paralel": 1,
+        "valid_sn": 0.13,
+        "valid_ndcg@10": 0.0675
+      },
+      {
+        "epoch": 1,
+        "egitim_sn": 56.52,
+        "kayip": 2957.6858,
+        "paralel": 1,
+        "valid_sn": 0.08,
+        "valid_ndcg@10": 0.098
+      },
+      {
+        "epoch": 2,
+        "egitim_sn": 55.45,
+        "kayip": 2852.0687,
+        "paralel": 1,
+        "valid_sn": 0.08,
+        "valid_ndcg@10": 0.1092
+      }
+    ]
+  }
+}

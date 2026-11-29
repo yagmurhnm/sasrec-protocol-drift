@@ -1,0 +1,3 @@
+[kosum] torch 2.11.0+cu130 cuda_available=True
+[kosum] başladı run=H03_len200_duman_s2020 pid=5028
+[kosum] bitti run=H03_len200_duman_s2020 rc=0 sure=125.8s  val_recall@10=0.1399, val_mrr@10=0.0478, val_ndcg@10=0.0691, val_hit@10=0.1399, val_precision@10=0.014, val_ornek_sayisi=6040

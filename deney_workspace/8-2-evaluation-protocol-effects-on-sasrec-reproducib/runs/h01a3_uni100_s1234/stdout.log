@@ -1,0 +1,20 @@
+# 2026-10-09T12:23:19 $ /Users/yagmurbetultugcu/Desktop/ostimtech/YZL516-YapayZeka/.venv/bin/python varyantlar/H01_ortak/degerlendir.py --override varyantlar/H01_uni100/override.yaml --seed 1234 --out /Users/yagmurbetultugcu/Desktop/ostimtech/YZL516-YapayZeka/yzmakaleuretimskill/deney_workspace/8-2-evaluation-protocol-effects-on-sasrec-reproducib/runs/h01a3_uni100_s1234/metrics.json
+[h01] mod=uni100 seed=1234 sha256 eşleşme: {'best': True, 'last': True}
+command line args [--override varyantlar/H01_uni100/override.yaml --seed 1234 --out /Users/yagmurbetultugcu/Desktop/ostimtech/YZL516-YapayZeka/yzmakaleuretimskill/deney_workspace/8-2-evaluation-protocol-effects-on-sasrec-reproducib/runs/h01a3_uni100_s1234/metrics.json] will not be used in RecBole
+[h01] config farkı (yol/cihaz hariç): ['eval_args', 'test_neg_sample_args', 'valid_neg_sample_args']
+/Users/yagmurbetultugcu/Desktop/ostimtech/YZL516-YapayZeka/.venv/lib/python3.9/site-packages/recbole/data/dataset/dataset.py:648: FutureWarning: A value is trying to be set on a copy of a DataFrame or Series through chained assignment using an inplace method.
+The behavior will change in pandas 3.0. This inplace method will never work because the intermediate object on which we are setting values always behaves as a copy.
+
+For example, when doing 'df[col].method(value, inplace=True)', try using 'df.method({col: value}, inplace=True)' or df[col] = df[col].method(value) instead, to perform the operation inplace on the original object.
+
+
+  feat[field].fillna(value=0, inplace=True)
+/Users/yagmurbetultugcu/Desktop/ostimtech/YZL516-YapayZeka/.venv/lib/python3.9/site-packages/recbole/data/dataset/dataset.py:650: FutureWarning: A value is trying to be set on a copy of a DataFrame or Series through chained assignment using an inplace method.
+The behavior will change in pandas 3.0. This inplace method will never work because the intermediate object on which we are setting values always behaves as a copy.
+
+For example, when doing 'df[col].method(value, inplace=True)', try using 'df.method({col: value}, inplace=True)' or df[col] = df[col].method(value) instead, to perform the operation inplace on the original object.
+
+
+  feat[field].fillna(value=feat[field].mean(), inplace=True)
+[h01] valid(uni100) {'recall@10': 0.8197, 'mrr@10': 0.5445, 'ndcg@10': 0.6111, 'hit@10': 0.8197, 'precision@10': 0.082}  (51.9s)
+[h01] seed 1234 uni100: NDCG@10 0.6111 HR@10 0.8197 MRR@10 0.5445 (kullanıcı-bazlı 0.611064, |fark|max 4.87e-05)

@@ -1,0 +1,151 @@
+{
+  "olusturma_utc": "2026-10-12T21:13:58+00:00",
+  "olusturan": "deney-gelistirici, Faz 1.5 kayıt boşluğu (b). Makale için sonradan eklendi.",
+  "python": "/Users/yagmurbetultugcu/Desktop/ostimtech/YZL516-YapayZeka/.venv/bin/python",
+  "H02": {
+    "mevcut": {
+      "yol": "sonuclar/H02_ikincil.json",
+      "sha256": "4bbb89bc252188807e91e30d2705cb4f3efdeb39b9c3474961234288217d9fc0",
+      "olusturma_alani": "2026-10-12T23:51:48"
+    },
+    "betikler": {
+      "analiz3.py": "97d1ff178db62d68efa0a516510f303e4a92d5c3916b676b8569d6f1545e3c3a",
+      "analiz_v1.py": "492b25e721b26197e59fe9a0924821e5f254567ac9ed5b22425908dcaf5d622f",
+      "f32_sinir.py": "ac80a507f27d723e323b6359068875e099fcfd74ded5e9dfe598a18567027ebd"
+    },
+    "komutlar": [
+      "<venv>/bin/python sonuclar/faz15-betik/h02_ikincil/analiz3.py <WS> <out.json>",
+      "<venv>/bin/python sonuclar/faz15-betik/h02_ikincil/f32_sinir.py <WS> <out.json>"
+    ],
+    "rc": {
+      "analiz3": 0,
+      "f32_sinir": 0
+    },
+    "analiz3_anahtarlari": {
+      "seed": {
+        "durum": "esit"
+      },
+      "denetim": {
+        "durum": "esit"
+      },
+      "ornek_dagilimi": {
+        "durum": "esit"
+      },
+      "ana": {
+        "durum": "farkli",
+        "farklar": [
+          "yalniz_yeniden:ana/P1_kullanici_ort_2seed_42_2020"
+        ]
+      },
+      "delta": {
+        "durum": "esit"
+      },
+      "ayristirma_betimsel": {
+        "durum": "esit"
+      },
+      "gecmis_kovasi_P2": {
+        "durum": "esit"
+      },
+      "gecmis_kovasi_P1": {
+        "durum": "esit"
+      },
+      "aktivite_ceyrek_P2": {
+        "durum": "esit"
+      },
+      "soguk_hedef": {
+        "durum": "esit"
+      },
+      "epoch_kaydi": {
+        "durum": "esit"
+      },
+      "_bootstrap": {
+        "durum": "esit"
+      }
+    },
+    "float32_olcum": {
+      "karsilastirilan": "H02_ikincil.json float32_kesit_denetimi.olcum",
+      "durum": "farkli",
+      "farklar": [
+        "yalniz_yeniden:olcum/ham_ideal_kesite_gore_yanlis_taraftaki_valid",
+        "yalniz_yeniden:olcum/ham_siraya_gore_uyumsuz_valid_sayisi"
+      ]
+    },
+    "betikle_uretilmeyen_anahtarlar": [
+      "aciklama",
+      "butce",
+      "devam_belirlenimcilik",
+      "donanim",
+      "ihlal_kapanisi_beklenti_ihlali_md",
+      "isaret_donusu",
+      "kapilar",
+      "kural5",
+      "olusturma",
+      "s42_damga",
+      "v1_kapilar",
+      "v1_teshis_s1234"
+    ],
+    "not": "analiz3.py, H02 v2 kapanışının (n=3) analiz çekirdeğini üretir. analiz_v1.py n=2 sürümüdür ve tarih için saklanır. 'betikle_uretilmeyen_anahtarlar' (kural/kapı/bütçe/donanım/teşhis notları) deney-yurutucu tarafından birleştirilmiş anlatı alanlarıdır ve bunları üreten betik bulunamadı. float32 bölümünde yalnız 'olcum' alt anahtarı betik çıktısıdır; soru/yöntem/cevap metinleri ve bazı türetilmiş alanlar elle eklenmiştir. f32_sinir.py, split dosyasındaki test ZAMAN DAMGALARINI yalnız sayım için okur; model test üzerinde değerlendirilmez."
+  },
+  "H03": {
+    "mevcut": {
+      "yol": "sonuclar/H03_ikincil.json",
+      "sha256": "4f197d9556e0830418ce0274131c43088f96aa1124c104b293e95a6dbe3c2378"
+    },
+    "betikler": {
+      "h03_analiz.py": "bd4a821ea3791d9d0747bb7da75ea7aeef33494b59392442b26abf44b5f3f82f",
+      "h03_ikincil_yaz.py": "928783bd394bc21c29ce74db7335ac754b46b21df161a4d7d2d71fdc528ee74e"
+    },
+    "komutlar": [
+      "<venv>/bin/python sonuclar/faz15-betik/h03_ikincil/h03_analiz.py <WS> <h03_analiz.json>",
+      "<venv>/bin/python sonuclar/faz15-betik/h03_ikincil/h03_ikincil_yaz.py <WS> <h03_analiz.json> sonuclar/faz15-betik/h03_ikincil/dogrula   # <WS>/sonuclar/H03_ikincil.json yazar (varsa assert ile durur)"
+    ],
+    "rc": {
+      "h03_analiz": 0,
+      "h03_ikincil_yaz": 0
+    },
+    "yeniden_uretilen_sha256": "4f197d9556e0830418ce0274131c43088f96aa1124c104b293e95a6dbe3c2378",
+    "bayt_esit": true,
+    "anahtarlar": {
+      "aciklama": {
+        "durum": "esit"
+      },
+      "alt_grup_full": {
+        "durum": "esit"
+      },
+      "ana": {
+        "durum": "esit"
+      },
+      "cpu_yeniden_degerlendirme_full": {
+        "durum": "esit"
+      },
+      "delta": {
+        "durum": "esit"
+      },
+      "delta_yuvarlanmamis_ornek_ortalamasi": {
+        "durum": "esit"
+      },
+      "kopru_dogrulama": {
+        "durum": "esit"
+      },
+      "kullanici_esli_full": {
+        "durum": "esit"
+      },
+      "olusturma": {
+        "durum": "esit"
+      },
+      "ornek_ortalamasi_yuvarlanmamis": {
+        "durum": "esit"
+      },
+      "sure_onucus_sirali": {
+        "durum": "esit"
+      },
+      "tam_asama_denetim": {
+        "durum": "esit"
+      },
+      "uni100": {
+        "durum": "esit"
+      }
+    },
+    "dogrula_kopyasi": "sonuclar/faz15-betik/h03_ikincil/dogrula/: 6 A100 checkpoint'inin CPU full yeniden değerlendirmesi ve K3 köprü doğrulaması (ithal_uni100_s42). Damgasız scratch çıktıları kalıcı olsun diye kopyalandı (metrics.json, preds_valid.csv, h03u_tani.json)."
+  }
+}

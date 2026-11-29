@@ -1,0 +1,192 @@
+{
+  "zaman_utc": "2026-10-13T09:24:01+00:00",
+  "seed": 1234,
+  "protokol": "full",
+  "mod": "full",
+  "eval_args": {
+    "split": {
+      "RS": [
+        0.8,
+        0.1,
+        0.1
+      ]
+    },
+    "order": "TO",
+    "group_by": null,
+    "mode": {
+      "valid": "full",
+      "test": "full"
+    }
+  },
+  "maske_tanimi": null,
+  "orneklenmis_not": null,
+  "checkpoint": {
+    "yol": "ckpt/H02_P2_tam_s1234/SASRec-best.pth",
+    "sha256": "a286ae510211c2b348ddc62cfd43e88850e4a7859f08e3ff64345e4e0e922091",
+    "cfg_kaynagi": "ckpt/H02_P2_tam_s1234/SASRec-last.pth",
+    "cfg_sha256": "524c5466fc880f7849daa7e84b9631a3801dbe95a94418240c1a5283bdf2c741",
+    "muhur": "sonuclar/muhurlu/H02_MUHUR.json",
+    "en_iyi_epoch": 88,
+    "best_valid_score_ckpt": 0.1465
+  },
+  "config_farki_yol_cihaz_haric": {},
+  "kimlik_kapisi": {
+    "kaynak": "runs/H02_P2_tam_s1234/metrics.json + valid_per_sample.csv",
+    "uygulandi": true,
+    "metrik_4ondalik": {
+      "ndcg@10": [
+        0.1465,
+        0.1465
+      ],
+      "hit@10": [
+        0.277,
+        0.277
+      ],
+      "mrr@10": [
+        0.1069,
+        0.1069
+      ],
+      "recall@10": [
+        0.277,
+        0.277
+      ],
+      "precision@10": [
+        0.0277,
+        0.0277
+      ]
+    },
+    "kullanici_ort_6ondalik": [
+      0.12662,
+      0.12662
+    ],
+    "n_ornek": [
+      99416,
+      99416,
+      99416
+    ],
+    "anahtar_kumesi_esit": true,
+    "sira_farki_ornek": 2,
+    "esit_skor_farki_ornek": 3,
+    "sira_farki_ilk": [
+      [
+        "604",
+        "1680",
+        [
+          817,
+          0
+        ],
+        [
+          816,
+          1
+        ]
+      ],
+      [
+        "1470",
+        "27",
+        [
+          492,
+          0
+        ],
+        [
+          493,
+          0
+        ]
+      ]
+    ],
+    "en_iyi_epoch_ckpt": 88,
+    "en_iyi_epoch_metrics": 88,
+    "best_valid_score_ckpt": 0.1465,
+    "tolerans": {
+      "tanim": "metrikler (NDCG/HR/MRR/recall/precision@10) 4 ondalıkta ve kullanıcı-ort NDCG@10 6 ondalıkta aynı; valid_per_sample.csv'den farklı örneklerde |Δsıra| ≤ 1, top-10 sınırını geçen 0, örnek NDCG@10 farkı toplamı 0; örnek anahtar kümesi ve sayısı aynı; checkpoint en iyi epoch = metrics.json en_iyi_epoch",
+      "gerekce": "Colab GPU ↔ yerel CPU float32 farkı: ilk kapıda 5/4/9 örnek, hepsi göreli skor farkı ≤1e-6 eşik-yakını öğelerde, |Δsıra|=1; karşıt last.pth %88 örnekte farklı (kapi/kapi_tani_s*.json)",
+      "onay": "kullanıcı onayı, 2026-10-13 (koordinatör iletisi)",
+      "onceki_olcut": "örnek düzeyinde birebir (sıra + eşit skor sayısı); 2026-10-13 00:41–00:42 üç seed'de GEÇMEDİ, test çağrılmadı"
+    },
+    "tolerans_olcum": {
+      "farkli_ornek": 4,
+      "max_abs_delta_sira": 1,
+      "top10_siniri_gecen": 0,
+      "ornek_ndcg_farki_toplam": 0.0
+    },
+    "gecti": true
+  },
+  "recbole_valid": {
+    "recall@10": 0.277,
+    "mrr@10": 0.1069,
+    "ndcg@10": 0.1465,
+    "hit@10": 0.277,
+    "precision@10": 0.0277
+  },
+  "recbole_test": {
+    "recall@10": 0.1742,
+    "mrr@10": 0.0652,
+    "ndcg@10": 0.0906,
+    "hit@10": 0.1742,
+    "precision@10": 0.0174
+  },
+  "ornek_bazli": {
+    "valid": {
+      "n_ornek": 99416,
+      "n_kullanici": 1135,
+      "ndcg@10": 0.14647879679799244,
+      "ndcg@10_kullanici_ort": 0.12661973905173368,
+      "hit@10": 0.27695743139937234,
+      "hit@10_kullanici_ort": 0.23787920782252725,
+      "mrr@10": 0.10689483727827657,
+      "mrr@10_kullanici_ort": 0.0928450262147677,
+      "maskeli": {
+        "n_ornek": 99416,
+        "n_kullanici": 1135,
+        "ndcg@10": 0.1897362090648599,
+        "ndcg@10_kullanici_ort": 0.15970186038796352,
+        "hit@10": 0.33608272310292103,
+        "hit@10_kullanici_ort": 0.2812469279535462,
+        "mrr@10": 0.14497205745043115,
+        "mrr@10_kullanici_ort": 0.12251769345685219
+      },
+      "max_abs_fark_recbole": 4.256860062767931e-05
+    },
+    "test": {
+      "n_ornek": 99416,
+      "n_kullanici": 1206,
+      "ndcg@10": 0.09055216449556268,
+      "ndcg@10_kullanici_ort": 0.08204729965485473,
+      "hit@10": 0.17420737104691397,
+      "hit@10_kullanici_ort": 0.15904556077590193,
+      "mrr@10": 0.06523655688905748,
+      "mrr@10_kullanici_ort": 0.05876686806108433,
+      "maskeli": {
+        "n_ornek": 99416,
+        "n_kullanici": 1206,
+        "ndcg@10": 0.12809247978476254,
+        "ndcg@10_kullanici_ort": 0.11370671062413393,
+        "hit@10": 0.22822282127625332,
+        "hit@10_kullanici_ort": 0.20384107199698318,
+        "mrr@10": 0.09755427250699641,
+        "mrr@10_kullanici_ort": 0.08626586206186315
+      },
+      "max_abs_fark_recbole": 4.783550443732132e-05
+    }
+  },
+  "negatif_sha256": null,
+  "veri": {
+    "user_num": 6041,
+    "item_num": 3707,
+    "veri_hazirlama_sn": 6.4
+  },
+  "ortam": {
+    "python": "3.9.6",
+    "torch": "2.8.0",
+    "recbole": "1.2.1",
+    "numpy": "1.26.4",
+    "platform": "macOS-26.6.2-arm64-arm-64bit",
+    "PYTHONHASHSEED": "1234",
+    "deterministic": true,
+    "torch_threads": 5
+  },
+  "sure": {
+    "toplam_sn": 31.9,
+    "valid_sn": 11.26,
+    "test_sn": 11.25
+  }
+}

@@ -1,0 +1,33 @@
+%% OTOMATİK ÜRETİLDİ — evidence/scripts/build_tables.py; elle düzenleme yapmayın.
+%% Kanıt id'leri: G4R-011, G4R-012, G4R-013, H02-013, H02-014, H02-015, H02-016, HKM-195, KAY-010, KAY-011, KAY-012, KAY-014, KAY-015, KAY-016, KAY-020, KAY-021, KAY-022, KAY-023, KAY-024, KAY-025, KAY-026, KAY-027, KAY-028, KAY-030, KAY-031, KAY-032, KAY-033, KAY-036, KAY-037, KAY-038, KAY-041, KAY-044, KAY-045, KAY-046, KAY-047, KAY-048, KAY-049, KAY-050, KAY-051
+\begin{table}[!htbp]
+\centering\small
+\caption{Deney kaydı: koşum grupları, rc$=$0 koşum sayısı, donanım, süre ve devam sayıları. H02 $+$ H03 GPU: $\approx$12.6 sa / 30 sa bütçe; H04: $\approx$0.94 sa.}\label{tab:deney-kaydi}
+\begin{tabularx}{\textwidth}{@{}>{\raggedright\arraybackslash}X c c c c@{}}
+\toprule
+Koşum grubu & Koşum & Donanım & Süre & Devam \\
+\midrule
+\multicolumn{5}{@{}l}{\textit{Damgalı koşumlar (kosum.py)}} \\
+İçe aktarım + replikasyon & 3 & CPU & 31 sn & -- \\
+H01 değerlendirme modu (aşama 1--3) & 21 & CPU & 949 sn & -- \\
+H02 tam eğitim (P2) & 3 & T4 / T4$\to$A100-40GB & $\approx$6.54 sa (bütçe) & 1, 1, 3 \\
+H03 tam eğitim (L50 + L200, eşzamanlı) & 6 & A100-80GB & $\approx$6.1 sa (duvar) & 1--3 \\
+Duman / ön-uçuş & 10 & CPU / T4 / A100 & 2,749 sn & -- \\
+H03 ikincil uni100 + pop100 & 12 & CPU & 3,021 sn & -- \\
+Test, ilk açılış & 36 & CPU & 5,408 sn & -- \\
+Test, ikinci açılış (yalnız P2) & 12 & CPU & 34 / 1,490 sn/koşum$^{a}$ & -- \\
+Dizi uzunluğu teşhisi$^{\mathrm{TS}}$ (doğrulama) & 3 & CPU & 68 sn & -- \\
+Hakem ek kontrolleri$^{\mathrm{TS}}$ (i)--(iii), (v) & 12 & CPU & 1,898 sn & -- \\
+Sınırlılık kontrolleri$^{\mathrm{TS}}$ (çekiliş varyansı, alt grup, float32) & 9 & CPU & 476 sn & -- \\
+İkinci model (GRU4Rec; SASRec ref.)$^{c}$: duman, ön-uçuş, tam & 8 & CPU / A100-40GB & $\approx$0.94 sa (A100) & 0 \\
+İkinci model, betimsel merdiven$^{c}$ (doğrulama) & 3 & CPU & 221 sn & -- \\
+\cmidrule{1-2}
+Toplam damgalı$^{b}$ & 138 & & & \\
+\midrule
+\multicolumn{5}{@{}l}{\textit{Damgasız, sayıma dahil değil}} \\
+Ebeveyn eğitimi (önceki çalışma; içe aktarıldı) & 3 & T4 & $\approx$5--5.5 sa (tahmin) & -- \\
+Aynı-saniye analizi, ek kontrol (iv)$^{\mathrm{TS}}$ ($20$ girdi sha256'sıyla) & 1 & CPU & -- & -- \\
+\botrule
+\end{tabularx}
+\footnotetext{$^{a}$Koşum başına medyan: full ve maskeli / pop100 ve uni100. Bir koşum (uni100, seed 2020) bilgisayar uykusu nedeniyle 27,741.7 sn sürdü; bu açılışın toplam süresi hesaplama maliyeti olarak raporlanmaz. $^{b}$İlk test açılışı sonuna kadar 91, hakem ek kontrollerinden önce 106, sınırlılık kontrolleri ve ikinci modelden önce 118; tamamı rc$=$0. $^{c}$Replikasyon kapısı KIRMIZI; yalnız betimsel, test açılmadı (Ek~\ref{sec:ek-gru4rec}). Ön-kayıt durumu: işaretsiz satırlar ön-kayıtlı; $^{\mathrm{K}}$ keşifsel (ön-kayıtsız ölçüm); $^{\mathrm{PH}}$ post-hoc (ön-kayıtsız, sonuçlar görüldükten sonra eklenen protokol ya da ayrıştırma); $^{\mathrm{TS}}$ test kümesi açıldıktan sonra eklendi.}
+\end{table}

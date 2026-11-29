@@ -1,0 +1,46 @@
+{
+  "_kaynak": {
+    "tur": "TURETILMIS (bayt-bayt kopya değil)",
+    "neden": "Drive zip'inde seed_1234/results.json yok (yalnız seed_42 için var).",
+    "alanlar": {
+      "result.best_valid_result, result.test_result": "onceki_sonuclar.json → seedler.1234.valid/.test (önceki çalışmanın Colab T4 çıktısı; birincil kanıt colab_pdf_seed_tablosu.txt)",
+      "sampled_valid, sampled_test": "onceki_sampled100_3seed.json → seedler.1234 (Mac CPU yeniden değerlendirmesi, 2026-10-06)",
+      "result.best_valid_score": "= best_valid_result.ndcg@10 (valid_metric NDCG@10)"
+    },
+    "eksik": "valid hit@10 kaynakta yok → yazılmadı (türetilmedi).",
+    "kaynak_sha256": {
+      "onceki_sonuclar.json": "2f3bd1b83f1e27ad6492c1c2427809a2618ac6d342437fb6492c3c31ea058ea8",
+      "onceki_sampled100_3seed.json": "a1e2cad0b120832feb40fc9cf8546febbe577886992c4cd2babc20eb38fb1096"
+    }
+  },
+  "result": {
+    "best_valid_score": 0.144,
+    "valid_score_bigger": true,
+    "best_valid_result": {
+      "ndcg@10": 0.144,
+      "recall@10": 0.272,
+      "mrr@10": 0.1052,
+      "precision@10": 0.0272
+    },
+    "test_result": {
+      "ndcg@10": 0.1368,
+      "recall@10": 0.254,
+      "mrr@10": 0.1011,
+      "precision@10": 0.0254
+    }
+  },
+  "sampled_valid": {
+    "recall@10": 0.8197,
+    "mrr@10": 0.5445,
+    "ndcg@10": 0.6111,
+    "hit@10": 0.8197,
+    "precision@10": 0.082
+  },
+  "sampled_test": {
+    "recall@10": 0.7853,
+    "mrr@10": 0.5137,
+    "ndcg@10": 0.5791,
+    "hit@10": 0.7853,
+    "precision@10": 0.0785
+  }
+}

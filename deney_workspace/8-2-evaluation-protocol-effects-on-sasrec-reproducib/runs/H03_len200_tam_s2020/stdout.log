@@ -1,0 +1,62 @@
+# 2026-10-12T12:54:07 $ /usr/bin/python3 '/content/drive/MyDrive/Colab Notebooks/yzl516_h03/ws/scripts/h03_egit.py' --ws '/content/drive/MyDrive/Colab Notebooks/yzl516_h03/ws' --L 200 --seed 2020 --epochs 300 --ckpt-dir '/content/drive/MyDrive/Colab Notebooks/yzl516_h03/ws/ckpt/H03_len200_tam_s2020' --out-dir '/content/drive/MyDrive/Colab Notebooks/yzl516_h03/ws/runs/H03_len200_tam_s2020' --gpu-zorunlu --paralel 3
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1791809651.166130   44075 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+I0000 00:00:1791809651.236344   44075 cpu_feature_guard.cc:227] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.
+To enable the following instructions: AVX2 AVX512F AVX512_VNNI FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags.
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1791809653.863691   44075 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+I0000 00:00:1791809653.864552   44075 cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+command line args [--ws /content/drive/MyDrive/Colab Notebooks/yzl516_h03/ws --L 200 --seed 2020 --epochs 300 --ckpt-dir /content/drive/MyDrive/Colab Notebooks/yzl516_h03/ws/ckpt/H03_len200_tam_s2020 --out-dir /content/drive/MyDrive/Colab Notebooks/yzl516_h03/ws/runs/H03_len200_tam_s2020 --gpu-zorunlu --paralel 3] will not be used in RecBole
+/usr/local/lib/python3.13/dist-packages/recbole/data/dataset/dataset.py:648: FutureWarning: A value is trying to be set on a copy of a DataFrame or Series through chained assignment using an inplace method.
+The behavior will change in pandas 3.0. This inplace method will never work because the intermediate object on which we are setting values always behaves as a copy.
+
+For example, when doing 'df[col].method(value, inplace=True)', try using 'df.method({col: value}, inplace=True)' or df[col] = df[col].method(value) instead, to perform the operation inplace on the original object.
+
+
+  feat[field].fillna(value=0, inplace=True)
+/usr/local/lib/python3.13/dist-packages/recbole/data/dataset/dataset.py:650: FutureWarning: A value is trying to be set on a copy of a DataFrame or Series through chained assignment using an inplace method.
+The behavior will change in pandas 3.0. This inplace method will never work because the intermediate object on which we are setting values always behaves as a copy.
+
+For example, when doing 'df[col].method(value, inplace=True)', try using 'df.method({col: value}, inplace=True)' or df[col] = df[col].method(value) instead, to perform the operation inplace on the original object.
+
+
+  feat[field].fillna(value=feat[field].mean(), inplace=True)
+12 Oct 12:54    INFO  [Training]: train_batch_size = [2048] train_neg_sample_args: [{'distribution': 'none', 'sample_num': 'none', 'alpha': 'none', 'dynamic': False, 'candidate_num': 0}]
+12 Oct 12:54    INFO  [Evaluation]: eval_batch_size = [4096] eval_args: [{'split': {'LS': 'valid_and_test'}, 'order': 'TO', 'group_by': 'user', 'mode': {'valid': 'full', 'test': 'full'}}]
+[h03] L=200 | train/valid/test hedef: 982089/6040/6040 | sızıntı {'valid': 0.0, 'test': 0.0} | NVIDIA A100-SXM4-80GB | paralel 3
+[h03] devam: /content/drive/MyDrive/Colab Notebooks/yzl516_h03/ws/ckpt/H03_len200_tam_s2020/SASRec-last.pth epoch 53 (sürüyor) | cihazlar ['NVIDIA A100-SXM4-80GB']
+/usr/local/lib/python3.13/dist-packages/recbole/trainer/trainer.py:235: FutureWarning: `torch.cuda.amp.GradScaler(args...)` is deprecated. Please use `torch.amp.GradScaler('cuda', args...)` instead.
+  scaler = amp.GradScaler(enabled=self.enable_scaler)
+12 Oct 12:58    INFO  epoch 53 training [time: 208.43s, train loss: 2686.8975]
+12 Oct 12:58    INFO  epoch 53 evaluating [time: 0.32s, valid_score: 0.137400]
+12 Oct 12:58    INFO  valid result: 
+recall@10 : 0.2647    mrr@10 : 0.0988    ndcg@10 : 0.1374    hit@10 : 0.2647    precision@10 : 0.0265
+[h03] epoch {"epoch": 53, "egitim_sn": 208.43, "kayip": 2686.8975, "paralel": 3, "valid_sn": 0.32, "valid_ndcg@10": 0.1374}
+12 Oct 13:01    INFO  epoch 54 training [time: 208.00s, train loss: 2686.2363]
+12 Oct 13:01    INFO  epoch 54 evaluating [time: 0.31s, valid_score: 0.137600]
+12 Oct 13:01    INFO  valid result: 
+recall@10 : 0.2651    mrr@10 : 0.0988    ndcg@10 : 0.1376    hit@10 : 0.2651    precision@10 : 0.0265
+[h03] epoch {"epoch": 54, "egitim_sn": 208.0, "kayip": 2686.2363, "paralel": 3, "valid_sn": 0.31, "valid_ndcg@10": 0.1376}
+12 Oct 13:05    INFO  epoch 55 training [time: 207.87s, train loss: 2685.3174]
+12 Oct 13:05    INFO  epoch 55 evaluating [time: 0.32s, valid_score: 0.136500]
+12 Oct 13:05    INFO  valid result: 
+recall@10 : 0.2627    mrr@10 : 0.0981    ndcg@10 : 0.1365    hit@10 : 0.2627    precision@10 : 0.0263
+[h03] epoch {"epoch": 55, "egitim_sn": 207.87, "kayip": 2685.3174, "paralel": 3, "valid_sn": 0.32, "valid_ndcg@10": 0.1365}
+12 Oct 13:08    INFO  epoch 56 training [time: 207.88s, train loss: 2684.7881]
+12 Oct 13:08    INFO  epoch 56 evaluating [time: 0.32s, valid_score: 0.137400]
+12 Oct 13:08    INFO  valid result: 
+recall@10 : 0.2632    mrr@10 : 0.0992    ndcg@10 : 0.1374    hit@10 : 0.2632    precision@10 : 0.0263
+[h03] epoch {"epoch": 56, "egitim_sn": 207.88, "kayip": 2684.7881, "paralel": 3, "valid_sn": 0.32, "valid_ndcg@10": 0.1374}
+12 Oct 13:12    INFO  epoch 57 training [time: 207.87s, train loss: 2684.9033]
+12 Oct 13:12    INFO  epoch 57 evaluating [time: 0.31s, valid_score: 0.135400]
+12 Oct 13:12    INFO  valid result: 
+recall@10 : 0.2599    mrr@10 : 0.0975    ndcg@10 : 0.1354    hit@10 : 0.2599    precision@10 : 0.026
+[h03] epoch {"epoch": 57, "egitim_sn": 207.87, "kayip": 2684.9033, "paralel": 3, "valid_sn": 0.31, "valid_ndcg@10": 0.1354}
+12 Oct 13:15    INFO  epoch 58 training [time: 207.93s, train loss: 2684.9043]
+12 Oct 13:15    INFO  epoch 58 evaluating [time: 0.32s, valid_score: 0.135600]
+12 Oct 13:15    INFO  valid result: 
+recall@10 : 0.2618    mrr@10 : 0.0973    ndcg@10 : 0.1356    hit@10 : 0.2618    precision@10 : 0.0262
+[h03] epoch {"epoch": 58, "egitim_sn": 207.93, "kayip": 2684.9043, "paralel": 3, "valid_sn": 0.32, "valid_ndcg@10": 0.1356}
+12 Oct 13:15    INFO  Finished training, best eval result in epoch 47
+12 Oct 13:15    INFO  Loading model structure and parameters from /content/drive/MyDrive/Colab Notebooks/yzl516_h03/ws/ckpt/H03_len200_tam_s2020/SASRec-best.pth
+[h03] metrics {"val_recall@10": 0.2647, "val_mrr@10": 0.0994, "val_ndcg@10": 0.1379, "val_hit@10": 0.2647, "val_precision@10": 0.0265, "val_ornek_sayisi": 6040, "ornek_ndcg_resmi_farki": -2.3e-05, "alt_grup": {"val_ndcg@10_gecmis_51_200": 0.137025, "val_ndcg@10_gecmis_gt200": 0.093368, "val_ndcg@10_gecmis_le50": 0.176135, "n_gecmis_51_200": 2605, "n_gecmis_gt200": 1561, "n_gecmis_le50": 1874}, "uzunluk_tutarsiz": 0, "MAX_ITEM_LIST_LENGTH": 200, "en_iyi_epoch": 47, "toplam_epoch": 59, "epoch_sure_sn": 326.65, "epoch_egitim_sn": 326.16, "egitim_sure_sn": 19272.3, "tepe_bellek_mb": 9507, "cihaz": "NVIDIA A100-SXM4-80GB", "paralel_kosum": 6, "tf32": false, "amp": false, "param_sayisi": 350144, "devam_sayisi": 3, "sizinti_valid": 0.0, "sizinti_test": 0.0}

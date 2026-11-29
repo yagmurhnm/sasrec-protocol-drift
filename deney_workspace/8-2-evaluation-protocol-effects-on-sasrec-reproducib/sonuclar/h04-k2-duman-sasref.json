@@ -1,0 +1,38 @@
+{
+ "run": "H04ref_SASRec_duman_s2020",
+ "model": "SASRec",
+ "asama": 1,
+ "referans": {
+  "run": "runs/baseline_L50_tam_s42",
+  "ckpt": "ckpt/baseline_L50_tam_s42/SASRec-best.pth",
+  "ckpt_sha256": "c7b936e4ef3041ef4c54a06033860d6016090e20732c736e5a1c8a15b0e3419e"
+ },
+ "haric_anahtarlar": [
+  "checkpoint_dir",
+  "data_path",
+  "device",
+  "epochs",
+  "gpu_id",
+  "local_rank",
+  "seed",
+  "show_progress",
+  "single_spec"
+ ],
+ "config_dict_farki": {},
+ "config_dict_asama_farki": {
+  "epochs": {
+   "baseline_L50": 300,
+   "H04": 1
+  }
+ },
+ "final_config_farki": {},
+ "final_fark_yalniz_GRU4Rec_yaml": [],
+ "final_fark_yalniz_SASRec_yaml": [],
+ "izin_disi_fark": [],
+ "gru4rec_anahtarlari": null,
+ "gru4rec_anahtarlari_ok": true,
+ "param_sayisi": 340544,
+ "param_beklenen": 340544,
+ "param_ok": true,
+ "karar": "GEÇTİ"
+}

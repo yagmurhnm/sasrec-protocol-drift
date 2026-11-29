@@ -1,0 +1,28 @@
+{
+  "run_id": "HAKEM_R9_s2020",
+  "varyant": "HAKEM_R9",
+  "seed": "2020",
+  "etiket": "Hakem R9 (hakem sonrası, test sonrası ek kontrol): ebeveyn full VALID skorlarından uni100/pop100 analitik beklenti vs H01 gözlenen; eğitim yok, test yok, yerel CPU",
+  "ebeveyn": "baseline_ithal_s2020",
+  "hipotez": "HAKEM",
+  "kuyruk": "hakem-r9",
+  "asama": 3,
+  "kural": null,
+  "komut": [
+    "/Users/yagmurbetultugcu/Desktop/ostimtech/YZL516-YapayZeka/.venv/bin/python",
+    "varyantlar/HAKEM_R9/r9_analitik.py",
+    "seed",
+    "--seed",
+    "2020",
+    "--out",
+    "/Users/yagmurbetultugcu/Desktop/ostimtech/YZL516-YapayZeka/yzmakaleuretimskill/deney_workspace/8-2-evaluation-protocol-effects-on-sasrec-reproducib/runs/HAKEM_R9_s2020/metrics.json"
+  ],
+  "cwd": "/Users/yagmurbetultugcu/Desktop/ostimtech/YZL516-YapayZeka/yzmakaleuretimskill/deney_workspace/8-2-evaluation-protocol-effects-on-sasrec-reproducib",
+  "baslangic": "2026-10-14T00:23:32",
+  "makine": "Yagmur-MacBook-Pro.local",
+  "kaynak_turu": "yeniden_degerlendirme",
+  "zorunlu_anahtar": [],
+  "python": "/Users/yagmurbetultugcu/Desktop/ostimtech/YZL516-YapayZeka/.venv/bin/python",
+  "platform": "macOS-26.6.2-arm64-arm-64bit",
+  "sarmalayici": "WS/scripts/kosum.py"
+}

@@ -1,0 +1,257 @@
+{
+  "zaman_utc": "2026-10-14T08:05:52+00:00",
+  "kontrol": "R12",
+  "etiket": "hakem sonrası, test sonrası ek kontrol (R12); yalnız valid",
+  "onkayit": {
+    "dosya": "varyantlar/HAKEM_R12/BEKLENTI.md",
+    "sha256": "6b5922abca7e0aa9a2ae8de6c05e6e2cee884949fbe1721ccb87108d704984d3"
+  },
+  "eksik_seed": [],
+  "kosum": {
+    "42": {
+      "kimlik": {
+        "full_sira": {
+          "n_karsilastirilan": 6040,
+          "sira_farkli": 0,
+          "max_abs": 0,
+          "ndcg_degisen": 0,
+          "ornek": [],
+          "gecti": true
+        },
+        "full_ndcg_4hane": true,
+        "full_hit_4hane": true,
+        "maskeli_sira": {
+          "n_karsilastirilan": 6040,
+          "sira_farkli": 0,
+          "max_abs": 0,
+          "ndcg_degisen": 0,
+          "ornek": [],
+          "gecti": true
+        },
+        "hedef_gecmiste": 0,
+        "gecti": true
+      },
+      "duman": 0,
+      "ortam": {
+        "python": "3.9.6",
+        "torch": "2.8.0",
+        "numpy": "1.26.4",
+        "recbole": "1.2.1",
+        "platform": "macOS-26.6.2-arm64-arm-64bit",
+        "PYTHONHASHSEED": "0",
+        "deterministic": true,
+        "cuda": false
+      },
+      "muhur": {
+        "rakip/checkpoints/seed_42/SASRec-best.pth": {
+          "sha256": "0e51d004e9a56ba255874613a6b59a4ba69875706a0d9ba3368d7bd3116cfae0",
+          "muhur": "0e51d004e9a56ba255874613a6b59a4ba69875706a0d9ba3368d7bd3116cfae0",
+          "esit": true
+        },
+        "rakip/checkpoints/seed_42/SASRec-last.pth": {
+          "sha256": "6588ed3b016992bd5fbbdf4fce9df5094f6aa956f1abd2f6a0c5ebbfea0412c5",
+          "muhur": "6588ed3b016992bd5fbbdf4fce9df5094f6aa956f1abd2f6a0c5ebbfea0412c5",
+          "esit": true
+        }
+      }
+    },
+    "1234": {
+      "kimlik": {
+        "full_sira": {
+          "n_karsilastirilan": 6040,
+          "sira_farkli": 0,
+          "max_abs": 0,
+          "ndcg_degisen": 0,
+          "ornek": [],
+          "gecti": true
+        },
+        "full_ndcg_4hane": true,
+        "full_hit_4hane": true,
+        "maskeli_sira": {
+          "n_karsilastirilan": 6040,
+          "sira_farkli": 0,
+          "max_abs": 0,
+          "ndcg_degisen": 0,
+          "ornek": [],
+          "gecti": true
+        },
+        "hedef_gecmiste": 0,
+        "gecti": true
+      },
+      "duman": 0,
+      "ortam": {
+        "python": "3.9.6",
+        "torch": "2.8.0",
+        "numpy": "1.26.4",
+        "recbole": "1.2.1",
+        "platform": "macOS-26.6.2-arm64-arm-64bit",
+        "PYTHONHASHSEED": "0",
+        "deterministic": true,
+        "cuda": false
+      },
+      "muhur": {
+        "rakip/checkpoints/seed_1234/SASRec-best.pth": {
+          "sha256": "2a973105d36641d54374d78542559abd5d5bf2f8438c06bf10bd029d090f5e82",
+          "muhur": "2a973105d36641d54374d78542559abd5d5bf2f8438c06bf10bd029d090f5e82",
+          "esit": true
+        },
+        "rakip/checkpoints/seed_1234/SASRec-last.pth": {
+          "sha256": "43a9c73511ec020d0c41e1bc9bc47ca45dcaf40d444f1ef57b517bbe92af26f3",
+          "muhur": "43a9c73511ec020d0c41e1bc9bc47ca45dcaf40d444f1ef57b517bbe92af26f3",
+          "esit": true
+        }
+      }
+    },
+    "2020": {
+      "kimlik": {
+        "full_sira": {
+          "n_karsilastirilan": 6040,
+          "sira_farkli": 0,
+          "max_abs": 0,
+          "ndcg_degisen": 0,
+          "ornek": [],
+          "gecti": true
+        },
+        "full_ndcg_4hane": true,
+        "full_hit_4hane": true,
+        "maskeli_sira": {
+          "n_karsilastirilan": 6040,
+          "sira_farkli": 0,
+          "max_abs": 0,
+          "ndcg_degisen": 0,
+          "ornek": [],
+          "gecti": true
+        },
+        "hedef_gecmiste": 0,
+        "gecti": true
+      },
+      "duman": 0,
+      "ortam": {
+        "python": "3.9.6",
+        "torch": "2.8.0",
+        "numpy": "1.26.4",
+        "recbole": "1.2.1",
+        "platform": "macOS-26.6.2-arm64-arm-64bit",
+        "PYTHONHASHSEED": "0",
+        "deterministic": true,
+        "cuda": false
+      },
+      "muhur": {
+        "rakip/checkpoints/seed_2020/SASRec-best.pth": {
+          "sha256": "63c054fc5bd735f42b53f9261604d5ba96718cbc5f2951fa5d1c3fa737cb9809",
+          "muhur": "63c054fc5bd735f42b53f9261604d5ba96718cbc5f2951fa5d1c3fa737cb9809",
+          "esit": true
+        },
+        "rakip/checkpoints/seed_2020/SASRec-last.pth": {
+          "sha256": "075a56ffaf0a9d248510bcd4a70af5525a8c1f23cde584281613c1765c1b7872",
+          "muhur": "075a56ffaf0a9d248510bcd4a70af5525a8c1f23cde584281613c1765c1b7872",
+          "esit": true
+        }
+      }
+    }
+  },
+  "duman": false,
+  "seedler": [
+    42,
+    1234,
+    2020
+  ],
+  "seed": {
+    "42": {
+      "kang_ndcg@10_ort5": 0.6394872308808166,
+      "kang_ndcg@10_sd5": 0.0017807855823962456,
+      "kang_hit@10_ort5": 0.8308609271523177,
+      "kang_ndcg@10_kotumser_ort5": 0.6338069023739751,
+      "kang_ana": 0.6389843311835702,
+      "analitik": {
+        "E_ndcg@10": 0.6397828748364559,
+        "E_hit@10": 0.8310909837770599,
+        "se_tek_cekilis": 0.0018572242809605155,
+        "z_5cekilis_ort": -0.35595053797407583
+      },
+      "merdiven": {
+        "full": 0.14194887711693221,
+        "maskeli_full": 0.18925583619992262,
+        "pop100": 0.4799,
+        "uni100": 0.6088,
+        "kang_uni100_gecmis_dislanmis": 0.6394872308808166
+      },
+      "kang_gt_uni100": true,
+      "bagli_kullanici_ort": 172.6,
+      "hedef_kopyali_kullanici_ort": 172.6,
+      "tekrar_oran_ort": 0.013962913907284769
+    },
+    "1234": {
+      "kang_ndcg@10_ort5": 0.6410574385760659,
+      "kang_ndcg@10_sd5": 0.0011792875065480548,
+      "kang_hit@10_ort5": 0.833841059602649,
+      "kang_ndcg@10_kotumser_ort5": 0.6354181848297593,
+      "kang_ana": 0.6406287143868208,
+      "analitik": {
+        "E_ndcg@10": 0.6417690570007348,
+        "E_hit@10": 0.8339290445594792,
+        "se_tek_cekilis": 0.0018645273120727857,
+        "z_5cekilis_ort": -0.853421219039208
+      },
+      "merdiven": {
+        "full": 0.1439521201818353,
+        "maskeli_full": 0.18852810261910538,
+        "pop100": 0.4837,
+        "uni100": 0.6111,
+        "kang_uni100_gecmis_dislanmis": 0.6410574385760659
+      },
+      "kang_gt_uni100": true,
+      "bagli_kullanici_ort": 172.0,
+      "hedef_kopyali_kullanici_ort": 172.0,
+      "tekrar_oran_ort": 0.013990397350993378
+    },
+    "2020": {
+      "kang_ndcg@10_ort5": 0.6402937164727541,
+      "kang_ndcg@10_sd5": 0.0014759314780693762,
+      "kang_hit@10_ort5": 0.8316225165562914,
+      "kang_ndcg@10_kotumser_ort5": 0.6344989221598791,
+      "kang_ana": 0.6383185163146584,
+      "analitik": {
+        "E_ndcg@10": 0.6398834074537659,
+        "E_hit@10": 0.8315684164942175,
+        "se_tek_cekilis": 0.0018614013228463303,
+        "z_5cekilis_ort": 0.4928968551692626
+      },
+      "merdiven": {
+        "full": 0.14199840697676835,
+        "maskeli_full": 0.18876543905620338,
+        "pop100": 0.4859,
+        "uni100": 0.6117,
+        "kang_uni100_gecmis_dislanmis": 0.6402937164727541
+      },
+      "kang_gt_uni100": true,
+      "bagli_kullanici_ort": 178.6,
+      "hedef_kopyali_kullanici_ort": 178.6,
+      "tekrar_oran_ort": 0.014015562913907284
+    }
+  },
+  "kang_ndcg@10_ort": 0.6402794619765455,
+  "kang_ndcg@10_sd_model": 0.000785200894390502,
+  "kang_hit@10_ort": 0.8321081677704193,
+  "okuma": "K1 basamak tutarlı (Kang > RecBole uni100, her seed)",
+  "analitik_denetim": {
+    "z": [
+      -0.35595053797407583,
+      -0.853421219039208,
+      0.4928968551692626
+    ],
+    "hepsi_le3": true
+  },
+  "a_priori_aralik": {
+    "ndcg": [
+      0.62,
+      0.72
+    ],
+    "hr": [
+      0.82,
+      0.92
+    ],
+    "ndcg_icinde": true,
+    "hr_icinde": true
+  }
+}

@@ -1,0 +1,81 @@
+# Kaynak: SASRec_ml1m_colab.ipynb - Colab.pdf (sha256 3784fda080182ece0be5f20dac125d6cf3a7cb54a51c5787daecaf35ffcca33d), PDF sayfası 10/15
+# PyMuPDF 1.26.5 get_text() çıktısı, değiştirilmeden kesit alındı.
+
+Doğrulama (en iyi epoch):
+recall@10
+mrr@10
+ndcg@10
+hit@10
+precision@10
+seed 42
+0.2715
+0.1027
+0.1419
+0.2715
+0.0272
+seed 1234
+0.2720
+0.1052
+0.1440
+0.2720
+0.0272
+seed 2020
+0.2717
+0.1026
+0.1420
+0.2717
+0.0272
+Test:
+recall@10
+mrr@10
+ndcg@10
+hit@10
+precision@10
+seed 42
+0.2508
+0.0973
+0.1333
+0.2508
+0.0251
+seed 1234
+0.2540
+0.1011
+0.1368
+0.2540
+0.0254
+seed 2020
+0.2485
+0.0976
+0.1329
+0.2485
+0.0249
+Seed'ler üzerinden ortalama ve standart sapma (n=3):
+Doğrulama ort.
+Doğrulama std
+Test ort.
+Test std
+recall@10
+0.2717
+0.0003
+0.2511
+0.0028
+mrr@10
+0.1035
+0.0015
+0.0987
+0.0021
+ndcg@10
+0.1426
+0.0012
+0.1343
+0.0021
+hit@10
+0.2717
+0.0003
+0.2511
+0.0028
+precision@10
+0.0272
+0.0000
+0.0251
+0.0003

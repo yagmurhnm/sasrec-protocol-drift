@@ -1,0 +1,66 @@
+Mon 12 Oct 2026 11:28:02 INFO  [Training]: train_batch_size = [2048] train_neg_sample_args: [{'distribution': 'none', 'sample_num': 'none', 'alpha': 'none', 'dynamic': False, 'candidate_num': 0}]
+Mon 12 Oct 2026 11:28:02 INFO  [Evaluation]: eval_batch_size = [4096] eval_args: [{'split': {'LS': 'valid_and_test'}, 'order': 'TO', 'group_by': 'user', 'mode': {'valid': 'full', 'test': 'full'}}]
+Mon 12 Oct 2026 11:33:30 INFO  epoch 37 training [time: 325.81s, train loss: 2697.8039]
+Mon 12 Oct 2026 11:33:31 INFO  epoch 37 evaluating [time: 0.55s, valid_score: 0.136000]
+Mon 12 Oct 2026 11:33:31 INFO  valid result: 
+recall@10 : 0.2606    mrr@10 : 0.098    ndcg@10 : 0.136    hit@10 : 0.2606    precision@10 : 0.0261
+Mon 12 Oct 2026 11:38:56 INFO  epoch 38 training [time: 325.74s, train loss: 2696.9091]
+Mon 12 Oct 2026 11:38:57 INFO  epoch 38 evaluating [time: 0.50s, valid_score: 0.133500]
+Mon 12 Oct 2026 11:38:57 INFO  valid result: 
+recall@10 : 0.2583    mrr@10 : 0.0956    ndcg@10 : 0.1335    hit@10 : 0.2583    precision@10 : 0.0258
+Mon 12 Oct 2026 11:44:23 INFO  epoch 39 training [time: 325.75s, train loss: 2697.1863]
+Mon 12 Oct 2026 11:44:23 INFO  epoch 39 evaluating [time: 0.45s, valid_score: 0.133800]
+Mon 12 Oct 2026 11:44:23 INFO  valid result: 
+recall@10 : 0.2571    mrr@10 : 0.0962    ndcg@10 : 0.1338    hit@10 : 0.2571    precision@10 : 0.0257
+Mon 12 Oct 2026 11:49:49 INFO  epoch 40 training [time: 325.67s, train loss: 2695.3708]
+Mon 12 Oct 2026 11:49:49 INFO  epoch 40 evaluating [time: 0.47s, valid_score: 0.136200]
+Mon 12 Oct 2026 11:49:49 INFO  valid result: 
+recall@10 : 0.2604    mrr@10 : 0.0983    ndcg@10 : 0.1362    hit@10 : 0.2604    precision@10 : 0.026
+Mon 12 Oct 2026 11:55:15 INFO  epoch 41 training [time: 325.59s, train loss: 2694.3154]
+Mon 12 Oct 2026 11:55:15 INFO  epoch 41 evaluating [time: 0.47s, valid_score: 0.134000]
+Mon 12 Oct 2026 11:55:15 INFO  valid result: 
+recall@10 : 0.2579    mrr@10 : 0.0962    ndcg@10 : 0.134    hit@10 : 0.2579    precision@10 : 0.0258
+Mon 12 Oct 2026 12:00:41 INFO  epoch 42 training [time: 325.47s, train loss: 2694.1619]
+Mon 12 Oct 2026 12:00:41 INFO  epoch 42 evaluating [time: 0.46s, valid_score: 0.135800]
+Mon 12 Oct 2026 12:00:41 INFO  valid result: 
+recall@10 : 0.2631    mrr@10 : 0.0971    ndcg@10 : 0.1358    hit@10 : 0.2631    precision@10 : 0.0263
+Mon 12 Oct 2026 12:06:07 INFO  epoch 43 training [time: 325.70s, train loss: 2692.8596]
+Mon 12 Oct 2026 12:06:08 INFO  epoch 43 evaluating [time: 0.47s, valid_score: 0.136900]
+Mon 12 Oct 2026 12:06:08 INFO  valid result: 
+recall@10 : 0.2636    mrr@10 : 0.0982    ndcg@10 : 0.1369    hit@10 : 0.2636    precision@10 : 0.0264
+Mon 12 Oct 2026 12:11:33 INFO  epoch 44 training [time: 325.34s, train loss: 2692.3979]
+Mon 12 Oct 2026 12:11:34 INFO  epoch 44 evaluating [time: 0.48s, valid_score: 0.135400]
+Mon 12 Oct 2026 12:11:34 INFO  valid result: 
+recall@10 : 0.2629    mrr@10 : 0.0967    ndcg@10 : 0.1354    hit@10 : 0.2629    precision@10 : 0.0263
+Mon 12 Oct 2026 12:16:59 INFO  epoch 45 training [time: 325.79s, train loss: 2690.7883]
+Mon 12 Oct 2026 12:17:00 INFO  epoch 45 evaluating [time: 0.49s, valid_score: 0.135200]
+Mon 12 Oct 2026 12:17:00 INFO  valid result: 
+recall@10 : 0.2599    mrr@10 : 0.0972    ndcg@10 : 0.1352    hit@10 : 0.2599    precision@10 : 0.026
+Mon 12 Oct 2026 12:22:26 INFO  epoch 46 training [time: 325.71s, train loss: 2691.1703]
+Mon 12 Oct 2026 12:22:26 INFO  epoch 46 evaluating [time: 0.47s, valid_score: 0.137600]
+Mon 12 Oct 2026 12:22:26 INFO  valid result: 
+recall@10 : 0.2651    mrr@10 : 0.0988    ndcg@10 : 0.1376    hit@10 : 0.2651    precision@10 : 0.0265
+Mon 12 Oct 2026 12:27:52 INFO  epoch 47 training [time: 325.85s, train loss: 2690.2001]
+Mon 12 Oct 2026 12:27:53 INFO  epoch 47 evaluating [time: 0.47s, valid_score: 0.137900]
+Mon 12 Oct 2026 12:27:53 INFO  valid result: 
+recall@10 : 0.2647    mrr@10 : 0.0994    ndcg@10 : 0.1379    hit@10 : 0.2647    precision@10 : 0.0265
+Mon 12 Oct 2026 12:33:18 INFO  epoch 48 training [time: 325.23s, train loss: 2689.8070]
+Mon 12 Oct 2026 12:33:18 INFO  epoch 48 evaluating [time: 0.48s, valid_score: 0.136400]
+Mon 12 Oct 2026 12:33:18 INFO  valid result: 
+recall@10 : 0.2626    mrr@10 : 0.098    ndcg@10 : 0.1364    hit@10 : 0.2626    precision@10 : 0.0263
+Mon 12 Oct 2026 12:38:35 INFO  epoch 49 training [time: 316.17s, train loss: 2688.7058]
+Mon 12 Oct 2026 12:38:35 INFO  epoch 49 evaluating [time: 0.41s, valid_score: 0.136200]
+Mon 12 Oct 2026 12:38:35 INFO  valid result: 
+recall@10 : 0.2636    mrr@10 : 0.0975    ndcg@10 : 0.1362    hit@10 : 0.2636    precision@10 : 0.0264
+Mon 12 Oct 2026 12:42:03 INFO  epoch 50 training [time: 208.19s, train loss: 2688.0227]
+Mon 12 Oct 2026 12:42:04 INFO  epoch 50 evaluating [time: 0.39s, valid_score: 0.135400]
+Mon 12 Oct 2026 12:42:04 INFO  valid result: 
+recall@10 : 0.2575    mrr@10 : 0.0982    ndcg@10 : 0.1354    hit@10 : 0.2575    precision@10 : 0.0257
+Mon 12 Oct 2026 12:45:32 INFO  epoch 51 training [time: 207.96s, train loss: 2688.3315]
+Mon 12 Oct 2026 12:45:32 INFO  epoch 51 evaluating [time: 0.38s, valid_score: 0.134300]
+Mon 12 Oct 2026 12:45:32 INFO  valid result: 
+recall@10 : 0.2598    mrr@10 : 0.0959    ndcg@10 : 0.1343    hit@10 : 0.2598    precision@10 : 0.026
+Mon 12 Oct 2026 12:49:00 INFO  epoch 52 training [time: 207.94s, train loss: 2687.1042]
+Mon 12 Oct 2026 12:49:00 INFO  epoch 52 evaluating [time: 0.38s, valid_score: 0.136400]
+Mon 12 Oct 2026 12:49:00 INFO  valid result: 
+recall@10 : 0.2639    mrr@10 : 0.0976    ndcg@10 : 0.1364    hit@10 : 0.2639    precision@10 : 0.0264

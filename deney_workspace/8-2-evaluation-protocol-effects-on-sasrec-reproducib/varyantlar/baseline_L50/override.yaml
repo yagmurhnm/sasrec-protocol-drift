@@ -1,0 +1,3 @@
+# H03 donanım-eşli kontrol kolu: baseline ile birebir aynı (L=50), yalnız A100'de yeniden eğitilir.
+MAX_ITEM_LIST_LENGTH: 50
+train_batch_size: 2048

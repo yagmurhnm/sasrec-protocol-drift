@@ -1,0 +1,23 @@
+%% OTOMATİK ÜRETİLDİ — evidence/scripts/build_tables.py; elle düzenleme yapmayın.
+%% Kanıt id'leri: AFK-001, AFK-003, AFK-005, AFK-061, AFK-063, AFK-065, AFK-081, AFK-083, AFK-085, AFK-091, AFK-093, AFK-095, AFK-111, AFK-113, AFK-115, AFK-211, AFK-213, AFK-215, AFK-271, AFK-273, AFK-275, AFK-361, AFK-363, AFK-365, AFK-381, AFK-383, AFK-385, KRL-001, KRL-003, KRL-005, KRL-007, KRL-097, KRL-099, KRL-101, KRL-103, KRL-129, KRL-131, KRL-133, KRL-135, KRL-145, KRL-147, KRL-149, KRL-151, KRL-177, KRL-179, KRL-181, KRL-183, KRL-337, KRL-339, KRL-341, KRL-343, KRL-433, KRL-435, KRL-437, KRL-439, KRL-577, KRL-579, KRL-581, KRL-583, KRL-609, KRL-611, KRL-613, KRL-615, SNR-690, SNR-694, SNR-698
+\begin{table}[!htbp]
+\centering\small
+\caption{Seçili alt gruplarda$^{\mathrm{K}}$ ebeveynin doğrulama NDCG@10 değeri (3 seed ort.); parantezde full'e mutlak fark ve oran. Kova tanımları metinde.}\label{tab:altgrup}
+\begin{tabularx}{\textwidth}{@{}l r c Y Y Y@{}}
+\toprule
+Alt grup & $n$ & full & maskeli full$^{\mathrm{PH}}$ & pop100 & uni100 \\
+\midrule
+Tümü & 6,040 & 0.1426 & 0.1888 ($\Delta$$+$0.046, $\times$1.32) & 0.4832 ($\Delta$$+$0.341, $\times$3.39) & 0.6105 ($\Delta$$+$0.468, $\times$4.28) \\
+\midrule
+Hedef: head & 3,738 & 0.1675 & 0.2144 ($\Delta$$+$0.047, $\times$1.28) & 0.5040 ($\Delta$$+$0.336, $\times$3.01) & 0.6589 ($\Delta$$+$0.491, $\times$3.93) \\
+Hedef: tail & 603 & 0.0674 & 0.1062 ($\Delta$$+$0.039, $\times$1.57) & 0.3857 ($\Delta$$+$0.318, $\times$5.72) & 0.4420 ($\Delta$$+$0.375, $\times$6.55) \\
+Geçmiş $\le$50 & 1,874 & 0.1766 & 0.2248 ($\Delta$$+$0.048, $\times$1.27) & 0.5365 ($\Delta$$+$0.360, $\times$3.04) & 0.6946 ($\Delta$$+$0.518, $\times$3.93) \\
+Geçmiş $>$200 & 1,561 & 0.0964 & 0.1394 ($\Delta$$+$0.043, $\times$1.45) & 0.4000 ($\Delta$$+$0.304, $\times$4.15) & 0.4839 ($\Delta$$+$0.388, $\times$5.02) \\
+float32 bağı yok & 2,324 & 0.0444 & 0.0653 ($\Delta$$+$0.021, $\times$1.47) & 0.2847 ($\Delta$$+$0.240, $\times$6.42) & 0.4131 ($\Delta$$+$0.369, $\times$9.31) \\
+float32 bağı 3--9 & 1,584 & 0.2516 & 0.3233 ($\Delta$$+$0.072, $\times$1.28) & 0.6780 ($\Delta$$+$0.426, $\times$2.69) & 0.7998 ($\Delta$$+$0.548, $\times$3.18) \\
+Boşluk $>$30 gün & 179 & 0.0181 & 0.0299 ($\Delta$$+$0.012, $\times$1.65) & 0.1437 ($\Delta$$+$0.126, $\times$7.95) & 0.2320 ($\Delta$$+$0.214, $\times$12.84) \\
+Valid 2002--03 & 562 & 0.0427 & 0.0680 ($\Delta$$+$0.025, $\times$1.59) & 0.2180 ($\Delta$$+$0.175, $\times$5.10) & 0.3202 ($\Delta$$+$0.278, $\times$7.49) \\
+\botrule
+\end{tabularx}
+\footnotetext{Test kümesinde$^{\mathrm{TS}}$ (sınırlılık kontrolü, keşifsel) ebeveynin şişme sırası (uni100 ve pop100 oranı; hedef kademesi ve geçmiş ekseni) 4/4, tam sıralamadaki zayıflık sırası 2/2 korunur; doğrulamada GA'sı sıfırı dışlayan 23 kol farkı hücresinin 22'si testte aynı işaretlidir. Ön-kayıt durumu: işaretsiz satırlar ön-kayıtlı; $^{\mathrm{K}}$ keşifsel (ön-kayıtsız ölçüm); $^{\mathrm{PH}}$ post-hoc (ön-kayıtsız, sonuçlar görüldükten sonra eklenen protokol ya da ayrıştırma); $^{\mathrm{TS}}$ test kümesi açıldıktan sonra eklendi.}
+\end{table}

@@ -1,0 +1,23 @@
+{
+  "val_ndcg@10": 0.144,
+  "val_hit@10": 0.272,
+  "val_recall@10": 0.272,
+  "val_mrr@10": 0.1052,
+  "val_precision@10": 0.0272,
+  "egitim_sure_sn": null,
+  "epoch_sure_sn": null,
+  "tepe_bellek_mb": null,
+  "cihaz": "cpu (arm64, arm) — yalnız yeniden değerlendirme; eğitim: Colab Tesla T4 (önceki çalışma, torch 2.11.0+cu130)",
+  "param_sayisi": 340544,
+  "toplam_epoch": 61,
+  "en_iyi_epoch": 49,
+  "degerlendirme_sure_sn": 0.55,
+  "alt_grup": {
+    "val_ndcg@10_gecmis_51_200": 0.146971,
+    "val_ndcg@10_gecmis_gt200": 0.097049,
+    "val_ndcg@10_gecmis_le50": 0.178824,
+    "n_gecmis_51_200": 2605,
+    "n_gecmis_gt200": 1561,
+    "n_gecmis_le50": 1874
+  }
+}

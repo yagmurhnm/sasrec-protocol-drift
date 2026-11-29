@@ -1,0 +1,19 @@
+%% OTOMATİK ÜRETİLDİ — evidence/scripts/build_tables.py; elle düzenleme yapmayın.
+%% Kanıt id'leri: F32-001, F32-002, F32-004, F32-005, F32-006, F32-007, F32-010, F32-011, F32-013, F32-018
+\begin{table}[!htbp]
+\centering\small
+\caption{RecBole 1.2.1'in zaman damgasını float32'ye çevirmesinin ML-1M'de ölçülen sonuçları.}\label{tab:float32}
+\begin{tabularx}{\textwidth}{@{}>{\raggedright\arraybackslash}X c@{}}
+\toprule
+Ölçüm & Değer \\
+\midrule
+Yuvarlanan zaman damgası (maks.\ sapma) & \%98.4 (32 sn) \\
+Benzersiz zaman: ham saniye $\to$ float32 & 458,455 $\to$ 166,779 \\
+Kullanıcı-içi ardışık çiftte eşit zaman: saniye / float32 & \%53.21 / \%73.03 \\
+float32 bağı içinde ham saniyesi azalan çift & \%25.9 \\
+Ham saniyeyle doğrulama hedefi farklı olacak kullanıcı & 1,978 / 6,040 (\%32.7) \\
+Ham saniyeyle test hedefi farklı olacak kullanıcı & 1,191 / 6,040 (\%19.7) \\
+P2 doğrulama/test sınırında yanlış taraftaki doğrulama hedefi & 1 / 99,416 \\
+\botrule
+\end{tabularx}
+\end{table}

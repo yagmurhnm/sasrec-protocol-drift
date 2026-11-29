@@ -1,0 +1,11 @@
+{
+ "zaman": "2026-10-14T21:00:45",
+ "gpu": "NVIDIA A100-SXM4-40GB",
+ "rc_beklenti": 2,
+ "ihlaller": [
+  "| 🔴 İHLAL | aralik | H04_gru4rec: ort 0.1822 ∉ [0.0601, 0.1718] (replikasyon kapısı YEŞİL: lit 0.0671 (DuoRec T2) – 0.1648 (Klenitskiy&Vasilev T2) ± 0.007) |"
+ ],
+ "h04_kumulatif_sa": 0.941,
+ "K5_ORTAM_FARKI": false,
+ "sinama": false
+}

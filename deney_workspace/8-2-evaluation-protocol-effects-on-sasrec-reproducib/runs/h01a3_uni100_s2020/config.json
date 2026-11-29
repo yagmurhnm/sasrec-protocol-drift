@@ -1,0 +1,29 @@
+{
+  "run_id": "h01a3_uni100_s2020",
+  "varyant": "H01_uni100",
+  "seed": "2020",
+  "etiket": "H01 tam (mekanik tekrar): uni100 yeniden değerlendirme, seed 2020, CPU",
+  "ebeveyn": "baseline_ithal_s2020",
+  "hipotez": "H01",
+  "kuyruk": "h01-eval-mode",
+  "asama": 3,
+  "kural": null,
+  "komut": [
+    "/Users/yagmurbetultugcu/Desktop/ostimtech/YZL516-YapayZeka/.venv/bin/python",
+    "varyantlar/H01_ortak/degerlendir.py",
+    "--override",
+    "varyantlar/H01_uni100/override.yaml",
+    "--seed",
+    "2020",
+    "--out",
+    "/Users/yagmurbetultugcu/Desktop/ostimtech/YZL516-YapayZeka/yzmakaleuretimskill/deney_workspace/8-2-evaluation-protocol-effects-on-sasrec-reproducib/runs/h01a3_uni100_s2020/metrics.json"
+  ],
+  "cwd": "/Users/yagmurbetultugcu/Desktop/ostimtech/YZL516-YapayZeka/yzmakaleuretimskill/deney_workspace/8-2-evaluation-protocol-effects-on-sasrec-reproducib",
+  "baslangic": "2026-10-09T12:25:32",
+  "makine": "Yagmur-MacBook-Pro.local",
+  "kaynak_turu": "yeniden_degerlendirme",
+  "zorunlu_anahtar": [],
+  "python": "/Users/yagmurbetultugcu/Desktop/ostimtech/YZL516-YapayZeka/.venv/bin/python",
+  "platform": "macOS-26.6.2-arm64-arm-64bit",
+  "sarmalayici": "WS/scripts/kosum.py"
+}

@@ -1,0 +1,114 @@
+{
+  "zaman_utc": "2026-10-13T21:21:27+00:00",
+  "seed": 1234,
+  "etiket": "hakem sonrası, test sonrası ek kontrol (R9)",
+  "onkayit": {
+    "dosya": "varyantlar/HAKEM_R9/BEKLENTI.md",
+    "sha256": "d5faf37038812fc3f37658a912547e7bbd084e157c686a32245fc56d29cb62d7"
+  },
+  "betik_sha256": "593dbc10094c3b7044501a8c5503785286cba9b5761c04e7d72274d410fd5e69",
+  "ortak_sha256": "144c590b3d800a151684de9ca45225fe6b3cc2f3dd6c2bde70c7cb0b5e20711c",
+  "muhur": {
+    "rakip/checkpoints/seed_1234/SASRec-best.pth": {
+      "sha256": "2a973105d36641d54374d78542559abd5d5bf2f8438c06bf10bd029d090f5e82",
+      "muhur": "2a973105d36641d54374d78542559abd5d5bf2f8438c06bf10bd029d090f5e82",
+      "esit": true
+    },
+    "rakip/checkpoints/seed_1234/SASRec-last.pth": {
+      "sha256": "43a9c73511ec020d0c41e1bc9bc47ca45dcaf40d444f1ef57b517bbe92af26f3",
+      "muhur": "43a9c73511ec020d0c41e1bc9bc47ca45dcaf40d444f1ef57b517bbe92af26f3",
+      "esit": true
+    }
+  },
+  "config_farki_yol_cihaz_haric": [],
+  "pop_aday": {
+    "satir": 994169,
+    "farkli_oge": 3702,
+    "beklenen": [
+      994169,
+      3702
+    ]
+  },
+  "kimlik": {
+    "ndcg@10": 0.1439521201818353,
+    "hit@10": 0.2720198675496689,
+    "ref_ndcg@10": 0.144,
+    "ref_hit@10": 0.272,
+    "ndcg_4hane": true,
+    "hit_4hane": true,
+    "n": 6040,
+    "esit_skorlu_kullanici": 0,
+    "sira": {
+      "n_karsilastirilan": 6040,
+      "sira_farkli": 0,
+      "max_abs": 0,
+      "ndcg_degisen": 0,
+      "ornek": [],
+      "gecti": true
+    },
+    "gecti": true
+  },
+  "toplam": {
+    "uni_ndcg": {
+      "gozlenen": 0.6110641088892004,
+      "beklenen": 0.6124050436554093,
+      "se": 0.0019063797135922636,
+      "z": -0.7033933253948217,
+      "full": 0.1439521201818353,
+      "mekanik_pay": 1.0028706922507375,
+      "binom": 0.6112845868069144,
+      "markov_eksi_mc": 6.781976681691226e-05
+    },
+    "uni_hr": {
+      "gozlenen": 0.8197019867549669,
+      "beklenen": 0.8198458853913544,
+      "se": 0.0017864046932169239,
+      "z": -0.08055209266630367,
+      "full": 0.2720198675496689,
+      "mekanik_pay": 1.0002627411619651,
+      "binom": 0.8183014348824719
+    },
+    "pop_ndcg": {
+      "gozlenen": 0.4836954097067881,
+      "beklenen": 0.48205109810390095,
+      "se": 0.0017681832677122,
+      "z": 0.9299441030310532,
+      "full": 0.1439521201818353,
+      "mekanik_pay": 0.9951601351562048,
+      "binom": 0.4769316628767921
+    },
+    "pop_hr": {
+      "gozlenen": 0.7077814569536424,
+      "beklenen": 0.7070485099337749,
+      "se": 0.0019156825604995412,
+      "z": 0.38260358734818467,
+      "full": 0.2720198675496689,
+      "mekanik_pay": 0.9983180091185412,
+      "binom": 0.6986017230921965
+    },
+    "aday": {
+      "uni_kesin": 99.67567059145995,
+      "uni_mc": 99.67534337748344,
+      "uni_gozlenen": 99.67400662251656,
+      "pop_kesin": 97.14854248232723,
+      "pop_mc": 97.14845811258279,
+      "pop_gozlenen": 97.10513245033113
+    }
+  },
+  "sure": {
+    "veri_sn": 6.1,
+    "full_gecis_sn": 0.6,
+    "analitik_sn": 106.3,
+    "toplam_sn": 120.3
+  },
+  "ortam": {
+    "python": "3.9.6",
+    "torch": "2.8.0",
+    "numpy": "1.26.4",
+    "recbole": "1.2.1",
+    "platform": "macOS-26.6.2-arm64-arm-64bit",
+    "PYTHONHASHSEED": "0",
+    "deterministic": true,
+    "cuda": false
+  }
+}

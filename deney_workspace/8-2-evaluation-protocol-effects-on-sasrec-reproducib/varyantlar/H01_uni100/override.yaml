@@ -1,0 +1,6 @@
+# H01 kartı "Uygulama notu": yalnız eval_args (mode). Ağırlıklar, bölme, model seçimi ebeveynle aynı.
+eval_args:
+  split: {LS: valid_and_test}
+  order: TO
+  group_by: user
+  mode: {valid: uni100, test: uni100}

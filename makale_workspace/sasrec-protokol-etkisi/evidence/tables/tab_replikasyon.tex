@@ -1,0 +1,22 @@
+%% OTOMATİK ÜRETİLDİ — evidence/scripts/build_tables.py; elle düzenleme yapmayın.
+%% Kanıt id'leri: KAY-043, LIT-021, MRD-004, REP-001, REP-003, REP-004, REP-005, REP-006, REP-010, REP-011, REP-012
+\begin{table}[!htbp]
+\centering\small
+\caption{Replikasyon kapısı: ebeveyn SASRec (RecBole 1.2.1, T4) seed değerleri ve kapı aralığı. Kapı yalnız doğrulamayı okur; test değerleri önceki çalışmadan biliniyordu.}\label{tab:replikasyon}
+\begin{tabular*}{\textwidth}{@{\extracolsep{\fill}}lcccc@{}}
+\toprule
+ & doğrulama & test & En iyi / & $|$kayıtlı $-$ \\
+Seed & NDCG@10 & NDCG@10$^{a}$ & toplam epoch & yeniden$|$ \\
+\midrule
+42 & 0.1419 & 0.1333 & 41 / 53 & 0.0000 \\
+1234 & 0.1440 & 0.1368 & 49 / 61 & 0.0000 \\
+2020 & 0.1420 & 0.1329 & 54 / 66 & 0.0000 \\
+\midrule
+Ort.\ $\pm$ std & 0.1426$\pm$0.0012 & 0.1343$\pm$0.0021 & & \\
+\midrule
+Literatür aralığı & \multicolumn{4}{l}{0.0910~\cite{qiu_2022_duorec} -- 0.1687~\cite{liu_2024_mamba4rec} (test, farklı ön-işleme)} \\
+Kabul ($\pm$0.007)$^{b}$ & \multicolumn{4}{l}{[0.084, 0.1757] $\Rightarrow$ YEŞİL} \\
+\botrule
+\end{tabular*}
+\footnotetext{$^{a}$Ebeveynin full test değeri içe aktarım sırasında yalnız önceki raporla tutarlılık için bir kez daha hesaplandı; kapı ve kararlar bu değeri okumadı. $^{b}$Tolerans koşumdan önce sabitlendi: Qiu vd.'nin DuoRec modeli için verdiği $\pm$0.0032'nin (kaynakta tanımı verilmemiş; SASRec satırında yayılım yok) yaklaşık iki katı~\cite{qiu_2022_duorec}.}
+\end{table}

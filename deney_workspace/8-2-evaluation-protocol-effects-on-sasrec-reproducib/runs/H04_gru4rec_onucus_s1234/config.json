@@ -1,0 +1,52 @@
+{
+  "run_id": "H04_gru4rec_onucus_s1234",
+  "varyant": "H04_gru4rec",
+  "seed": "1234",
+  "etiket": "H04 onucus NVIDIA A100-SXM4-40GB GRU4Rec L=50 3 epoch paralel=1",
+  "ebeveyn": null,
+  "hipotez": "H04",
+  "kuyruk": "h04-gru4rec",
+  "asama": 2,
+  "kural": {
+    "nan_kes": true,
+    "min_adim": 2,
+    "alt_sinir": {
+      "val_ndcg@10": 0.005
+    },
+    "sabit_sn": 1800,
+    "ilerleme_zorunlu_sn": 1800
+  },
+  "komut": [
+    "/usr/bin/python3",
+    "/content/drive/MyDrive/Colab Notebooks/yzl516_h04/ws/scripts/h04_egit.py",
+    "--ws",
+    "/content/drive/MyDrive/Colab Notebooks/yzl516_h04/ws",
+    "--model",
+    "GRU4Rec",
+    "--seed",
+    "1234",
+    "--epochs",
+    "3",
+    "--ckpt-dir",
+    "/content/drive/MyDrive/Colab Notebooks/yzl516_h04/ws/ckpt/H04_gru4rec_onucus_s1234",
+    "--out-dir",
+    "/content/drive/MyDrive/Colab Notebooks/yzl516_h04/ws/runs/H04_gru4rec_onucus_s1234",
+    "--gpu-zorunlu",
+    "--paralel",
+    "1"
+  ],
+  "cwd": "/content/drive/MyDrive/Colab Notebooks/yzl516_h04/ws",
+  "baslangic": "2026-10-14T20:04:43",
+  "makine": "e66d9c9c5300",
+  "kaynak_turu": "egitim",
+  "zorunlu_anahtar": [
+    "epoch_sure_sn",
+    "epoch_egitim_sn",
+    "egitim_sure_sn",
+    "tepe_bellek_mb",
+    "param_sayisi"
+  ],
+  "python": "/usr/bin/python3",
+  "platform": "Linux-6.6.122+-x86_64-with-glibc2.39",
+  "sarmalayici": "WS/scripts/kosum.py"
+}

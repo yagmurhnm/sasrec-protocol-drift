@@ -1,0 +1,585 @@
+{
+  "zaman_utc": "2026-10-13T18:24:13+00:00",
+  "seedler": [
+    42,
+    1234,
+    2020
+  ],
+  "kollar": {
+    "U": "L200 kesiksiz",
+    "T": "L200 girdi son 50'ye kırpık (genişlik 200)",
+    "B": "baseline_L50 A100 (preds_valid.csv)"
+  },
+  "bootstrap": {
+    "B": 10000,
+    "rng": 20261013,
+    "yontem": "kullanıcı metriği 3 seed üzerinden ortalanır, kova içinde yüzdelik bootstrap; seed varyansı GA'ya girmez"
+  },
+  "kova": {
+    "tumu": {
+      "n": 6040,
+      "U_ndcg@10_seed": [
+        0.139074,
+        0.137164,
+        0.137877
+      ],
+      "U_ndcg@10_ort": 0.138038,
+      "U_ndcg@10_std": 0.000965,
+      "U_hit@10_ort": 0.265232,
+      "T_ndcg@10_seed": [
+        0.137079,
+        0.136881,
+        0.137941
+      ],
+      "T_ndcg@10_ort": 0.1373,
+      "T_ndcg@10_std": 0.000563,
+      "T_hit@10_ort": 0.265673,
+      "B_ndcg@10_seed": [
+        0.144687,
+        0.14244,
+        0.139269
+      ],
+      "B_ndcg@10_ort": 0.142132,
+      "B_ndcg@10_std": 0.002723,
+      "B_hit@10_ort": 0.266887,
+      "dTU_seed": [
+        -0.001995,
+        -0.000283,
+        6.4e-05
+      ],
+      "dTU_ort": -0.000738,
+      "dTU_std": 0.001103,
+      "dTU_GA95": [
+        -0.002314,
+        0.000807
+      ],
+      "dTU_hit@10_ort": 0.000442,
+      "dTB_seed": [
+        -0.007609,
+        -0.005559,
+        -0.001328
+      ],
+      "dTB_ort": -0.004832,
+      "dTB_std": 0.003203,
+      "dTB_GA95": [
+        -0.007332,
+        -0.002211
+      ],
+      "dTB_hit@10_ort": -0.001214,
+      "dUB_seed": [
+        -0.005614,
+        -0.005276,
+        -0.001392
+      ],
+      "dUB_ort": -0.004094,
+      "dUB_std": 0.002346,
+      "dUB_GA95": [
+        -0.006525,
+        -0.001587
+      ],
+      "dUB_hit@10_ort": -0.001656
+    },
+    "gecmis_le50": {
+      "n": 1874,
+      "U_ndcg@10_seed": [
+        0.174776,
+        0.176477,
+        0.176135
+      ],
+      "U_ndcg@10_ort": 0.175796,
+      "U_ndcg@10_std": 0.000899,
+      "U_hit@10_ort": 0.334934,
+      "T_ndcg@10_seed": [
+        0.174776,
+        0.176477,
+        0.176135
+      ],
+      "T_ndcg@10_ort": 0.175796,
+      "T_ndcg@10_std": 0.000899,
+      "T_hit@10_ort": 0.334934,
+      "B_ndcg@10_seed": [
+        0.184713,
+        0.176858,
+        0.168749
+      ],
+      "B_ndcg@10_ort": 0.176774,
+      "B_ndcg@10_std": 0.007982,
+      "B_hit@10_ort": 0.333511,
+      "dTU_seed": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "dTU_ort": 0.0,
+      "dTU_std": 0.0,
+      "dTU_GA95": [
+        0.0,
+        0.0
+      ],
+      "dTU_hit@10_ort": 0.0,
+      "dTB_seed": [
+        -0.009937,
+        -0.000381,
+        0.007385
+      ],
+      "dTB_ort": -0.000978,
+      "dTB_std": 0.008677,
+      "dTB_GA95": [
+        -0.005312,
+        0.003243
+      ],
+      "dTB_hit@10_ort": 0.001423,
+      "dUB_seed": [
+        -0.009937,
+        -0.000381,
+        0.007385
+      ],
+      "dUB_ort": -0.000978,
+      "dUB_std": 0.008677,
+      "dUB_GA95": [
+        -0.005312,
+        0.003243
+      ],
+      "dUB_hit@10_ort": 0.001423
+    },
+    "gecmis_51_200": {
+      "n": 2605,
+      "U_ndcg@10_seed": [
+        0.139996,
+        0.136911,
+        0.137025
+      ],
+      "U_ndcg@10_ort": 0.137977,
+      "U_ndcg@10_std": 0.001749,
+      "U_hit@10_ort": 0.268714,
+      "T_ndcg@10_seed": [
+        0.138757,
+        0.137788,
+        0.139002
+      ],
+      "T_ndcg@10_ort": 0.138516,
+      "T_ndcg@10_std": 0.000642,
+      "T_hit@10_ort": 0.269354,
+      "B_ndcg@10_seed": [
+        0.144281,
+        0.146138,
+        0.142458
+      ],
+      "B_ndcg@10_ort": 0.144292,
+      "B_ndcg@10_std": 0.00184,
+      "B_hit@10_ort": 0.269738,
+      "dTU_seed": [
+        -0.001239,
+        0.000877,
+        0.001977
+      ],
+      "dTU_ort": 0.000538,
+      "dTU_std": 0.001634,
+      "dTU_GA95": [
+        -0.001971,
+        0.003082
+      ],
+      "dTU_hit@10_ort": 0.00064,
+      "dTB_seed": [
+        -0.005524,
+        -0.00835,
+        -0.003456
+      ],
+      "dTB_ort": -0.005776,
+      "dTB_std": 0.002457,
+      "dTB_GA95": [
+        -0.010031,
+        -0.001468
+      ],
+      "dTB_hit@10_ort": -0.000384,
+      "dUB_seed": [
+        -0.004285,
+        -0.009227,
+        -0.005432
+      ],
+      "dUB_ort": -0.006315,
+      "dUB_std": 0.002587,
+      "dUB_GA95": [
+        -0.010547,
+        -0.002101
+      ],
+      "dUB_hit@10_ort": -0.001024
+    },
+    "gecmis_gt200": {
+      "n": 1561,
+      "U_ndcg@10_seed": [
+        0.094674,
+        0.09039,
+        0.093368
+      ],
+      "U_ndcg@10_ort": 0.092811,
+      "U_ndcg@10_std": 0.002196,
+      "U_hit@10_ort": 0.175742,
+      "T_ndcg@10_seed": [
+        0.089022,
+        0.087832,
+        0.090318
+      ],
+      "T_ndcg@10_ort": 0.089057,
+      "T_ndcg@10_std": 0.001243,
+      "T_hit@10_ort": 0.176383,
+      "B_ndcg@10_seed": [
+        0.097314,
+        0.094949,
+        0.098554
+      ],
+      "B_ndcg@10_ort": 0.096939,
+      "B_ndcg@10_std": 0.001832,
+      "B_hit@10_ort": 0.182148,
+      "dTU_seed": [
+        -0.005652,
+        -0.002558,
+        -0.003051
+      ],
+      "dTU_ort": -0.003754,
+      "dTU_std": 0.001663,
+      "dTU_GA95": [
+        -0.007878,
+        0.000345
+      ],
+      "dTU_hit@10_ort": 0.000641,
+      "dTB_seed": [
+        -0.008292,
+        -0.007117,
+        -0.008237
+      ],
+      "dTB_ort": -0.007882,
+      "dTB_std": 0.000663,
+      "dTB_GA95": [
+        -0.012569,
+        -0.003178
+      ],
+      "dTB_hit@10_ort": -0.005766,
+      "dUB_seed": [
+        -0.00264,
+        -0.004559,
+        -0.005186
+      ],
+      "dUB_ort": -0.004128,
+      "dUB_std": 0.001327,
+      "dUB_GA95": [
+        -0.008204,
+        -4.7e-05
+      ],
+      "dUB_hit@10_ort": -0.006406
+    },
+    "gecmis_gt50": {
+      "n": 4166,
+      "U_ndcg@10_seed": [
+        0.123014,
+        0.11948,
+        0.120667
+      ],
+      "U_ndcg@10_ort": 0.121053,
+      "U_ndcg@10_std": 0.001799,
+      "U_hit@10_ort": 0.233877,
+      "T_ndcg@10_seed": [
+        0.120121,
+        0.11907,
+        0.12076
+      ],
+      "T_ndcg@10_ort": 0.119984,
+      "T_ndcg@10_std": 0.000853,
+      "T_hit@10_ort": 0.234518,
+      "B_ndcg@10_seed": [
+        0.126682,
+        0.126958,
+        0.126007
+      ],
+      "B_ndcg@10_ort": 0.126549,
+      "B_ndcg@10_std": 0.000489,
+      "B_hit@10_ort": 0.236918,
+      "dTU_seed": [
+        -0.002893,
+        -0.00041,
+        9.3e-05
+      ],
+      "dTU_ort": -0.00107,
+      "dTU_std": 0.001599,
+      "dTU_GA95": [
+        -0.003301,
+        0.001168
+      ],
+      "dTU_hit@10_ort": 0.00064,
+      "dTB_seed": [
+        -0.006561,
+        -0.007888,
+        -0.005247
+      ],
+      "dTB_ort": -0.006565,
+      "dTB_std": 0.00132,
+      "dTB_GA95": [
+        -0.00979,
+        -0.003337
+      ],
+      "dTB_hit@10_ort": -0.0024,
+      "dUB_seed": [
+        -0.003669,
+        -0.007478,
+        -0.00534
+      ],
+      "dUB_ort": -0.005496,
+      "dUB_std": 0.001909,
+      "dUB_GA95": [
+        -0.008498,
+        -0.002399
+      ],
+      "dUB_hit@10_ort": -0.00304
+    },
+    "gecmis_51_100": {
+      "n": 1309,
+      "U_ndcg@10_seed": [
+        0.149266,
+        0.150091,
+        0.145572
+      ],
+      "U_ndcg@10_ort": 0.14831,
+      "U_ndcg@10_std": 0.002406,
+      "U_hit@10_ort": 0.286478,
+      "T_ndcg@10_seed": [
+        0.149887,
+        0.150878,
+        0.14963
+      ],
+      "T_ndcg@10_ort": 0.150132,
+      "T_ndcg@10_std": 0.000659,
+      "T_hit@10_ort": 0.288006,
+      "B_ndcg@10_seed": [
+        0.154581,
+        0.15773,
+        0.154274
+      ],
+      "B_ndcg@10_ort": 0.155528,
+      "B_ndcg@10_std": 0.001913,
+      "B_hit@10_ort": 0.287242,
+      "dTU_seed": [
+        0.000621,
+        0.000787,
+        0.004058
+      ],
+      "dTU_ort": 0.001822,
+      "dTU_std": 0.001938,
+      "dTU_GA95": [
+        -0.000851,
+        0.004583
+      ],
+      "dTU_hit@10_ort": 0.001528,
+      "dTB_seed": [
+        -0.004695,
+        -0.006852,
+        -0.004644
+      ],
+      "dTB_ort": -0.005397,
+      "dTB_std": 0.00126,
+      "dTB_GA95": [
+        -0.011453,
+        0.00057
+      ],
+      "dTB_hit@10_ort": 0.000764,
+      "dUB_seed": [
+        -0.005316,
+        -0.007639,
+        -0.008701
+      ],
+      "dUB_ort": -0.007219,
+      "dUB_std": 0.001732,
+      "dUB_GA95": [
+        -0.013137,
+        -0.001425
+      ],
+      "dUB_hit@10_ort": -0.000764
+    },
+    "gecmis_101_200": {
+      "n": 1296,
+      "U_ndcg@10_seed": [
+        0.130633,
+        0.123599,
+        0.128392
+      ],
+      "U_ndcg@10_ort": 0.127541,
+      "U_ndcg@10_std": 0.003594,
+      "U_hit@10_ort": 0.250772,
+      "T_ndcg@10_seed": [
+        0.127516,
+        0.124567,
+        0.128267
+      ],
+      "T_ndcg@10_ort": 0.126784,
+      "T_ndcg@10_std": 0.001956,
+      "T_hit@10_ort": 0.250514,
+      "B_ndcg@10_seed": [
+        0.133877,
+        0.13443,
+        0.130523
+      ],
+      "B_ndcg@10_ort": 0.132944,
+      "B_ndcg@10_std": 0.002114,
+      "B_hit@10_ort": 0.252058,
+      "dTU_seed": [
+        -0.003117,
+        0.000969,
+        -0.000125
+      ],
+      "dTU_ort": -0.000758,
+      "dTU_std": 0.002115,
+      "dTU_GA95": [
+        -0.005047,
+        0.003615
+      ],
+      "dTU_hit@10_ort": -0.000257,
+      "dTB_seed": [
+        -0.006362,
+        -0.009863,
+        -0.002256
+      ],
+      "dTB_ort": -0.00616,
+      "dTB_std": 0.003808,
+      "dTB_GA95": [
+        -0.012126,
+        -0.000399
+      ],
+      "dTB_hit@10_ort": -0.001543,
+      "dUB_seed": [
+        -0.003244,
+        -0.010832,
+        -0.002131
+      ],
+      "dUB_ort": -0.005402,
+      "dUB_std": 0.004735,
+      "dUB_GA95": [
+        -0.011233,
+        0.000566
+      ],
+      "dUB_hit@10_ort": -0.001286
+    }
+  },
+  "esikler": {
+    "sayisal_tol": 1e-05,
+    "ariza_tol": 0.0001,
+    "kesin_sifir": 1e-06,
+    "duyarlilik_alt": 0.001,
+    "sira_uyumsuz_en_cok": 10,
+    "kova_tol": 1e-05,
+    "recbole_tol": 0.0001,
+    "init_bandi": [
+      0.12,
+      0.2
+    ],
+    "a5_dTU": 0.015,
+    "incele_dTB": [
+      -0.015,
+      0.005
+    ],
+    "incele_dTU_alt": -0.03
+  },
+  "deterministik": {
+    "42": {
+      "a1_kimlik": true,
+      "a3_ariza": false,
+      "a4_ariza": false,
+      "birim_L200": {
+        "b8_determinizm": true,
+        "b1_padding_genisligi": true,
+        "b2_nedensel_maske": true,
+        "b3_padding_maskesi": true,
+        "b4_gather_indexes": true,
+        "b5_konum_indeksleme": true,
+        "b6_konum_tablosu": true,
+        "b7_gradyan_akisi": true
+      },
+      "birim_L50": {
+        "b8_determinizm": true,
+        "b1_padding_genisligi": true,
+        "b2_nedensel_maske": true,
+        "b3_padding_maskesi": true,
+        "b4_gather_indexes": true,
+        "b5_konum_indeksleme": true,
+        "b6_konum_tablosu": true,
+        "b7_gradyan_akisi": true
+      }
+    },
+    "1234": {
+      "a1_kimlik": true,
+      "a3_ariza": false,
+      "a4_ariza": false,
+      "birim_L200": {
+        "b8_determinizm": true,
+        "b1_padding_genisligi": true,
+        "b2_nedensel_maske": true,
+        "b3_padding_maskesi": true,
+        "b4_gather_indexes": true,
+        "b5_konum_indeksleme": true,
+        "b6_konum_tablosu": true,
+        "b7_gradyan_akisi": true
+      },
+      "birim_L50": {
+        "b8_determinizm": true,
+        "b1_padding_genisligi": true,
+        "b2_nedensel_maske": true,
+        "b3_padding_maskesi": true,
+        "b4_gather_indexes": true,
+        "b5_konum_indeksleme": true,
+        "b6_konum_tablosu": true,
+        "b7_gradyan_akisi": true
+      }
+    },
+    "2020": {
+      "a1_kimlik": true,
+      "a3_ariza": false,
+      "a4_ariza": false,
+      "birim_L200": {
+        "b8_determinizm": true,
+        "b1_padding_genisligi": true,
+        "b2_nedensel_maske": true,
+        "b3_padding_maskesi": true,
+        "b4_gather_indexes": true,
+        "b5_konum_indeksleme": true,
+        "b6_konum_tablosu": true,
+        "b7_gradyan_akisi": true
+      },
+      "birim_L50": {
+        "b8_determinizm": true,
+        "b1_padding_genisligi": true,
+        "b2_nedensel_maske": true,
+        "b3_padding_maskesi": true,
+        "b4_gather_indexes": true,
+        "b5_konum_indeksleme": true,
+        "b6_konum_tablosu": true,
+        "b7_gradyan_akisi": true
+      }
+    }
+  },
+  "okuma_gecmis_gt50": "O1 ağırlık kaynaklı: aynı girdide L200 < L50; kırpma L200'ü düzeltmiyor",
+  "a5_ariza_sinyali": {
+    "gecmis_51_200": false,
+    "gecmis_gt200": false
+  },
+  "incele": {
+    "gecmis_51_200": {
+      "dTB_aralik_disi": false,
+      "dTU_cok_dusuk": false
+    },
+    "gecmis_gt200": {
+      "dTB_aralik_disi": false,
+      "dTU_cok_dusuk": false
+    },
+    "gecmis_gt50": {
+      "dTB_aralik_disi": false,
+      "dTU_cok_dusuk": false
+    }
+  },
+  "karar_girdisi": {
+    "konum_padding_yolu_ARIZA": false,
+    "gerekce": {
+      "birim_b1_b5_b7_b8": false,
+      "a1_a3_a4_a5": false
+    },
+    "destekleyici_b6_egitilmemis_imza_ya_da_bicim": false,
+    "not": "Nihai yorum deney-tahlilci'nindir; bu alan yalnız ön-kayıtlı kuralların mekanik çıktısıdır."
+  }
+}

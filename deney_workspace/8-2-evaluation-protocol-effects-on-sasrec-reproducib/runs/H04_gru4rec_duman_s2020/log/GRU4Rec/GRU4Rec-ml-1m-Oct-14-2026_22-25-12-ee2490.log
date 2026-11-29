@@ -1,0 +1,7 @@
+Wed 14 Oct 2026 22:25:18 INFO  [Training]: train_batch_size = [2048] train_neg_sample_args: [{'distribution': 'none', 'sample_num': 'none', 'alpha': 'none', 'dynamic': False, 'candidate_num': 0}]
+Wed 14 Oct 2026 22:25:18 INFO  [Evaluation]: eval_batch_size = [4096] eval_args: [{'split': {'LS': 'valid_and_test'}, 'order': 'TO', 'group_by': 'user', 'mode': {'valid': 'full', 'test': 'full'}}]
+Wed 14 Oct 2026 22:28:34 INFO  epoch 0 training [time: 195.52s, train loss: 3509.6814]
+Wed 14 Oct 2026 22:28:34 INFO  epoch 0 evaluating [time: 0.19s, valid_score: 0.022300]
+Wed 14 Oct 2026 22:28:34 INFO  valid result: 
+recall@10 : 0.0457    mrr@10 : 0.0153    ndcg@10 : 0.0223    hit@10 : 0.0457    precision@10 : 0.0046
+Wed 14 Oct 2026 22:28:34 INFO  Loading model structure and parameters from /Users/yagmurbetultugcu/Desktop/ostimtech/YZL516-YapayZeka/yzmakaleuretimskill/deney_workspace/8-2-evaluation-protocol-effects-on-sasrec-reproducib/ckpt/H04_gru4rec_duman_s2020/GRU4Rec-best.pth

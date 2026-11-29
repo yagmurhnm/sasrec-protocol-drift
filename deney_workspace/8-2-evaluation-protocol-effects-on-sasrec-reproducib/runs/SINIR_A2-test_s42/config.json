@@ -1,0 +1,30 @@
+{
+  "run_id": "SINIR_A2-test_s42",
+  "varyant": "SINIR_A2-test",
+  "seed": "42",
+  "etiket": "SINIR A2 (makale sonrası sınırlılık kontrolü; KEŞİFSEL, TEST SONRASI): popülerlik kademesi + geçmiş kovası test kırılımı, yalnız mevcut preds_test.csv (yeni test çağrısı yok), valid yan yana; yerel CPU; ön-kayıt varyantlar/SINIR_A2/BEKLENTI.md mühürlü",
+  "ebeveyn": "baseline_ithal-test_full_s42",
+  "hipotez": "SINIR",
+  "kuyruk": "sinir-yerel",
+  "asama": 3,
+  "kural": null,
+  "komut": [
+    "/Users/yagmurbetultugcu/Desktop/ostimtech/YZL516-YapayZeka/.venv/bin/python",
+    "varyantlar/SINIR_ortak/sinir_kontrol.py",
+    "a2",
+    "--seed",
+    "42",
+    "--cihaz",
+    "cpu",
+    "--out",
+    "/Users/yagmurbetultugcu/Desktop/ostimtech/YZL516-YapayZeka/yzmakaleuretimskill/deney_workspace/8-2-evaluation-protocol-effects-on-sasrec-reproducib/runs/SINIR_A2-test_s42/metrics.json"
+  ],
+  "cwd": "/Users/yagmurbetultugcu/Desktop/ostimtech/YZL516-YapayZeka/yzmakaleuretimskill/deney_workspace/8-2-evaluation-protocol-effects-on-sasrec-reproducib",
+  "baslangic": "2026-10-14T22:36:40",
+  "makine": "Yagmur-MacBook-Pro.local",
+  "kaynak_turu": "yeniden_degerlendirme",
+  "zorunlu_anahtar": [],
+  "python": "/Users/yagmurbetultugcu/Desktop/ostimtech/YZL516-YapayZeka/.venv/bin/python",
+  "platform": "macOS-26.6.2-arm64-arm-64bit",
+  "sarmalayici": "WS/scripts/kosum.py"
+}

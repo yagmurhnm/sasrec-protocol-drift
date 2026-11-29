@@ -1,0 +1,20 @@
+# 2026-10-13T00:16:18 $ /Users/yagmurbetultugcu/Desktop/ostimtech/YZL516-YapayZeka/.venv/bin/python varyantlar/H03_ortak/uni100_degerlendir.py --ckpt ckpt/baseline_L50_tam_s2020/SASRec-best.pth --cfg runs/baseline_L50_tam_s2020/h03_ayrinti.json --override varyantlar/H01_pop100/override.yaml --muhur sonuclar/muhurlu/H03_MUHUR.json --seed 2020 --out /Users/yagmurbetultugcu/Desktop/ostimtech/YZL516-YapayZeka/yzmakaleuretimskill/deney_workspace/8-2-evaluation-protocol-effects-on-sasrec-reproducib/runs/baseline_L50_pop100_s2020/metrics.json
+[h03u] mod=pop100 seed=2020 ckpt=ckpt/baseline_L50_tam_s2020/SASRec-best.pth sha256 eşleşme: True
+command line args [--ckpt ckpt/baseline_L50_tam_s2020/SASRec-best.pth --cfg runs/baseline_L50_tam_s2020/h03_ayrinti.json --override varyantlar/H01_pop100/override.yaml --muhur sonuclar/muhurlu/H03_MUHUR.json --seed 2020 --out /Users/yagmurbetultugcu/Desktop/ostimtech/YZL516-YapayZeka/yzmakaleuretimskill/deney_workspace/8-2-evaluation-protocol-effects-on-sasrec-reproducib/runs/baseline_L50_pop100_s2020/metrics.json] will not be used in RecBole
+[h03u] config farkı (yol/cihaz hariç): ['eval_args', 'test_neg_sample_args', 'valid_neg_sample_args']
+/Users/yagmurbetultugcu/Desktop/ostimtech/YZL516-YapayZeka/.venv/lib/python3.9/site-packages/recbole/data/dataset/dataset.py:648: FutureWarning: A value is trying to be set on a copy of a DataFrame or Series through chained assignment using an inplace method.
+The behavior will change in pandas 3.0. This inplace method will never work because the intermediate object on which we are setting values always behaves as a copy.
+
+For example, when doing 'df[col].method(value, inplace=True)', try using 'df.method({col: value}, inplace=True)' or df[col] = df[col].method(value) instead, to perform the operation inplace on the original object.
+
+
+  feat[field].fillna(value=0, inplace=True)
+/Users/yagmurbetultugcu/Desktop/ostimtech/YZL516-YapayZeka/.venv/lib/python3.9/site-packages/recbole/data/dataset/dataset.py:650: FutureWarning: A value is trying to be set on a copy of a DataFrame or Series through chained assignment using an inplace method.
+The behavior will change in pandas 3.0. This inplace method will never work because the intermediate object on which we are setting values always behaves as a copy.
+
+For example, when doing 'df[col].method(value, inplace=True)', try using 'df.method({col: value}, inplace=True)' or df[col] = df[col].method(value) instead, to perform the operation inplace on the original object.
+
+
+  feat[field].fillna(value=feat[field].mean(), inplace=True)
+[h03u] valid(pop100) {'recall@10': 0.696, 'mrr@10': 0.4021, 'ndcg@10': 0.4724, 'hit@10': 0.696, 'precision@10': 0.0696}  (71.9s)
+[h03u] seed 2020 pop100 L=50: NDCG@10 0.4724 HR@10 0.6960 MRR@10 0.4021 (kullanıcı-bazlı 0.472388, |fark|max 4.25e-05)

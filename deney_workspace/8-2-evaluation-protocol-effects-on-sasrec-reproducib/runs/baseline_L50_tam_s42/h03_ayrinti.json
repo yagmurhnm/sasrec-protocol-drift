@@ -1,0 +1,590 @@
+{
+  "zaman_utc": "2026-10-12T13:23:13+00:00",
+  "config_dict": {
+    "reproducibility": true,
+    "data_path": "/content/drive/MyDrive/Colab Notebooks/yzl516_h03/ws/data/",
+    "load_col": {
+      "inter": [
+        "user_id",
+        "item_id",
+        "timestamp"
+      ]
+    },
+    "train_neg_sample_args": null,
+    "epochs": 300,
+    "stopping_step": 10,
+    "metrics": [
+      "Recall",
+      "MRR",
+      "NDCG",
+      "Hit",
+      "Precision"
+    ],
+    "topk": [
+      10
+    ],
+    "valid_metric": "NDCG@10",
+    "MAX_ITEM_LIST_LENGTH": 50,
+    "train_batch_size": 2048,
+    "enable_amp": false,
+    "seed": 42,
+    "checkpoint_dir": "/content/drive/MyDrive/Colab Notebooks/yzl516_h03/ws/ckpt/baseline_L50_tam_s42",
+    "show_progress": false
+  },
+  "veri_kurulum_sn": 25.9,
+  "bu_oturum_fit_sn": 1709.0,
+  "epoch_kaydi": [
+    {
+      "epoch": 0,
+      "egitim_sn": 335.23,
+      "kayip": 3361.7413,
+      "paralel": 6,
+      "valid_sn": 0.26,
+      "valid_ndcg@10": 0.0675
+    },
+    {
+      "epoch": 1,
+      "egitim_sn": 341.5,
+      "kayip": 2957.6858,
+      "paralel": 6,
+      "valid_sn": 0.23,
+      "valid_ndcg@10": 0.098
+    },
+    {
+      "epoch": 2,
+      "egitim_sn": 341.83,
+      "kayip": 2852.0687,
+      "paralel": 6,
+      "valid_sn": 0.15,
+      "valid_ndcg@10": 0.1092
+    },
+    {
+      "epoch": 3,
+      "egitim_sn": 340.1,
+      "kayip": 2809.0307,
+      "paralel": 6,
+      "valid_sn": 0.17,
+      "valid_ndcg@10": 0.1179
+    },
+    {
+      "epoch": 4,
+      "egitim_sn": 340.99,
+      "kayip": 2783.1585,
+      "paralel": 6,
+      "valid_sn": 0.22,
+      "valid_ndcg@10": 0.121
+    },
+    {
+      "epoch": 5,
+      "egitim_sn": 339.68,
+      "kayip": 2763.8976,
+      "paralel": 6,
+      "valid_sn": 0.23,
+      "valid_ndcg@10": 0.1234
+    },
+    {
+      "epoch": 6,
+      "egitim_sn": 341.49,
+      "kayip": 2750.0038,
+      "paralel": 6,
+      "valid_sn": 0.23,
+      "valid_ndcg@10": 0.1251
+    },
+    {
+      "epoch": 7,
+      "egitim_sn": 342.66,
+      "kayip": 2738.9903,
+      "paralel": 6,
+      "valid_sn": 0.15,
+      "valid_ndcg@10": 0.1249
+    },
+    {
+      "epoch": 8,
+      "egitim_sn": 343.93,
+      "kayip": 2730.4867,
+      "paralel": 6,
+      "valid_sn": 0.18,
+      "valid_ndcg@10": 0.126
+    },
+    {
+      "epoch": 9,
+      "egitim_sn": 339.03,
+      "kayip": 2723.6808,
+      "paralel": 6,
+      "valid_sn": 0.17,
+      "valid_ndcg@10": 0.1294
+    },
+    {
+      "epoch": 10,
+      "egitim_sn": 338.75,
+      "kayip": 2718.2736,
+      "paralel": 6,
+      "valid_sn": 0.17,
+      "valid_ndcg@10": 0.1315
+    },
+    {
+      "epoch": 11,
+      "egitim_sn": 339.82,
+      "kayip": 2713.766,
+      "paralel": 6,
+      "valid_sn": 0.16,
+      "valid_ndcg@10": 0.1314
+    },
+    {
+      "epoch": 12,
+      "egitim_sn": 340.54,
+      "kayip": 2710.0372,
+      "paralel": 6,
+      "valid_sn": 0.24,
+      "valid_ndcg@10": 0.1325
+    },
+    {
+      "epoch": 13,
+      "egitim_sn": 342.05,
+      "kayip": 2706.979,
+      "paralel": 6,
+      "valid_sn": 0.17,
+      "valid_ndcg@10": 0.1302
+    },
+    {
+      "epoch": 14,
+      "egitim_sn": 342.25,
+      "kayip": 2703.64,
+      "paralel": 6,
+      "valid_sn": 0.15,
+      "valid_ndcg@10": 0.1333
+    },
+    {
+      "epoch": 15,
+      "egitim_sn": 341.39,
+      "kayip": 2700.6137,
+      "paralel": 6,
+      "valid_sn": 0.18,
+      "valid_ndcg@10": 0.1338
+    },
+    {
+      "epoch": 16,
+      "egitim_sn": 343.71,
+      "kayip": 2698.3319,
+      "paralel": 6,
+      "valid_sn": 0.22,
+      "valid_ndcg@10": 0.1375
+    },
+    {
+      "epoch": 17,
+      "egitim_sn": 342.27,
+      "kayip": 2696.0088,
+      "paralel": 6,
+      "valid_sn": 0.14,
+      "valid_ndcg@10": 0.1349
+    },
+    {
+      "epoch": 18,
+      "egitim_sn": 343.12,
+      "kayip": 2693.5947,
+      "paralel": 6,
+      "valid_sn": 0.19,
+      "valid_ndcg@10": 0.1347
+    },
+    {
+      "epoch": 19,
+      "egitim_sn": 341.69,
+      "kayip": 2691.981,
+      "paralel": 6,
+      "valid_sn": 0.14,
+      "valid_ndcg@10": 0.1334
+    },
+    {
+      "epoch": 20,
+      "egitim_sn": 342.36,
+      "kayip": 2689.5604,
+      "paralel": 6,
+      "valid_sn": 0.16,
+      "valid_ndcg@10": 0.1345
+    },
+    {
+      "epoch": 21,
+      "egitim_sn": 341.85,
+      "kayip": 2688.269,
+      "paralel": 6,
+      "valid_sn": 0.21,
+      "valid_ndcg@10": 0.1364
+    },
+    {
+      "epoch": 22,
+      "egitim_sn": 343.49,
+      "kayip": 2686.666,
+      "paralel": 6,
+      "valid_sn": 0.17,
+      "valid_ndcg@10": 0.1348
+    },
+    {
+      "epoch": 23,
+      "egitim_sn": 341.0,
+      "kayip": 2685.6083,
+      "paralel": 6,
+      "valid_sn": 0.19,
+      "valid_ndcg@10": 0.1354
+    },
+    {
+      "epoch": 24,
+      "egitim_sn": 342.22,
+      "kayip": 2683.7208,
+      "paralel": 6,
+      "valid_sn": 0.23,
+      "valid_ndcg@10": 0.1373
+    },
+    {
+      "epoch": 25,
+      "egitim_sn": 342.08,
+      "kayip": 2682.2848,
+      "paralel": 6,
+      "valid_sn": 0.16,
+      "valid_ndcg@10": 0.1373
+    },
+    {
+      "epoch": 26,
+      "egitim_sn": 342.35,
+      "kayip": 2681.5768,
+      "paralel": 6,
+      "valid_sn": 0.25,
+      "valid_ndcg@10": 0.1382
+    },
+    {
+      "epoch": 27,
+      "egitim_sn": 329.64,
+      "kayip": 2680.5768,
+      "paralel": 6,
+      "valid_sn": 0.24,
+      "valid_ndcg@10": 0.1357
+    },
+    {
+      "epoch": 28,
+      "egitim_sn": 344.68,
+      "kayip": 2679.36,
+      "paralel": 6,
+      "valid_sn": 0.18,
+      "valid_ndcg@10": 0.1377
+    },
+    {
+      "epoch": 29,
+      "egitim_sn": 343.67,
+      "kayip": 2677.8059,
+      "paralel": 6,
+      "valid_sn": 0.13,
+      "valid_ndcg@10": 0.1393
+    },
+    {
+      "epoch": 30,
+      "egitim_sn": 340.96,
+      "kayip": 2676.9618,
+      "paralel": 6,
+      "valid_sn": 0.2,
+      "valid_ndcg@10": 0.1379
+    },
+    {
+      "epoch": 31,
+      "egitim_sn": 342.34,
+      "kayip": 2676.3112,
+      "paralel": 6,
+      "valid_sn": 0.15,
+      "valid_ndcg@10": 0.1387
+    },
+    {
+      "epoch": 32,
+      "egitim_sn": 341.57,
+      "kayip": 2674.9764,
+      "paralel": 6,
+      "valid_sn": 0.16,
+      "valid_ndcg@10": 0.1387
+    },
+    {
+      "epoch": 33,
+      "egitim_sn": 342.85,
+      "kayip": 2674.9703,
+      "paralel": 6,
+      "valid_sn": 0.13,
+      "valid_ndcg@10": 0.1383
+    },
+    {
+      "epoch": 34,
+      "egitim_sn": 316.23,
+      "kayip": 2673.6215,
+      "paralel": 6,
+      "valid_sn": 0.15,
+      "valid_ndcg@10": 0.1384
+    },
+    {
+      "epoch": 35,
+      "egitim_sn": 314.9,
+      "kayip": 2672.4782,
+      "paralel": 6,
+      "valid_sn": 0.13,
+      "valid_ndcg@10": 0.1402
+    },
+    {
+      "epoch": 36,
+      "egitim_sn": 316.59,
+      "kayip": 2672.3164,
+      "paralel": 6,
+      "valid_sn": 0.18,
+      "valid_ndcg@10": 0.1403
+    },
+    {
+      "epoch": 37,
+      "egitim_sn": 314.53,
+      "kayip": 2671.1472,
+      "paralel": 6,
+      "valid_sn": 0.14,
+      "valid_ndcg@10": 0.1401
+    },
+    {
+      "epoch": 38,
+      "egitim_sn": 308.21,
+      "kayip": 2670.4321,
+      "paralel": 5,
+      "valid_sn": 0.29,
+      "valid_ndcg@10": 0.1404
+    },
+    {
+      "epoch": 39,
+      "egitim_sn": 319.07,
+      "kayip": 2669.0919,
+      "paralel": 5,
+      "valid_sn": 0.2,
+      "valid_ndcg@10": 0.1394
+    },
+    {
+      "epoch": 40,
+      "egitim_sn": 317.73,
+      "kayip": 2668.7915,
+      "paralel": 5,
+      "valid_sn": 0.16,
+      "valid_ndcg@10": 0.1395
+    },
+    {
+      "epoch": 41,
+      "egitim_sn": 321.35,
+      "kayip": 2668.1124,
+      "paralel": 5,
+      "valid_sn": 0.19,
+      "valid_ndcg@10": 0.1408
+    },
+    {
+      "epoch": 42,
+      "egitim_sn": 320.96,
+      "kayip": 2667.2782,
+      "paralel": 5,
+      "valid_sn": 0.22,
+      "valid_ndcg@10": 0.1401
+    },
+    {
+      "epoch": 43,
+      "egitim_sn": 319.17,
+      "kayip": 2667.2073,
+      "paralel": 5,
+      "valid_sn": 0.2,
+      "valid_ndcg@10": 0.1413
+    },
+    {
+      "epoch": 44,
+      "egitim_sn": 321.14,
+      "kayip": 2666.059,
+      "paralel": 5,
+      "valid_sn": 0.2,
+      "valid_ndcg@10": 0.1389
+    },
+    {
+      "epoch": 45,
+      "egitim_sn": 320.29,
+      "kayip": 2665.6884,
+      "paralel": 5,
+      "valid_sn": 0.23,
+      "valid_ndcg@10": 0.1402
+    },
+    {
+      "epoch": 46,
+      "egitim_sn": 319.73,
+      "kayip": 2665.2294,
+      "paralel": 5,
+      "valid_sn": 0.19,
+      "valid_ndcg@10": 0.1426
+    },
+    {
+      "epoch": 47,
+      "egitim_sn": 319.89,
+      "kayip": 2664.0073,
+      "paralel": 5,
+      "valid_sn": 0.19,
+      "valid_ndcg@10": 0.144
+    },
+    {
+      "epoch": 48,
+      "egitim_sn": 317.44,
+      "kayip": 2664.5962,
+      "paralel": 5,
+      "valid_sn": 0.17,
+      "valid_ndcg@10": 0.1415
+    },
+    {
+      "epoch": 49,
+      "egitim_sn": 320.83,
+      "kayip": 2663.6179,
+      "paralel": 5,
+      "valid_sn": 0.2,
+      "valid_ndcg@10": 0.1425
+    },
+    {
+      "epoch": 50,
+      "egitim_sn": 319.57,
+      "kayip": 2662.2171,
+      "paralel": 5,
+      "valid_sn": 0.19,
+      "valid_ndcg@10": 0.1424
+    },
+    {
+      "epoch": 51,
+      "egitim_sn": 233.23,
+      "kayip": 2661.9454,
+      "paralel": 5,
+      "valid_sn": 0.18,
+      "valid_ndcg@10": 0.1409
+    },
+    {
+      "epoch": 52,
+      "egitim_sn": 206.91,
+      "kayip": 2662.5606,
+      "paralel": 5,
+      "valid_sn": 0.18,
+      "valid_ndcg@10": 0.1418
+    },
+    {
+      "epoch": 53,
+      "egitim_sn": 207.69,
+      "kayip": 2661.4544,
+      "paralel": 5,
+      "valid_sn": 0.17,
+      "valid_ndcg@10": 0.1431
+    },
+    {
+      "epoch": 54,
+      "egitim_sn": 207.31,
+      "kayip": 2660.7796,
+      "paralel": 5,
+      "valid_sn": 0.18,
+      "valid_ndcg@10": 0.1429
+    },
+    {
+      "epoch": 55,
+      "egitim_sn": 201.07,
+      "kayip": 2661.051,
+      "paralel": 3,
+      "valid_sn": 0.21,
+      "valid_ndcg@10": 0.1447
+    },
+    {
+      "epoch": 56,
+      "egitim_sn": 208.06,
+      "kayip": 2659.398,
+      "paralel": 3,
+      "valid_sn": 0.18,
+      "valid_ndcg@10": 0.1407
+    },
+    {
+      "epoch": 57,
+      "egitim_sn": 207.59,
+      "kayip": 2659.1108,
+      "paralel": 3,
+      "valid_sn": 0.19,
+      "valid_ndcg@10": 0.1414
+    },
+    {
+      "epoch": 58,
+      "egitim_sn": 207.57,
+      "kayip": 2659.6619,
+      "paralel": 3,
+      "valid_sn": 0.18,
+      "valid_ndcg@10": 0.1406
+    },
+    {
+      "epoch": 59,
+      "egitim_sn": 207.55,
+      "kayip": 2659.185,
+      "paralel": 3,
+      "valid_sn": 0.2,
+      "valid_ndcg@10": 0.1435
+    },
+    {
+      "epoch": 60,
+      "egitim_sn": 207.62,
+      "kayip": 2657.858,
+      "paralel": 3,
+      "valid_sn": 0.18,
+      "valid_ndcg@10": 0.1426
+    },
+    {
+      "epoch": 61,
+      "egitim_sn": 127.18,
+      "kayip": 2658.0024,
+      "paralel": 3,
+      "valid_sn": 0.11,
+      "valid_ndcg@10": 0.1424
+    },
+    {
+      "epoch": 62,
+      "egitim_sn": 122.53,
+      "kayip": 2657.6613,
+      "paralel": 3,
+      "valid_sn": 0.12,
+      "valid_ndcg@10": 0.1414
+    },
+    {
+      "epoch": 63,
+      "egitim_sn": 59.43,
+      "kayip": 2656.8276,
+      "paralel": 3,
+      "valid_sn": 0.07,
+      "valid_ndcg@10": 0.1425
+    },
+    {
+      "epoch": 64,
+      "egitim_sn": 52.4,
+      "kayip": 2656.3115,
+      "paralel": 3,
+      "valid_sn": 0.07,
+      "valid_ndcg@10": 0.143
+    },
+    {
+      "epoch": 65,
+      "egitim_sn": 52.41,
+      "kayip": 2656.0405,
+      "paralel": 3,
+      "valid_sn": 0.08,
+      "valid_ndcg@10": 0.144
+    },
+    {
+      "epoch": 66,
+      "egitim_sn": 53.3,
+      "kayip": 2655.562,
+      "paralel": 3,
+      "valid_sn": 0.07,
+      "valid_ndcg@10": 0.1441
+    }
+  ],
+  "cihazlar": [
+    "NVIDIA A100-SXM4-80GB"
+  ],
+  "hedef_sayilari": {
+    "train": 982089,
+    "valid": 6040,
+    "test": 6040
+  },
+  "torch": "2.11.0+cu130",
+  "python": "3.13.15",
+  "platform": "Linux-6.6.122+-x86_64-with-glibc2.39",
+  "tf32": {
+    "matmul": false,
+    "cudnn": false
+  },
+  "gecmis_maskeleme": "YOK — RecBole 1.2.1 sıralı modelde full sort geçmişi maskelemez (K3 bulgusu)"
+}

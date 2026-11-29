@@ -1,0 +1,131 @@
+{
+  "zaman_utc": "2026-10-09T09:18:31+00:00",
+  "seed": 2020,
+  "mod": "uni100",
+  "override": {
+    "dosya": "varyantlar/H01_uni100/override.yaml",
+    "sha256": "cd6f6d74d9830fd8814e9e26dc1bec8e952fa75d373a13ea291886cd58c2dc02",
+    "icerik": {
+      "eval_args": {
+        "split": {
+          "LS": "valid_and_test"
+        },
+        "order": "TO",
+        "group_by": "user",
+        "mode": {
+          "valid": "uni100",
+          "test": "uni100"
+        }
+      }
+    }
+  },
+  "checkpoint": {
+    "best_sha256": "63c054fc5bd735f42b53f9261604d5ba96718cbc5f2951fa5d1c3fa737cb9809",
+    "last_sha256": "075a56ffaf0a9d248510bcd4a70af5525a8c1f23cde584281613c1765c1b7872",
+    "en_iyi_epoch": 54,
+    "best_valid_score_ckpt": 0.142
+  },
+  "config_farki_yol_cihaz_haric": {
+    "eval_args": {
+      "egitim": {
+        "split": {
+          "LS": "valid_and_test"
+        },
+        "order": "TO",
+        "group_by": "user",
+        "mode": {
+          "valid": "full",
+          "test": "full"
+        }
+      },
+      "simdi": {
+        "split": {
+          "LS": "valid_and_test"
+        },
+        "order": "TO",
+        "group_by": "user",
+        "mode": {
+          "valid": "uni100",
+          "test": "uni100"
+        }
+      }
+    },
+    "test_neg_sample_args": {
+      "egitim": {
+        "distribution": "uniform",
+        "sample_num": "none"
+      },
+      "simdi": {
+        "distribution": "uniform",
+        "sample_num": 100
+      }
+    },
+    "valid_neg_sample_args": {
+      "egitim": {
+        "distribution": "uniform",
+        "sample_num": "none"
+      },
+      "simdi": {
+        "distribution": "uniform",
+        "sample_num": 100
+      }
+    }
+  },
+  "test_degerlendirmesi": "ÇAĞRILMADI (M4)",
+  "ornekleyici": {
+    "sinif": "RepeatableSampler",
+    "dagilim": "uniform",
+    "alpha": 1.0,
+    "repeatable": true,
+    "neg_sayisi": 100,
+    "populerlik_kaynagi": null,
+    "populerlik_aday_satir": null,
+    "populerlik_farkli_oge": null,
+    "uniform_aralik": "np.random.randint(1, item_num) — padding 0 hariç tüm öğeler",
+    "dislama_kurali": "RepeatableSampler.sample_by_user_ids: used_ids = {hedef öğe} (satır başına). Kullanıcı geçmişi DIŞLANMAZ (get_used_ids boş set). Yerine koyarak örnekleme: tekrar eden negatif olabilir; skor matrisinde aynı sütuna yazıldığı için tekrarlar tek aday sayılır."
+  },
+  "negatif_tanisi": {
+    "toplam_negatif": 604000,
+    "kullanici_train_gecmisinde": 26737,
+    "oran": 0.04426655629139073,
+    "en_az_bir_negatifi_gecmiste_kullanici": 5021,
+    "n_kullanici": 6040,
+    "tekrar_eden_negatif": 8133,
+    "hedefe_esit_negatif": 0,
+    "padding_negatif": 0,
+    "ort_benzersiz_aday": 99.653,
+    "not": "Geçmiş = kullanıcının train bölümündeki öğeler (valid hedefinden önceki tüm etkileşimler)."
+  },
+  "full_gecmis_maskesi": null,
+  "kullanici_bazli_kontrol": {
+    "ndcg@10": 0.6117422290090999,
+    "hit@10": 0.8201986754966888,
+    "mrr@10": 0.5454905129822348,
+    "max_abs_fark_recbole": 4.2229009099892245e-05,
+    "top10_icinde_esit_skorlu": 0
+  },
+  "hedefpop_ceyrek_sinirlari_train_pop": [
+    275.75,
+    602.0,
+    1104.0
+  ],
+  "veri": {
+    "user_num": 6041,
+    "item_num": 3707,
+    "n_valid": 6040,
+    "veri_hazirlama_sn": 6.8
+  },
+  "ortam": {
+    "python": "3.9.6",
+    "torch": "2.8.0",
+    "recbole": "1.2.1",
+    "numpy": "1.26.4",
+    "platform": "macOS-26.6.2-arm64-arm-64bit",
+    "PYTHONHASHSEED": "0",
+    "deterministic": true
+  },
+  "sure": {
+    "toplam_sn": 62.1,
+    "valid_eval_sn": 54.28
+  }
+}

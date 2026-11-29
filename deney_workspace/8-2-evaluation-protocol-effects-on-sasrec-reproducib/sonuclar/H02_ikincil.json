@@ -1,0 +1,487 @@
+{
+  "olusturma": "2026-10-12T23:51:48",
+  "aciklama": "H02 (P1 LOO -> P2 global zamansal RS 8:1:1) ikincil analiz, n=3 (KAPANIŞ, v2 içe aktarım 2026-10-12). Kaynaklar sonuclar/h02-sonuc.zip (v1) + sonuclar/h02-sonuc-ver2.zip (v2, sha256 0d8fce2d...11fe). Yeniden eğitim yok, test çağrılmadı. s42 değeri metrics.json'dan; s42 .done yeniden damgası KULLANICI ONAYI BEKLİYOR.",
+  "kural5": {
+    "tanim": "kart H02 kural 5 (betikle): 3 seed ortalamasında |Δ|<0.003 saptanmadı; 0.003<=|Δ|<0.01 küçük etki (iddia çürüdü, etki var); |Δ|>=0.01 iddia tuttu",
+    "P2_ort_3seed": 0.1471,
+    "P1_ort_3seed": 0.142633,
+    "delta": 0.004467,
+    "delta_yuvarlanmamis_ornek": 0.004459,
+    "sinif": "KÜÇÜK ETKİ — ön-kayıtlı |Δ|>=0.01 iddiası ÇÜRÜDÜ, etki var (yön +)",
+    "ilk_rapor_sinirlari_ile_tutarlilik": "s1234=0.1465 ∈ [0.1421, 0.1631) -> sınıf ilk raporda öngörüldüğü gibi küçük etki",
+    "kosul": "s42 metrics.json değeri (0.1466) ile; .done yeniden damgası kullanıcı onayı bekliyor. s42 hariç tutulsa n=2 olur ve kural uygulanamaz."
+  },
+  "isaret_donusu": {
+    "ornek_ort_delta": 0.004467,
+    "ornek_ort_delta_GA95": [
+      -0.005279,
+      0.014113
+    ],
+    "kullanici_ort_P2": 0.1261,
+    "kullanici_ort_delta": -0.016533,
+    "kullanici_ort_delta_GA95": [
+      -0.02521,
+      -0.007773
+    ],
+    "kullanici_ort_delta_seed": {
+      "42": -0.0159,
+      "1234": -0.0174,
+      "2020": -0.0163
+    },
+    "yorum_yok": "betimsel; karar deney-tahlilci"
+  },
+  "kapilar": {
+    "asama1": "GEÇTİ (2026-10-09, yerel CPU)",
+    "asama2": "GEÇTİ (v1 yerel tekrarı; v2 Colab raporu v1 ile aynı)",
+    "asama3_yerel_WS": "İHLAL rc=2: yalnız ikincil_aralik s2020 egitim_sure_sn 9256.5 > 9000. min_kosum 3/3 OK, aralık 0.1471 ∈ [0.02, 0.1726] OK, s1234 4928.4 OK. s42 ikincil satırı kısa .done yüzünden sınanmadı.",
+    "asama3_s42_yeniden_damga_ile": "İHLAL rc=2 yalnız s2020; s42 egitim_sure_sn 8182.4 ∈ [600,9000] OK (sonuclar/beklenti-h02-p2-split-asama3.s42-yeniden-damga.md)",
+    "asama3_colab_v2": "İHLAL, aynı kurallar; tek fark ort süre sütunu (Colab s2020 .done = 43 s yeniden değerlendirme)"
+  },
+  "ihlal_kapanisi_beklenti_ihlali_md": {
+    "ihlal": "ikincil_aralik egitim_sure_sn ∈ [600, 9000] (kart bütçesi: 80 epoch x ~100 s ≈ 2.2 sa + kurulum); s2020 = 9256.5 s",
+    "kullanici_aciklamasi": "\"Colab kesintisi, sonucu etkilemiyor\"",
+    "hata_hipotezleri": {
+      "H-a kesinti süreyi şişirdi": "REDDEDİLDİ: egitim_sure_sn = Σ(egitim_sn+valid_sn) epoch_kaydi, her epoch bir kez (148 kayıt, tekrarsız, 0..147 bitişik); yarım kalan epoch ve oturum açılışları sayılmıyor. Toplam yeniden hesapla 9256.5, birebir.",
+      "H-b kod hatası (erken durdurma çalışmadı / epoch tekrar sayıldı)": "REDDEDİLDİ: üç koşumda da toplam_epoch = en_iyi_epoch + 12 (stopping_step 10 kuralıyla tutarlı: 91/103, 88/100, 136/148); argmax(epoch_kaydi) = en_iyi_epoch; T4 epoch süresi 78.45 s ön-uçuşla (78.95/79.11) aynı.",
+      "H-c epoch sayısı kart varsayımını aştı": "KABUL: kart 40-80 epoch varsaydı; s2020 148 epoch (en iyi 136). 148 epoch tümü T4'te olsaydı ≈11,611 s olurdu; A100 kısmı süreyi kısalttı. s42 103 epoch 8182 s, s1234 100 epoch 4928 s (90 epoch A100) aralıkta."
+    },
+    "metrik_gecerliligi_kanitlari": [
+      "Devam belirlenimciliği: s42 kesik1 epoch 95, epoch 94 checkpointinden son oturumda yeniden koşuldu: kayıp 2097.7063 ve valid 0.1452 birebir.",
+      "Değerlendirme belirlenimciliği: s2020 SASRec-best.pth 4 kez değerlendirildi (v1 394bb03ad72e A100, v2 3 kez 3f5d009faa96 A100-40GB): BILDIRIM metrikleri aynı, v1 ve son v2 valid_per_sample.csv bayt bayt aynı.",
+      "s1234 checkpoint sürekliliği: epoch_kaydi 0-9 kesik3 stdout ile kayıp/valid/süre birebir; son oturum \"devam ... epoch 10 (sürüyor)\" ile başladı.",
+      "Valid kümesi üç tam koşumda split json ile birebir; sızıntı 0."
+    ],
+    "sonuc": "İHLAL KAYDI KALIR, eşik gevşetilmedi. Kaynak bütçe varsayımı (epoch sayısı), kod/ölçüm hatası değil; metrik geçerliliğini etkilemez. §4(5) üç koşulu: (a) ilgili mekanizma (erken durdurma, süre sayacı) devrede ve ölçüldü, (b) ihlal sürüyor, (c) nedeni açıklandı. Kapanış onayı şef/deney-tahlilci."
+  },
+  "s42_damga": {
+    "durum": "özgün kısa .done yerinde; kopya .done.elle_yazilmis; şef yeniden damgası .done.yeniden (kaynak metrics.json + BILDIRIM). .done yerine geçmesi KULLANICI ONAYI BEKLİYOR.",
+    "tutarlilik": "stdout [h02] metrics == metrics.json; BILDIRIM 6 metrik == metrics.json; csv örnek-ort 0.146594 (fark −6e-06 = ornek_ndcg_resmi_farki); kullanıcı-ort 0.126018 eşit; epoch toplamı 8182.4 eşit"
+  },
+  "donanim": {
+    "s42": "Tesla T4, epoch 0-102 (tamamı)",
+    "s1234": "KARIŞIK: epoch 0-9 T4 (kesik3, makine ae8dbae2b9a8), epoch 10-99 A100-SXM4-40GB (makine 3f5d009faa96); en iyi 88 A100 kısmında. metrics cihaz alanı yalnız son oturum.",
+    "s2020": "KARIŞIK: epoch 0-75 T4, 76-147 A100-SXM4-40GB; en iyi 136 A100 kısmında",
+    "baglam_H03": "H03 P1 L=50 donanım-eşli kol: A100-SXM4-80GB − T4 = −0.0005 [−0.0024, +0.0015] (sonuclar/H03_ikincil.json); P1, tüm eğitim A100, farklı A100 modeli -> yalnız bağlam",
+    "gozlem": "n=3 ile donanım etkisi ayrıştırılamaz; saf T4 s42 (0.1466) diğer iki seed arasında (0.1465, 0.1482)."
+  },
+  "butce": {
+    "kart_tahmini": 5.1,
+    "ust_sinir": 7.0,
+    "harcanan_epoch_toplami_sn": 23537,
+    "harcanan_saat_yaklasik": 6.54,
+    "not": "ön-uçuş 1040.5 + s42 8182.4 + s1234 4928.4 + s2020 9256.5 + v2 yeniden değerlendirme ~129 s; kurulum ve kaybolan yarım epoch hariç alt sınır. A100 kısmı sayesinde üst sınırın altında; kullanıcı 7.0 aşımını önceden onaylı saymıştı (karar 2026-10-12)."
+  },
+  "v1_teshis_s1234": {
+    "sonuc": "H02_P2_tam_s1234 TAMAMLANMADI. Kullanıcının bildirdiği 0.1466 (s1234) ve 0.1452 (s42) zip dosyalarıyla desteklenmiyor.",
+    "kanit": [
+      "runs_kesik/H02_P2_tam_s1234_kesik1, _kesik2: rc=97 GPU yok (2026-10-09 12:49/12:50, kosum.py damgası).",
+      "runs_kesik/H02_P2_tam_s1234_kesik3: 19:08:37 başladı, epoch 0-9 eğitildi (en iyi valid 0.1300 epoch 8; son epoch 9 0.1298), KeyboardInterrupt; .done yok.",
+      "zip runs/H02_P2_tam_s1234 (yerelde runs_kesik/H02_P2_tam_s1234_kesik4): 19:23:11 başladı, ~15 s sonra veri hazırlığında (data_augmentation) KeyboardInterrupt; tek bir epoch yok; metrics.json, valid_per_sample.csv, h02_ayrinti.json yok; .pid duruyor (kosum.py bitişte .pid siler).",
+      "Aynı klasördeki .done = {\"rc\": 0, \"metrics\": {\"val_ndcg@10\": 0.1452}} (46 bayt). kosum.py biçimi değil (sure_sn, bitis, metrics_var yok). Yazılma ~19:24:04, s2020 yeniden başlatmasıyla aynı saniye. BILDIRIM.log'da s1234 için BİTTİ satırı yok.",
+      "0.1452 değeri s42 tam koşumunun epoch 95 ve 96 ara valid skorudur (kesik1 ve son oturum stdout); s1234'ün hiçbir çıktısında geçmez.",
+      "H02_P2_tam_s42/.done da 19:23:46'da aynı kısa biçimle üzerine yazılmış ({\"rc\":0,\"metrics\":{\"val_ndcg@10\":0.1466}}); kosum.py'nin 19:08:35 damgası (BILDIRIM: BİTTİ rc=0 sure=688.5s) kaybolmuş. s42 değeri metrics.json ile tutarlı.",
+      "Kullanıcı sayıları seed etiketleri yer değiştirmiş halde: dosyalarda s42 = 0.1466 (metrics.json), 0.1452 yalnız s1234'ün elle yazılmış .done'unda. Ort 0.1467 ± 0.0015 bu üç sayının ortalaması; Colab aşama 3 kapısı da sahte damgayı saydı (n=3, ort süre 242.2 = (0+0+726.5)/3)."
+    ],
+    "colab_drive_yolu": "/content/drive/MyDrive/Colab Notebooks/yzl516_h02/ws (defterdeki KOK MyDrive/yzl516_h02 değil)"
+  },
+  "v1_kapilar": {
+    "asama1": "GEÇTİ (2026-10-09, yerel CPU; sonuclar/beklenti-h02-p2-split-asama1.md)",
+    "asama2_yerel": "GEÇTİ rc=0 (kök: zip runs/ onucus 4 koşum; baseline_kisa adları H03 ile çakıştığı için WS dışında birleştirilmiş kökte koşuldu) — Colab raporuyla aynı (yalnız satır sırası)",
+    "asama3_yerel": "İHLAL rc=2: min_kosum UYARI (2/3) + ikincil_aralik İHLAL (s2020 egitim_sure_sn 9256.5 > 9000). s42 egitim_sure_sn 8182.4 (metrics.json) aralıkta ama kısa .done yüzünden kapı bu satırı sınamadı.",
+    "asama3_colab": "İHLAL (s2020 9256 > 9000); sahte s1234 damgası sayıldığı için min_kosum OK görünüyordu. Yerel betik sahte damga dahil edildiğinde Colab raporunu satır sırası dışında birebir üretti.",
+    "kill4_butce_onucus_epoch_sure_sn": {
+      "H02_P2_s42": 78.95,
+      "H02_P2_s1234": 79.11,
+      "esik": 105,
+      "sonuc": "geçti"
+    }
+  },
+  "float32_kesit_denetimi": {
+    "soru": "P2 global kesiti ham int saniyeyle mi, RecBole float32 sıralamasıyla mı yapılıyor? (koordinatör, K3.5 hata-analizi P2 bulgusu)",
+    "cevap": "float32 ile. scripts/h02_egit.py RecBole create_dataset/data_preparation kullanıyor; data/splits/ml-1m_P2_TO_RS811.json da RecBole build() çıktısından (veri_hazirla.build_protocol) üretilip ham saniye sonradan (user,item) birleştirmesiyle eklenmiş (attach_true_ts). Colab valid kümesi split json ile birebir aynı.",
+    "olcum": {
+      "hedef_sayisi": {
+        "train": 795337,
+        "valid": 99416,
+        "test": 99416
+      },
+      "kullanici_ilk_etkilesim_hedef_degil": 6040,
+      "bunlardan_ham_ts_valid_baslangicindan_sonra": 637,
+      "train_valid": {
+        "tv_ham_max_once": 975777795,
+        "tv_ham_min_sonra": 975777795,
+        "once_kumede_sonra_kumenin_min_ham_sn_sinden_buyuk": 0,
+        "sonra_kumede_once_kumenin_max_ham_sn_sinden_kucuk": 0,
+        "ideal_ham_kesit_saniyesi": 975777795,
+        "yanlis_taraf_once_kumede_(ham>t*)": 0,
+        "yanlis_taraf_sonra_kumede_(ham<t*)": 0,
+        "sinir_saniyesinde_es_(belirsiz)": 6,
+        "float32_once_max_<=_sonra_min": true,
+        "sinir_float32_kovasini_paylasan_satir": 10
+      },
+      "valid_test": {
+        "vt_ham_max_once": 978144538,
+        "vt_ham_min_sonra": 978144489,
+        "once_kumede_sonra_kumenin_min_ham_sn_sinden_buyuk": 1,
+        "sonra_kumede_once_kumenin_max_ham_sn_sinden_kucuk": 2,
+        "ideal_ham_kesit_saniyesi": 978144489,
+        "yanlis_taraf_once_kumede_(ham>t*)": 1,
+        "yanlis_taraf_sonra_kumede_(ham<t*)": 0,
+        "sinir_saniyesinde_es_(belirsiz)": 1,
+        "float32_once_max_<=_sonra_min": true,
+        "sinir_float32_kovasini_paylasan_satir": 4
+      }
+    },
+    "yanlis_taraftaki_valid_hedefi": {
+      "ornek": [
+        [
+          26,
+          350
+        ]
+      ],
+      "sayi": 1,
+      "ham_ts": 978144538,
+      "test_ham_min": 978144489,
+      "ndcg_s42_s2020": {
+        "42": [
+          "0.0",
+          "40",
+          978144538
+        ],
+        "2020": [
+          "0.0",
+          "90",
+          978144538
+        ]
+      }
+    },
+    "kullanici_ici_float32_esi_olan_valid_hedefi": {
+      "sayi": 92743,
+      "oran": 0.9329,
+      "anlam": "bu hedeflerin girdi dizisindeki konumu (ve eşlerin sırası) ham saniyeyle değil dosya sırasıyla belirleniyor; kesiti değil girdi sırasını etkiler (P1 ile aynı mekanizma)"
+    },
+    "yontem": "hedef = kullanıcının ilk etkileşimi dışındaki satırlar (RecBole sırası: float32, eşitlikte dosya sırası). İdeal ham kesit: aynı küme boylarıyla ham saniyeye göre kararlı sıralama; sınır saniyesindeki eşler belirsiz sayıldı. Test listesinden yalnız zaman damgası okundu, test metriği yok."
+  },
+  "devam_belirlenimcilik": "s42: kesik1 epoch 95 (kayıp 2097.7063, valid 0.1452) son oturumda epoch 94 checkpoint'inden yeniden koşuldu: kayıp ve valid birebir aynı. Epoch 0 kaybı ön-uçuş ve tam koşumlarda aynı seed için aynı (s42 2756.1766, s1234 2755.7475). s2020'de oturum sınırlarında örtüşen epoch yok, sınanamadı.",
+  "seed": {
+    "42": {
+      "ornek_ort_ndcg": 0.146594,
+      "resmi_val_ndcg@10": 0.1466,
+      "kullanici_ort_ndcg": 0.126018,
+      "resmi_kullanici_ort": 0.126018,
+      "hit@10": 0.275931,
+      "resmi_hit@10": 0.2759,
+      "resmi_mrr@10": 0.1074,
+      "en_iyi_epoch": 91,
+      "toplam_epoch": 103,
+      "cihaz_metrics": "Tesla T4",
+      "devam_sayisi": 1,
+      "egitim_sure_sn": 8182.4,
+      "epoch_sure_sn": 79.44,
+      "tepe_bellek_mb": 1918,
+      "param_sayisi": 340544,
+      "esit_skor_ornek": 2
+    },
+    "1234": {
+      "ornek_ort_ndcg": 0.146479,
+      "resmi_val_ndcg@10": 0.1465,
+      "kullanici_ort_ndcg": 0.12662,
+      "resmi_kullanici_ort": 0.12662,
+      "hit@10": 0.276957,
+      "resmi_hit@10": 0.277,
+      "resmi_mrr@10": 0.1069,
+      "en_iyi_epoch": 88,
+      "toplam_epoch": 100,
+      "cihaz_metrics": "NVIDIA A100-SXM4-40GB",
+      "devam_sayisi": 1,
+      "egitim_sure_sn": 4928.4,
+      "epoch_sure_sn": 49.28,
+      "tepe_bellek_mb": 1918,
+      "param_sayisi": 340544,
+      "esit_skor_ornek": 1
+    },
+    "2020": {
+      "ornek_ort_ndcg": 0.148202,
+      "resmi_val_ndcg@10": 0.1482,
+      "kullanici_ort_ndcg": 0.125662,
+      "resmi_kullanici_ort": 0.125662,
+      "hit@10": 0.277762,
+      "resmi_hit@10": 0.2778,
+      "resmi_mrr@10": 0.1089,
+      "en_iyi_epoch": 136,
+      "toplam_epoch": 148,
+      "cihaz_metrics": "NVIDIA A100-SXM4-40GB",
+      "devam_sayisi": 3,
+      "egitim_sure_sn": 9256.5,
+      "epoch_sure_sn": 62.54,
+      "tepe_bellek_mb": 1918,
+      "param_sayisi": 340544,
+      "esit_skor_ornek": 0
+    }
+  },
+  "denetim": {
+    "valid_ornek_csv": 99416,
+    "valid_ornek_split": 99416,
+    "kume_esit": true,
+    "onucus_s42_kume_esit": true,
+    "onucus_s1234_kume_esit": true,
+    "girdi_uzunlugu_float32_es_araliginda": 99416,
+    "girdi_uzunlugu_dagilimi": {
+      "<50": 26613,
+      "=50": 72803
+    }
+  },
+  "ornek_dagilimi": {
+    "P2_valid_ornek": 99416,
+    "P2_valid_kullanici": 1135,
+    "P1_valid_ornek": 6040,
+    "P1_valid_kullanici": 6040,
+    "kullanici_basina_ornek_min_q25_medyan_ort_q75_maks": [
+      1,
+      11.5,
+      40.0,
+      87.59,
+      107.0,
+      1098
+    ],
+    "en_aktif_%10_kullanicinin_ornek_payi": 0.4598,
+    "en_aktif_%1_kullanicinin_ornek_payi": 0.1006,
+    "tek_ornekli_kullanici": 59
+  },
+  "ana": {
+    "P2_seed_degerleri": {
+      "42": 0.1466,
+      "1234": 0.1465,
+      "2020": 0.1482
+    },
+    "P2_ort_std": [
+      0.1471,
+      0.000954
+    ],
+    "P2_kullanici_ort_seed": {
+      "42": 0.126018,
+      "1234": 0.12662,
+      "2020": 0.125662
+    },
+    "P2_ornek_ort_3seed_yuvarlanmamis": 0.147092,
+    "P2_ornek_ort_GA95_kullanici_bootstrap": [
+      0.140136,
+      0.154252
+    ],
+    "P2_kullanici_ort_3seed": 0.1261,
+    "P2_kullanici_ort_GA95": [
+      0.1203,
+      0.132111
+    ],
+    "P1_seed_degerleri": {
+      "42": 0.1419,
+      "1234": 0.144,
+      "2020": 0.142
+    },
+    "P1_ort_3seed": 0.142633,
+    "P1_kullanici_ort_3seed_yuvarlanmamis": 0.142633,
+    "P1_GA95": [
+      0.13622,
+      0.149081
+    ]
+  },
+  "delta": {
+    "tanim": "kart H02 kural 5: |mean3(val_P2) - mean3(val_P1)|, n=3",
+    "P2n3_eksi_P1n3": 0.004467,
+    "seed_esli_P2_eksi_P1": {
+      "42": 0.0047,
+      "1234": 0.0025,
+      "2020": 0.0062
+    },
+    "seed_esli_ort": 0.004467,
+    "P2_eksi_P1_ayni_seedler": 0.004467,
+    "GA95_bagimsiz_bootstrap_ornekort_eksi_P1": [
+      -0.005279,
+      0.014113
+    ],
+    "GA95_bagimsiz_bootstrap_kullaniciort_eksi_P1": [
+      -0.02521,
+      -0.007773
+    ],
+    "not_GA": "P1 ve P2 valid kümeleri farklı birimler (kullanıcı başına 1 hedef / zaman dilimi); GA bağımsız kullanıcı bootstrap, seed varyansı dahil değil"
+  },
+  "ayristirma_betimsel": {
+    "aciklama": "P2 örnek-ort − P1 (6,040) = [P2 örnek-ort − P2 kullanıcı-ort] (ağırlık) + [P2 kullanıcı-ort − P1 aynı 1,135 kullanıcı] (bölme/zaman/train, sabit popülasyon) + [P1 1,135 − P1 6,040] (popülasyon). 3 seed P2, 3 seed P1. Post-hoc, kartın ablasyonu değil.",
+    "toplam": 0.004458,
+    "agirlik_ornek_vs_kullanici": 0.020992,
+    "bolme_sabit_populasyon": 0.01529,
+    "bolme_sabit_populasyon_GA95_esli": [
+      0.001203,
+      0.029121
+    ],
+    "populasyon": -0.031823,
+    "P1_1135_kullanici": 0.11081,
+    "P1_diger_4905_kullanici": 0.149997
+  },
+  "gecmis_kovasi_P2": {
+    "le50": {
+      "n_ornek": 28164,
+      "n_kullanici": 697,
+      "ndcg_ornek_ort_3seed": 0.173454,
+      "seed": {
+        "42": 0.172367,
+        "1234": 0.173372,
+        "2020": 0.174623
+      }
+    },
+    "51_200": {
+      "n_ornek": 37075,
+      "n_kullanici": 603,
+      "ndcg_ornek_ort_3seed": 0.147097,
+      "seed": {
+        "42": 0.146741,
+        "1234": 0.146571,
+        "2020": 0.147979
+      }
+    },
+    "gt200": {
+      "n_ornek": 34177,
+      "n_kullanici": 387,
+      "ndcg_ornek_ort_3seed": 0.125361,
+      "seed": {
+        "42": 0.125196,
+        "1234": 0.124217,
+        "2020": 0.126671
+      }
+    },
+    "tanim": "örnek anındaki geçmiş = kullanıcının hedeften float32 zaman damgasında (RecBole sırası) KESİN önce gelen etkileşim sayısı (alt sınır; float32 eşleri hariç). girdi_uzunlugu 99,416 örneğin hepsinde [min(alt,50), min(üst,50)] eş aralığında"
+  },
+  "gecmis_kovasi_P1": {
+    "le50": {
+      "n_kullanici": 1874,
+      "ndcg_3seed": 0.176568
+    },
+    "51_200": {
+      "n_kullanici": 2605,
+      "ndcg_3seed": 0.145932
+    },
+    "gt200": {
+      "n_kullanici": 1561,
+      "ndcg_3seed": 0.096389
+    }
+  },
+  "aktivite_ceyrek_P2": {
+    "Q1": {
+      "valid_ornek_araligi": [
+        1,
+        11
+      ],
+      "n_kullanici": 284,
+      "ornek_payi": 0.0114,
+      "ndcg_ornek_ort": 0.067664,
+      "ndcg_kullanici_ort": 0.053712,
+      "P1_ayni_kullanicilar_3seed": 0.07193
+    },
+    "Q2": {
+      "valid_ornek_araligi": [
+        12,
+        40
+      ],
+      "n_kullanici": 287,
+      "ornek_payi": 0.0732,
+      "ndcg_ornek_ort": 0.148624,
+      "ndcg_kullanici_ort": 0.14374,
+      "P1_ayni_kullanicilar_3seed": 0.143878
+    },
+    "Q3": {
+      "valid_ornek_araligi": [
+        41,
+        107
+      ],
+      "n_kullanici": 281,
+      "ornek_payi": 0.1914,
+      "ndcg_ornek_ort": 0.159171,
+      "ndcg_kullanici_ort": 0.158222,
+      "P1_ayni_kullanicilar_3seed": 0.119998
+    },
+    "Q4": {
+      "valid_ornek_araligi": [
+        108,
+        1098
+      ],
+      "n_kullanici": 283,
+      "ornek_payi": 0.724,
+      "ndcg_ornek_ort": 0.144991,
+      "ndcg_kullanici_ort": 0.148959,
+      "P1_ayni_kullanicilar_3seed": 0.107169
+    },
+    "tanim": "çeyrek = kullanıcının P2 valid penceresindeki örnek sayısı (1,135 kullanıcı üzerinde)"
+  },
+  "soguk_hedef": {
+    "train_satir": 800740,
+    "train_hedef_sayisi_(kullanici_ilk_etkilesimi_haric)": 795337,
+    "valid_hedefi_train_hedeflerinde_yok": 17,
+    "valid_hedefi_train_hic_yok": 17,
+    "ndcg_soguk_hedef_3seed": 0.0,
+    "manifest": 17
+  },
+  "epoch_kaydi": {
+    "42": {
+      "bitisik_0_N": true,
+      "argmax_epoch": 91,
+      "argmax_deger": 0.1466,
+      "metrics_en_iyi_epoch": 91,
+      "T4_epoch_sayisi": 103,
+      "T4_epoch_araligi": [
+        0,
+        102
+      ],
+      "T4_ort_egitim_sn": 76.78,
+      "A100_epoch_sayisi": 0,
+      "A100_epoch_araligi": null,
+      "A100_ort_egitim_sn": null,
+      "valid_epoch_75": 0.1455,
+      "valid_son": 0.1465
+    },
+    "1234": {
+      "bitisik_0_N": true,
+      "argmax_epoch": 88,
+      "argmax_deger": 0.1465,
+      "metrics_en_iyi_epoch": 88,
+      "T4_epoch_sayisi": 10,
+      "T4_epoch_araligi": [
+        0,
+        9
+      ],
+      "T4_ort_egitim_sn": 76.14,
+      "A100_epoch_sayisi": 90,
+      "A100_epoch_araligi": [
+        10,
+        99
+      ],
+      "A100_ort_egitim_sn": 44.84,
+      "valid_epoch_75": 0.1446,
+      "valid_son": 0.1453
+    },
+    "2020": {
+      "bitisik_0_N": true,
+      "argmax_epoch": 136,
+      "argmax_deger": 0.1482,
+      "metrics_en_iyi_epoch": 136,
+      "T4_epoch_sayisi": 76,
+      "T4_epoch_araligi": [
+        0,
+        75
+      ],
+      "T4_ort_egitim_sn": 75.8,
+      "A100_epoch_sayisi": 72,
+      "A100_epoch_araligi": [
+        76,
+        147
+      ],
+      "A100_ort_egitim_sn": 44.6,
+      "valid_epoch_75": 0.1445,
+      "valid_son": 0.1472
+    }
+  },
+  "_bootstrap": {
+    "B": 10000,
+    "rng_seed": 20261012,
+    "birim": "kullanıcı (P2: kullanıcı kümelemeli, örnek-ort = Σ/Σ)"
+  }
+}

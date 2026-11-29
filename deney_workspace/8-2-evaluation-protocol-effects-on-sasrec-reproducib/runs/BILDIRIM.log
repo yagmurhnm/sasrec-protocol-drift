@@ -1,0 +1,231 @@
+2026-10-09T11:52:34 BAŞLADI baseline_ithal_s42 pid=30172 varyant=baseline seed=42
+2026-10-09T11:52:45 BİTTİ baseline_ithal_s42 rc=0 sure=10.3s val_ndcg@10=0.1419, val_hit@10=0.2715, val_recall@10=0.2715, val_mrr@10=0.1027, val_precision@10=0.0272, egitim_sure_sn=None
+2026-10-09T11:52:45 BAŞLADI baseline_ithal_s1234 pid=30187 varyant=baseline seed=1234
+2026-10-09T11:52:55 BİTTİ baseline_ithal_s1234 rc=0 sure=10.3s val_ndcg@10=0.144, val_hit@10=0.272, val_recall@10=0.272, val_mrr@10=0.1052, val_precision@10=0.0272, egitim_sure_sn=None
+2026-10-09T11:52:55 BAŞLADI baseline_ithal_s2020 pid=30201 varyant=baseline seed=2020
+2026-10-09T11:53:06 BİTTİ baseline_ithal_s2020 rc=0 sure=10.5s val_ndcg@10=0.142, val_hit@10=0.2717, val_recall@10=0.2717, val_mrr@10=0.1026, val_precision@10=0.0272, egitim_sure_sn=None
+2026-10-09T12:06:54 BAŞLADI H02_P2_duman_s2020 pid=30645 varyant=H02_P2 seed=2020
+2026-10-09T12:08:34 BAŞLADI h01a1_full_s42 pid=30721 varyant=baseline_full_reeval seed=42
+2026-10-09T12:08:46 BİTTİ h01a1_full_s42 rc=0 sure=11.3s val_ndcg@10=0.1419, val_hit@10=0.2715, val_recall@10=0.2715, val_mrr@10=0.1027, val_precision@10=0.0272, egitim_sure_sn=None
+2026-10-09T12:08:57 BAŞLADI h01a1_uni100_s42 pid=30745 varyant=H01_uni100 seed=42
+2026-10-09T12:10:01 BİTTİ h01a1_uni100_s42 rc=0 sure=64.2s val_ndcg@10=0.6088, val_hit@10=0.8166, val_recall@10=0.8166, val_mrr@10=0.5426, val_precision@10=0.0817, egitim_sure_sn=None
+2026-10-09T12:10:09 BAŞLADI h01a1_pop100_s42 pid=30781 varyant=H01_pop100 seed=42
+2026-10-09T12:11:14 BİTTİ h01a1_pop100_s42 rc=0 sure=65.1s val_ndcg@10=0.4799, val_hit@10=0.7081, val_recall@10=0.7081, val_mrr@10=0.408, val_precision@10=0.0708, egitim_sure_sn=None
+2026-10-09T12:11:47 BAŞLADI h01a2_full_s42 pid=30829 varyant=baseline_full_reeval seed=42
+2026-10-09T12:11:58 BİTTİ h01a2_full_s42 rc=0 sure=11.0s val_ndcg@10=0.1419, val_hit@10=0.2715, val_recall@10=0.2715, val_mrr@10=0.1027, val_precision@10=0.0272, egitim_sure_sn=None
+2026-10-09T12:11:58 BAŞLADI h01a2_uni100_s42 pid=30841 varyant=H01_uni100 seed=42
+2026-10-09T12:13:02 BİTTİ h01a2_uni100_s42 rc=0 sure=64.1s val_ndcg@10=0.6088, val_hit@10=0.8166, val_recall@10=0.8166, val_mrr@10=0.5426, val_precision@10=0.0817, egitim_sure_sn=None
+2026-10-09T12:13:02 BAŞLADI h01a2_pop100_s42 pid=30867 varyant=H01_pop100 seed=42
+2026-10-09T12:14:11 BİTTİ H02_P2_duman_s2020 rc=0 sure=437.0s val_recall@10=0.1316, val_mrr@10=0.0444, val_ndcg@10=0.0645, val_hit@10=0.1316, val_precision@10=0.0132, val_ndcg@10_kullanici_ort=0.064706
+2026-10-09T12:14:11 BAŞLADI baseline_duman_s2020 pid=30897 varyant=baseline seed=2020
+2026-10-09T12:14:11 BİTTİ h01a2_pop100_s42 rc=0 sure=68.9s val_ndcg@10=0.4799, val_hit@10=0.7081, val_recall@10=0.7081, val_mrr@10=0.408, val_precision@10=0.0708, egitim_sure_sn=None
+2026-10-09T12:14:33 BAŞLADI h01a2_full_s1234 pid=30922 varyant=baseline_full_reeval seed=1234
+2026-10-09T12:14:44 BİTTİ h01a2_full_s1234 rc=0 sure=10.9s val_ndcg@10=0.144, val_hit@10=0.272, val_recall@10=0.272, val_mrr@10=0.1052, val_precision@10=0.0272, egitim_sure_sn=None
+2026-10-09T12:14:44 BAŞLADI h01a2_uni100_s1234 pid=30931 varyant=H01_uni100 seed=1234
+2026-10-09T12:15:49 BİTTİ h01a2_uni100_s1234 rc=0 sure=64.1s val_ndcg@10=0.6111, val_hit@10=0.8197, val_recall@10=0.8197, val_mrr@10=0.5445, val_precision@10=0.082, egitim_sure_sn=None
+2026-10-09T12:15:49 BAŞLADI h01a2_pop100_s1234 pid=30959 varyant=H01_pop100 seed=1234
+2026-10-09T12:16:54 BİTTİ h01a2_pop100_s1234 rc=0 sure=65.0s val_ndcg@10=0.4837, val_hit@10=0.7078, val_recall@10=0.7078, val_mrr@10=0.4132, val_precision@10=0.0708, egitim_sure_sn=None
+2026-10-09T12:17:16 BAŞLADI h01a2_full_s2020 pid=31011 varyant=baseline_full_reeval seed=2020
+2026-10-09T12:17:27 BİTTİ h01a2_full_s2020 rc=0 sure=10.8s val_ndcg@10=0.142, val_hit@10=0.2717, val_recall@10=0.2717, val_mrr@10=0.1026, val_precision@10=0.0272, egitim_sure_sn=None
+2026-10-09T12:17:27 BAŞLADI h01a2_uni100_s2020 pid=31021 varyant=H01_uni100 seed=2020
+2026-10-09T12:18:32 BİTTİ h01a2_uni100_s2020 rc=0 sure=64.3s val_ndcg@10=0.6117, val_hit@10=0.8202, val_recall@10=0.8202, val_mrr@10=0.5455, val_precision@10=0.082, egitim_sure_sn=None
+2026-10-09T12:18:32 BAŞLADI h01a2_pop100_s2020 pid=31058 varyant=H01_pop100 seed=2020
+2026-10-09T12:19:36 BİTTİ h01a2_pop100_s2020 rc=0 sure=64.1s val_ndcg@10=0.4859, val_hit@10=0.7078, val_recall@10=0.7078, val_mrr@10=0.4162, val_precision@10=0.0708, egitim_sure_sn=None
+2026-10-09T12:20:46 BAŞLADI h01a3_full_s42 pid=31153 varyant=baseline_full_reeval seed=42
+2026-10-09T12:20:57 BİTTİ h01a3_full_s42 rc=0 sure=10.8s val_ndcg@10=0.1419, val_hit@10=0.2715, val_recall@10=0.2715, val_mrr@10=0.1027, val_precision@10=0.0272, egitim_sure_sn=None
+2026-10-09T12:20:57 BAŞLADI h01a3_uni100_s42 pid=31169 varyant=H01_uni100 seed=42
+2026-10-09T12:22:02 BİTTİ h01a3_uni100_s42 rc=0 sure=64.1s val_ndcg@10=0.6088, val_hit@10=0.8166, val_recall@10=0.8166, val_mrr@10=0.5426, val_precision@10=0.0817, egitim_sure_sn=None
+2026-10-09T12:22:02 BAŞLADI h01a3_pop100_s42 pid=31202 varyant=H01_pop100 seed=42
+2026-10-09T12:23:05 BİTTİ baseline_duman_s2020 rc=0 sure=534.3s val_recall@10=0.1432, val_mrr@10=0.0488, val_ndcg@10=0.0706, val_hit@10=0.1432, val_precision@10=0.0143, val_ndcg@10_kullanici_ort=0.070626
+2026-10-09T12:23:07 BİTTİ h01a3_pop100_s42 rc=0 sure=65.0s val_ndcg@10=0.4799, val_hit@10=0.7081, val_recall@10=0.7081, val_mrr@10=0.408, val_precision@10=0.0708, egitim_sure_sn=None
+2026-10-09T12:23:10 BAŞLADI h01a3_full_s1234 pid=31259 varyant=baseline_full_reeval seed=1234
+2026-10-09T12:23:19 BİTTİ h01a3_full_s1234 rc=0 sure=9.3s val_ndcg@10=0.144, val_hit@10=0.272, val_recall@10=0.272, val_mrr@10=0.1052, val_precision@10=0.0272, egitim_sure_sn=None
+2026-10-09T12:23:19 BAŞLADI h01a3_uni100_s1234 pid=31271 varyant=H01_uni100 seed=1234
+2026-10-09T12:24:20 BİTTİ h01a3_uni100_s1234 rc=0 sure=60.7s val_ndcg@10=0.6111, val_hit@10=0.8197, val_recall@10=0.8197, val_mrr@10=0.5445, val_precision@10=0.082, egitim_sure_sn=None
+2026-10-09T12:24:20 BAŞLADI h01a3_pop100_s1234 pid=31298 varyant=H01_pop100 seed=1234
+2026-10-09T12:25:15 BİTTİ h01a3_pop100_s1234 rc=0 sure=55.3s val_ndcg@10=0.4837, val_hit@10=0.7078, val_recall@10=0.7078, val_mrr@10=0.4132, val_precision@10=0.0708, egitim_sure_sn=None
+2026-10-09T12:25:23 BAŞLADI h01a3_full_s2020 pid=31355 varyant=baseline_full_reeval seed=2020
+2026-10-09T12:25:32 BİTTİ h01a3_full_s2020 rc=0 sure=9.0s val_ndcg@10=0.142, val_hit@10=0.2717, val_recall@10=0.2717, val_mrr@10=0.1026, val_precision@10=0.0272, egitim_sure_sn=None
+2026-10-09T12:25:32 BAŞLADI h01a3_uni100_s2020 pid=31364 varyant=H01_uni100 seed=2020
+2026-10-09T12:26:27 BİTTİ h01a3_uni100_s2020 rc=0 sure=55.3s val_ndcg@10=0.6117, val_hit@10=0.8202, val_recall@10=0.8202, val_mrr@10=0.5455, val_precision@10=0.082, egitim_sure_sn=None
+2026-10-09T12:26:27 BAŞLADI h01a3_pop100_s2020 pid=31380 varyant=H01_pop100 seed=2020
+2026-10-09T12:27:23 BİTTİ h01a3_pop100_s2020 rc=0 sure=55.5s val_ndcg@10=0.4859, val_hit@10=0.7078, val_recall@10=0.7078, val_mrr@10=0.4162, val_precision@10=0.0708, egitim_sure_sn=None
+2026-10-12T18:19:46 BAŞLADI baseline_L50_uni100_s42 pid=5458 varyant=baseline_L50_uni100 seed=42
+2026-10-12T18:20:39 BİTTİ baseline_L50_uni100_s42 rc=0 sure=53.2s val_ndcg@10=0.6102, val_hit@10=0.8184, val_recall@10=0.8184, val_mrr@10=0.5439, val_precision@10=0.0818, egitim_sure_sn=None
+2026-10-12T18:20:39 BAŞLADI baseline_L50_uni100_s1234 pid=5473 varyant=baseline_L50_uni100 seed=1234
+2026-10-12T18:21:32 BİTTİ baseline_L50_uni100_s1234 rc=0 sure=53.5s val_ndcg@10=0.6072, val_hit@10=0.8159, val_recall@10=0.8159, val_mrr@10=0.5409, val_precision@10=0.0816, egitim_sure_sn=None
+2026-10-12T18:21:32 BAŞLADI baseline_L50_uni100_s2020 pid=5494 varyant=baseline_L50_uni100 seed=2020
+2026-10-12T18:22:26 BİTTİ baseline_L50_uni100_s2020 rc=0 sure=53.6s val_ndcg@10=0.6047, val_hit@10=0.8129, val_recall@10=0.8129, val_mrr@10=0.5386, val_precision@10=0.0813, egitim_sure_sn=None
+2026-10-12T18:25:34 BAŞLADI H03_len200_uni100_s42 pid=5570 varyant=H03_len200_uni100 seed=42
+2026-10-12T18:29:06 BİTTİ H03_len200_uni100_s42 rc=0 sure=212.2s val_ndcg@10=0.6105, val_hit@10=0.823, val_recall@10=0.823, val_mrr@10=0.543, val_precision@10=0.0823, egitim_sure_sn=None
+2026-10-12T18:29:06 BAŞLADI H03_len200_uni100_s1234 pid=5607 varyant=H03_len200_uni100 seed=1234
+2026-10-12T18:32:40 BİTTİ H03_len200_uni100_s1234 rc=0 sure=213.5s val_ndcg@10=0.6053, val_hit@10=0.8194, val_recall@10=0.8194, val_mrr@10=0.5373, val_precision@10=0.0819, egitim_sure_sn=None
+2026-10-12T18:32:40 BAŞLADI H03_len200_uni100_s2020 pid=5649 varyant=H03_len200_uni100 seed=2020
+2026-10-12T18:36:17 BİTTİ H03_len200_uni100_s2020 rc=0 sure=217.4s val_ndcg@10=0.6077, val_hit@10=0.8161, val_recall@10=0.8161, val_mrr@10=0.5415, val_precision@10=0.0816, egitim_sure_sn=None
+2026-10-12T22:53:04 BAŞLADI baseline_ithal-test_full_s42 pid=10558 varyant=baseline_ithal_full-test seed=42
+2026-10-12T22:53:16 BİTTİ baseline_ithal-test_full_s42 rc=0 sure=12.0s test_ndcg@10=0.1333, test_hit@10=0.2508, test_mrr@10=0.0973, test_recall@10=0.2508, test_precision@10=0.0251, test_ndcg@10_kullanici_bazli=0.133271
+2026-10-12T22:53:16 BAŞLADI baseline_ithal-test_maskeli_s42 pid=10573 varyant=baseline_ithal_maskeli-test seed=42
+2026-10-12T22:53:28 BİTTİ baseline_ithal-test_maskeli_s42 rc=0 sure=11.8s test_ndcg@10=0.18089176608429172, test_hit@10=0.30612582781456954, test_mrr@10=0.1424120282770945, test_recall@10=0.30612582781456954, kontrol_test_ndcg@10_maskesiz=0.1333, test_ndcg@10_kullanici_bazli=0.180892
+2026-10-12T22:53:28 BAŞLADI baseline_ithal-test_pop100_s42 pid=10596 varyant=baseline_ithal_pop100-test seed=42
+2026-10-12T22:55:13 BİTTİ baseline_ithal-test_pop100_s42 rc=0 sure=105.5s test_ndcg@10=0.4533, test_hit@10=0.6689, test_mrr@10=0.3857, test_recall@10=0.6689, test_precision@10=0.0669, test_ndcg@10_kullanici_bazli=0.453339
+2026-10-12T22:55:13 BAŞLADI baseline_ithal-test_uni100_s42 pid=10629 varyant=baseline_ithal_uni100-test seed=42
+2026-10-12T22:56:59 BİTTİ baseline_ithal-test_uni100_s42 rc=0 sure=105.9s test_ndcg@10=0.5756, test_hit@10=0.7829, test_mrr@10=0.5099, test_recall@10=0.7829, test_precision@10=0.0783, test_ndcg@10_kullanici_bazli=0.57564
+2026-10-12T22:56:59 BAŞLADI baseline_L50-test_full_s42 pid=10659 varyant=baseline_L50_full-test seed=42
+2026-10-12T22:57:10 BİTTİ baseline_L50-test_full_s42 rc=0 sure=11.1s test_ndcg@10=0.1379, test_hit@10=0.2583, test_mrr@10=0.1013, test_recall@10=0.2583, test_precision@10=0.0258, test_ndcg@10_kullanici_bazli=0.137872
+2026-10-12T22:57:11 BAŞLADI baseline_L50-test_maskeli_s42 pid=10679 varyant=baseline_L50_maskeli-test seed=42
+2026-10-12T22:57:21 BİTTİ baseline_L50-test_maskeli_s42 rc=0 sure=10.8s test_ndcg@10=0.18137353613919308, test_hit@10=0.3084437086092715, test_mrr@10=0.14235165037317354, test_recall@10=0.3084437086092715, kontrol_test_ndcg@10_maskesiz=0.1379, test_ndcg@10_kullanici_bazli=0.181374
+2026-10-12T22:57:21 BAŞLADI baseline_L50-test_pop100_s42 pid=10691 varyant=baseline_L50_pop100-test seed=42
+2026-10-12T22:59:04 BİTTİ baseline_L50-test_pop100_s42 rc=0 sure=103.1s test_ndcg@10=0.4571, test_hit@10=0.6697, test_mrr@10=0.3903, test_recall@10=0.6697, test_precision@10=0.067, test_ndcg@10_kullanici_bazli=0.457104
+2026-10-12T22:59:05 BAŞLADI baseline_L50-test_uni100_s42 pid=10716 varyant=baseline_L50_uni100-test seed=42
+2026-10-12T23:00:47 BİTTİ baseline_L50-test_uni100_s42 rc=0 sure=102.4s test_ndcg@10=0.5765, test_hit@10=0.7834, test_mrr@10=0.5107, test_recall@10=0.7834, test_precision@10=0.0783, test_ndcg@10_kullanici_bazli=0.576472
+2026-10-12T23:00:47 BAŞLADI H03_len200-test_full_s42 pid=10745 varyant=H03_len200_full-test seed=42
+2026-10-12T23:01:10 BİTTİ H03_len200-test_full_s42 rc=0 sure=22.6s test_ndcg@10=0.1303, test_hit@10=0.2469, test_mrr@10=0.0948, test_recall@10=0.2469, test_precision@10=0.0247, test_ndcg@10_kullanici_bazli=0.130286
+2026-10-12T23:01:10 BAŞLADI H03_len200-test_maskeli_s42 pid=10764 varyant=H03_len200_maskeli-test seed=42
+2026-10-12T23:01:31 BİTTİ H03_len200-test_maskeli_s42 rc=0 sure=21.0s test_ndcg@10=0.1781602317086034, test_hit@10=0.3031456953642384, test_mrr@10=0.13990309313570903, test_recall@10=0.3031456953642384, kontrol_test_ndcg@10_maskesiz=0.1303, test_ndcg@10_kullanici_bazli=0.17816
+2026-10-12T23:01:31 BAŞLADI H03_len200-test_pop100_s42 pid=10777 varyant=H03_len200_pop100-test seed=42
+2026-10-12T23:08:39 BİTTİ H03_len200-test_pop100_s42 rc=0 sure=428.8s test_ndcg@10=0.4505, test_hit@10=0.6684, test_mrr@10=0.3822, test_recall@10=0.6684, test_precision@10=0.0668, test_ndcg@10_kullanici_bazli=0.450482
+2026-10-12T23:08:40 BAŞLADI H03_len200-test_uni100_s42 pid=10862 varyant=H03_len200_uni100-test seed=42
+2026-10-12T23:15:39 BİTTİ H03_len200-test_uni100_s42 rc=0 sure=419.8s test_ndcg@10=0.5735, test_hit@10=0.7854, test_mrr@10=0.5062, test_recall@10=0.7854, test_precision@10=0.0785, test_ndcg@10_kullanici_bazli=0.573481
+2026-10-12T23:15:39 BAŞLADI baseline_ithal-test_full_s1234 pid=10942 varyant=baseline_ithal_full-test seed=1234
+2026-10-12T23:15:50 BİTTİ baseline_ithal-test_full_s1234 rc=0 sure=10.7s test_ndcg@10=0.1368, test_hit@10=0.254, test_mrr@10=0.1011, test_recall@10=0.254, test_precision@10=0.0254, test_ndcg@10_kullanici_bazli=0.136802
+2026-10-12T23:15:50 BAŞLADI baseline_ithal-test_maskeli_s1234 pid=10961 varyant=baseline_ithal_maskeli-test seed=1234
+2026-10-12T23:16:01 BİTTİ baseline_ithal-test_maskeli_s1234 rc=0 sure=10.5s test_ndcg@10=0.1822057565578134, test_hit@10=0.3087748344370861, test_mrr@10=0.1433828708083675, test_recall@10=0.3087748344370861, kontrol_test_ndcg@10_maskesiz=0.1368, test_ndcg@10_kullanici_bazli=0.182206
+2026-10-12T23:16:01 BAŞLADI baseline_ithal-test_pop100_s1234 pid=10975 varyant=baseline_ithal_pop100-test seed=1234
+2026-10-12T23:17:40 BİTTİ baseline_ithal-test_pop100_s1234 rc=0 sure=99.6s test_ndcg@10=0.4562, test_hit@10=0.6669, test_mrr@10=0.3903, test_recall@10=0.6669, test_precision@10=0.0667, test_ndcg@10_kullanici_bazli=0.456165
+2026-10-12T23:17:40 BAŞLADI baseline_ithal-test_uni100_s1234 pid=11001 varyant=baseline_ithal_uni100-test seed=1234
+2026-10-12T23:19:19 BİTTİ baseline_ithal-test_uni100_s1234 rc=0 sure=98.7s test_ndcg@10=0.5791, test_hit@10=0.7853, test_mrr@10=0.5137, test_recall@10=0.7853, test_precision@10=0.0785, test_ndcg@10_kullanici_bazli=0.579098
+2026-10-12T23:19:19 BAŞLADI baseline_L50-test_full_s1234 pid=11028 varyant=baseline_L50_full-test seed=1234
+2026-10-12T23:19:30 BİTTİ baseline_L50-test_full_s1234 rc=0 sure=10.5s test_ndcg@10=0.1314, test_hit@10=0.2467, test_mrr@10=0.0963, test_recall@10=0.2467, test_precision@10=0.0247, test_ndcg@10_kullanici_bazli=0.131408
+2026-10-12T23:19:30 BAŞLADI baseline_L50-test_maskeli_s1234 pid=11046 varyant=baseline_L50_maskeli-test seed=1234
+2026-10-12T23:19:40 BİTTİ baseline_L50-test_maskeli_s1234 rc=0 sure=10.9s test_ndcg@10=0.1754214739111659, test_hit@10=0.30264900662251654, test_mrr@10=0.13651700304846, test_recall@10=0.30264900662251654, kontrol_test_ndcg@10_maskesiz=0.1314, test_ndcg@10_kullanici_bazli=0.175421
+2026-10-12T23:19:40 BAŞLADI baseline_L50-test_pop100_s1234 pid=11061 varyant=baseline_L50_pop100-test seed=1234
+2026-10-12T23:21:20 BİTTİ baseline_L50-test_pop100_s1234 rc=0 sure=99.9s test_ndcg@10=0.453, test_hit@10=0.6652, test_mrr@10=0.3865, test_recall@10=0.6652, test_precision@10=0.0665, test_ndcg@10_kullanici_bazli=0.452977
+2026-10-12T23:21:20 BAŞLADI baseline_L50-test_uni100_s1234 pid=11085 varyant=baseline_L50_uni100-test seed=1234
+2026-10-12T23:22:59 BİTTİ baseline_L50-test_uni100_s1234 rc=0 sure=99.0s test_ndcg@10=0.5756, test_hit@10=0.7823, test_mrr@10=0.5102, test_recall@10=0.7823, test_precision@10=0.0782, test_ndcg@10_kullanici_bazli=0.575602
+2026-10-12T23:22:59 BAŞLADI H03_len200-test_full_s1234 pid=11114 varyant=H03_len200_full-test seed=1234
+2026-10-12T23:23:18 BİTTİ H03_len200-test_full_s1234 rc=0 sure=18.5s test_ndcg@10=0.1289, test_hit@10=0.2462, test_mrr@10=0.0932, test_recall@10=0.2462, test_precision@10=0.0246, test_ndcg@10_kullanici_bazli=0.128882
+2026-10-12T23:23:18 BAŞLADI H03_len200-test_maskeli_s1234 pid=11133 varyant=H03_len200_maskeli-test seed=1234
+2026-10-12T23:23:37 BİTTİ H03_len200-test_maskeli_s1234 rc=0 sure=18.7s test_ndcg@10=0.17492766710451818, test_hit@10=0.30082781456953644, test_mrr@10=0.1363062388310733, test_recall@10=0.30082781456953644, kontrol_test_ndcg@10_maskesiz=0.1289, test_ndcg@10_kullanici_bazli=0.174928
+2026-10-12T23:23:37 BAŞLADI H03_len200-test_pop100_s1234 pid=11145 varyant=H03_len200_pop100-test seed=1234
+2026-10-12T23:30:46 BİTTİ H03_len200-test_pop100_s1234 rc=0 sure=429.6s test_ndcg@10=0.4452, test_hit@10=0.6619, test_mrr@10=0.3772, test_recall@10=0.6619, test_precision@10=0.0662, test_ndcg@10_kullanici_bazli=0.445196
+2026-10-12T23:30:46 BAŞLADI H03_len200-test_uni100_s1234 pid=11307 varyant=H03_len200_uni100-test seed=1234
+2026-10-12T23:37:55 BİTTİ H03_len200-test_uni100_s1234 rc=0 sure=428.9s test_ndcg@10=0.5775, test_hit@10=0.7863, test_mrr@10=0.5114, test_recall@10=0.7863, test_precision@10=0.0786, test_ndcg@10_kullanici_bazli=0.577512
+2026-10-12T23:37:55 BAŞLADI baseline_ithal-test_full_s2020 pid=11572 varyant=baseline_ithal_full-test seed=2020
+2026-10-12T23:38:06 BİTTİ baseline_ithal-test_full_s2020 rc=0 sure=10.8s test_ndcg@10=0.1329, test_hit@10=0.2485, test_mrr@10=0.0976, test_recall@10=0.2485, test_precision@10=0.0249, test_ndcg@10_kullanici_bazli=0.132867
+2026-10-12T23:38:06 BAŞLADI baseline_ithal-test_maskeli_s2020 pid=11599 varyant=baseline_ithal_maskeli-test seed=2020
+2026-10-12T23:38:17 BİTTİ baseline_ithal-test_maskeli_s2020 rc=0 sure=10.6s test_ndcg@10=0.17933159197142343, test_hit@10=0.3044701986754967, test_mrr@10=0.1410467912330495, test_recall@10=0.3044701986754967, kontrol_test_ndcg@10_maskesiz=0.1329, test_ndcg@10_kullanici_bazli=0.179332
+2026-10-12T23:38:17 BAŞLADI baseline_ithal-test_pop100_s2020 pid=11618 varyant=baseline_ithal_pop100-test seed=2020
+2026-10-12T23:40:15 BİTTİ baseline_ithal-test_pop100_s2020 rc=0 sure=117.7s test_ndcg@10=0.4555, test_hit@10=0.672, test_mrr@10=0.3877, test_recall@10=0.672, test_precision@10=0.0672, test_ndcg@10_kullanici_bazli=0.455453
+2026-10-12T23:40:15 BAŞLADI baseline_ithal-test_uni100_s2020 pid=11683 varyant=baseline_ithal_uni100-test seed=2020
+2026-10-12T23:41:54 BİTTİ baseline_ithal-test_uni100_s2020 rc=0 sure=98.8s test_ndcg@10=0.5793, test_hit@10=0.7858, test_mrr@10=0.5137, test_recall@10=0.7858, test_precision@10=0.0786, test_ndcg@10_kullanici_bazli=0.579267
+2026-10-12T23:41:54 BAŞLADI baseline_L50-test_full_s2020 pid=11716 varyant=baseline_L50_full-test seed=2020
+2026-10-12T23:42:04 BİTTİ baseline_L50-test_full_s2020 rc=0 sure=10.6s test_ndcg@10=0.1329, test_hit@10=0.248, test_mrr@10=0.0979, test_recall@10=0.248, test_precision@10=0.0248, test_ndcg@10_kullanici_bazli=0.132885
+2026-10-12T23:42:04 BAŞLADI baseline_L50-test_maskeli_s2020 pid=11732 varyant=baseline_L50_maskeli-test seed=2020
+2026-10-12T23:42:15 BİTTİ baseline_L50-test_maskeli_s2020 rc=0 sure=10.6s test_ndcg@10=0.17733582172695414, test_hit@10=0.3021523178807947, test_mrr@10=0.13912054556922107, test_recall@10=0.3021523178807947, kontrol_test_ndcg@10_maskesiz=0.1329, test_ndcg@10_kullanici_bazli=0.177336
+2026-10-12T23:42:15 BAŞLADI baseline_L50-test_pop100_s2020 pid=11744 varyant=baseline_L50_pop100-test seed=2020
+2026-10-12T23:43:54 BİTTİ baseline_L50-test_pop100_s2020 rc=0 sure=99.1s test_ndcg@10=0.4459, test_hit@10=0.6609, test_mrr@10=0.3784, test_recall@10=0.6609, test_precision@10=0.0661, test_ndcg@10_kullanici_bazli=0.445887
+2026-10-12T23:43:54 BAŞLADI baseline_L50-test_uni100_s2020 pid=11768 varyant=baseline_L50_uni100-test seed=2020
+2026-10-12T23:44:51 BAŞLADI baseline_L50_pop100_s42 pid=11792 varyant=baseline_L50_pop100 seed=42
+2026-10-12T23:45:47 BİTTİ baseline_L50-test_uni100_s2020 rc=0 sure=112.6s test_ndcg@10=0.5731, test_hit@10=0.7772, test_mrr@10=0.5082, test_recall@10=0.7772, test_precision@10=0.0777, test_ndcg@10_kullanici_bazli=0.573055
+2026-10-12T23:45:47 BAŞLADI H03_len200-test_full_s2020 pid=11852 varyant=H03_len200_full-test seed=2020
+2026-10-12T23:46:05 BİTTİ baseline_L50_pop100_s42 rc=0 sure=73.7s val_ndcg@10=0.4818, val_hit@10=0.7051, val_recall@10=0.7051, val_mrr@10=0.4113, val_precision@10=0.0705, egitim_sure_sn=None
+2026-10-12T23:46:10 BİTTİ H03_len200-test_full_s2020 rc=0 sure=23.5s test_ndcg@10=0.1277, test_hit@10=0.2444, test_mrr@10=0.0922, test_recall@10=0.2444, test_precision@10=0.0244, test_ndcg@10_kullanici_bazli=0.127727
+2026-10-12T23:46:10 BAŞLADI H03_len200-test_maskeli_s2020 pid=11878 varyant=H03_len200_maskeli-test seed=2020
+2026-10-12T23:46:28 BİTTİ H03_len200-test_maskeli_s2020 rc=0 sure=18.0s test_ndcg@10=0.17430836622542845, test_hit@10=0.29834437086092713, test_mrr@10=0.13634276779144328, test_recall@10=0.29834437086092713, kontrol_test_ndcg@10_maskesiz=0.1277, test_ndcg@10_kullanici_bazli=0.174308
+2026-10-12T23:46:28 BAŞLADI H03_len200-test_pop100_s2020 pid=11893 varyant=H03_len200_pop100-test seed=2020
+2026-10-12T23:48:42 BAŞLADI H03_len200_pop100_s42 pid=11931 varyant=H03_len200_pop100 seed=42
+2026-10-13T00:14:35 BİTTİ H03_len200_pop100_s42 rc=0 sure=1552.7s val_ndcg@10=0.4726, val_hit@10=0.6998, val_recall@10=0.6998, val_mrr@10=0.4009, val_precision@10=0.07, egitim_sure_sn=None
+2026-10-13T00:15:02 BAŞLADI baseline_L50_pop100_s1234 pid=13538 varyant=baseline_L50_pop100 seed=1234
+2026-10-13T00:15:44 BİTTİ H03_len200-test_pop100_s2020 rc=0 sure=1755.8s test_ndcg@10=0.4485, test_hit@10=0.6677, test_mrr@10=0.3798, test_recall@10=0.6677, test_precision@10=0.0668, test_ndcg@10_kullanici_bazli=0.448517
+2026-10-13T00:15:44 BAŞLADI H03_len200-test_uni100_s2020 pid=13555 varyant=H03_len200_uni100-test seed=2020
+2026-10-13T00:16:18 BİTTİ baseline_L50_pop100_s1234 rc=0 sure=76.1s val_ndcg@10=0.4826, val_hit@10=0.701, val_recall@10=0.701, val_mrr@10=0.4138, val_precision@10=0.0701, egitim_sure_sn=None
+2026-10-13T00:16:18 BAŞLADI baseline_L50_pop100_s2020 pid=13569 varyant=baseline_L50_pop100 seed=2020
+2026-10-13T00:17:42 BİTTİ baseline_L50_pop100_s2020 rc=0 sure=83.2s val_ndcg@10=0.4724, val_hit@10=0.696, val_recall@10=0.696, val_mrr@10=0.4021, val_precision@10=0.0696, egitim_sure_sn=None
+2026-10-13T00:23:13 BİTTİ H03_len200-test_uni100_s2020 rc=0 sure=449.1s test_ndcg@10=0.579, test_hit@10=0.7894, test_mrr@10=0.5123, test_recall@10=0.7894, test_precision@10=0.0789, test_ndcg@10_kullanici_bazli=0.57901
+2026-10-13T00:23:37 BAŞLADI H03_len200_pop100_s1234 pid=13890 varyant=H03_len200_pop100 seed=1234
+2026-10-13T00:27:11 BİTTİ H03_len200_pop100_s1234 rc=0 sure=214.1s val_ndcg@10=0.4748, val_hit@10=0.698, val_recall@10=0.698, val_mrr@10=0.4046, val_precision@10=0.0698, egitim_sure_sn=None
+2026-10-13T00:27:32 BAŞLADI H03_len200_pop100_s2020 pid=14069 varyant=H03_len200_pop100 seed=2020
+2026-10-13T00:31:10 BİTTİ H03_len200_pop100_s2020 rc=0 sure=218.0s val_ndcg@10=0.4791, val_hit@10=0.7033, val_recall@10=0.7033, val_mrr@10=0.4087, val_precision@10=0.0703, egitim_sure_sn=None
+2026-10-13T01:07:12 BAŞLADI H02_P2-test_full_s42 pid=16075 varyant=H02_P2_full-test seed=42
+2026-10-13T01:07:45 BİTTİ H02_P2-test_full_s42 rc=0 sure=33.4s test_ndcg@10=0.08993840140526653, test_hit@10=0.17278908827552908, test_mrr@10=0.06486156535117468, test_recall@10=0.17278908827552908, test_ndcg@10_kullanici_ort=0.081423, test_hit@10_kullanici_ort=0.158614
+2026-10-13T01:07:45 BAŞLADI H02_P2-test_maskeli_s42 pid=16123 varyant=H02_P2_maskeli-test seed=42
+2026-10-13T01:08:19 BİTTİ H02_P2-test_maskeli_s42 rc=0 sure=33.4s test_ndcg@10=0.12661601709581183, test_hit@10=0.2261104852337652, test_mrr@10=0.0962718865475967, test_recall@10=0.2261104852337652, test_ndcg@10_kullanici_ort=0.111696, test_hit@10_kullanici_ort=0.20023
+2026-10-13T01:08:19 BAŞLADI H02_P2-test_pop100_s42 pid=16139 varyant=H02_P2_pop100-test seed=42
+2026-10-13T11:33:46 BAŞLADI H02_P2-test_pop100_s42 pid=17402 varyant=H02_P2_pop100-test seed=42
+2026-10-13T11:58:35 BİTTİ H02_P2-test_pop100_s42 rc=0 sure=1488.9s test_ndcg@10=0.3632958911761509, test_hit@10=0.5693952683672648, test_mrr@10=0.2993237610821803, test_recall@10=0.5693952683672648, test_ndcg@10_kullanici_ort=0.329451, test_hit@10_kullanici_ort=0.521293
+2026-10-13T11:58:35 BAŞLADI H02_P2-test_uni100_s42 pid=17933 varyant=H02_P2_uni100-test seed=42
+2026-10-13T12:23:28 BİTTİ H02_P2-test_uni100_s42 rc=0 sure=1492.4s test_ndcg@10=0.48944882190961525, test_hit@10=0.7127222982216143, test_mrr@10=0.41947495995662293, test_recall@10=0.7127222982216143, test_ndcg@10_kullanici_ort=0.46183, test_hit@10_kullanici_ort=0.681138
+2026-10-13T12:23:28 BAŞLADI H02_P2-test_full_s1234 pid=18396 varyant=H02_P2_full-test seed=1234
+2026-10-13T12:24:02 BİTTİ H02_P2-test_full_s1234 rc=0 sure=33.8s test_ndcg@10=0.09055216449556268, test_hit@10=0.17420737104691397, test_mrr@10=0.06523655688905748, test_recall@10=0.17420737104691397, test_ndcg@10_kullanici_ort=0.082047, test_hit@10_kullanici_ort=0.159046
+2026-10-13T12:24:02 BAŞLADI H02_P2-test_maskeli_s1234 pid=18416 varyant=H02_P2_maskeli-test seed=1234
+2026-10-13T12:24:35 BİTTİ H02_P2-test_maskeli_s1234 rc=0 sure=33.7s test_ndcg@10=0.12809247978476254, test_hit@10=0.22822282127625332, test_mrr@10=0.09755427250699641, test_recall@10=0.22822282127625332, test_ndcg@10_kullanici_ort=0.113707, test_hit@10_kullanici_ort=0.203841
+2026-10-13T12:24:35 BAŞLADI H02_P2-test_pop100_s1234 pid=18430 varyant=H02_P2_pop100-test seed=1234
+2026-10-13T12:49:27 BİTTİ H02_P2-test_pop100_s1234 rc=0 sure=1491.6s test_ndcg@10=0.360956310196139, test_hit@10=0.5663273517341273, test_mrr@10=0.29726104418055416, test_recall@10=0.5663273517341273, test_ndcg@10_kullanici_ort=0.327067, test_hit@10_kullanici_ort=0.516813
+2026-10-13T12:49:27 BAŞLADI H02_P2-test_uni100_s1234 pid=18745 varyant=H02_P2_uni100-test seed=1234
+2026-10-13T13:14:13 BİTTİ H02_P2-test_uni100_s1234 rc=0 sure=1485.8s test_ndcg@10=0.49084507273056055, test_hit@10=0.7159008610284059, test_mrr@10=0.420382078960175, test_recall@10=0.7159008610284059, test_ndcg@10_kullanici_ort=0.46376, test_hit@10_kullanici_ort=0.683939
+2026-10-13T13:14:13 BAŞLADI H02_P2-test_full_s2020 pid=19166 varyant=H02_P2_full-test seed=2020
+2026-10-13T13:14:47 BİTTİ H02_P2-test_full_s2020 rc=0 sure=33.7s test_ndcg@10=0.0917524802398821, test_hit@10=0.17585700490866663, test_mrr@10=0.06632342403445647, test_recall@10=0.17585700490866663, test_ndcg@10_kullanici_ort=0.082253, test_hit@10_kullanici_ort=0.158483
+2026-10-13T13:14:47 BAŞLADI H02_P2-test_maskeli_s2020 pid=19185 varyant=H02_P2_maskeli-test seed=2020
+2026-10-13T13:15:20 BİTTİ H02_P2-test_maskeli_s2020 rc=0 sure=33.3s test_ndcg@10=0.12809781999675168, test_hit@10=0.22757906172044742, test_mrr@10=0.0977170365410186, test_recall@10=0.22757906172044742, test_ndcg@10_kullanici_ort=0.112005, test_hit@10_kullanici_ort=0.199933
+2026-10-13T13:15:20 BAŞLADI H02_P2-test_pop100_s2020 pid=19199 varyant=H02_P2_pop100-test seed=2020
+2026-10-13T13:40:07 BİTTİ H02_P2-test_pop100_s2020 rc=0 sure=1487.0s test_ndcg@10=0.36340826813609434, test_hit@10=0.5685503339502695, test_mrr@10=0.29973517564800656, test_recall@10=0.5685503339502695, test_ndcg@10_kullanici_ort=0.327666, test_hit@10_kullanici_ort=0.518913
+2026-10-13T13:40:07 BAŞLADI H02_P2-test_uni100_s2020 pid=19407 varyant=H02_P2_uni100-test seed=2020
+2026-10-13T21:22:29 BİTTİ H02_P2-test_uni100_s2020 rc=0 sure=27741.7s test_ndcg@10=0.4918118741549945, test_hit@10=0.7154180413615515, test_mrr@10=0.42180138357212466, test_recall@10=0.7154180413615515, test_ndcg@10_kullanici_ort=0.46243, test_hit@10_kullanici_ort=0.682907
+2026-10-13T21:23:05 BAŞLADI D2_teshis_s42 pid=20219 varyant=D2_teshis seed=42
+2026-10-13T21:23:28 BİTTİ D2_teshis_s42 rc=0 sure=23.2s teshis_kesiksiz_ndcg@10_tumu=0.139074, teshis_kesiksiz_hit@10_tumu=0.263742, teshis_kesiksiz_ndcg@10_gecmis_le50=0.174776, teshis_kesiksiz_hit@10_gecmis_le50=0.329776, teshis_kesiksiz_ndcg@10_gecmis_51_200=0.139996, teshis_kesiksiz_hit@10_gecmis_51_200=0.269098
+2026-10-13T21:23:28 BAŞLADI D2_teshis_s1234 pid=20235 varyant=D2_teshis seed=1234
+2026-10-13T21:23:50 BİTTİ D2_teshis_s1234 rc=0 sure=21.6s teshis_kesiksiz_ndcg@10_tumu=0.137164, teshis_kesiksiz_hit@10_tumu=0.267219, teshis_kesiksiz_ndcg@10_gecmis_le50=0.176477, teshis_kesiksiz_hit@10_gecmis_le50=0.341515, teshis_kesiksiz_ndcg@10_gecmis_51_200=0.136911, teshis_kesiksiz_hit@10_gecmis_51_200=0.269482
+2026-10-13T21:23:50 BAŞLADI D2_teshis_s2020 pid=20248 varyant=D2_teshis seed=2020
+2026-10-13T21:24:13 BİTTİ D2_teshis_s2020 rc=0 sure=22.7s teshis_kesiksiz_ndcg@10_tumu=0.137877, teshis_kesiksiz_hit@10_tumu=0.264735, teshis_kesiksiz_ndcg@10_gecmis_le50=0.176135, teshis_kesiksiz_hit@10_gecmis_le50=0.333511, teshis_kesiksiz_ndcg@10_gecmis_51_200=0.137025, teshis_kesiksiz_hit@10_gecmis_51_200=0.267562
+2026-10-14T00:19:18 BAŞLADI HAKEM_R9_s42 pid=25034 varyant=HAKEM_R9 seed=42
+2026-10-14T00:21:20 BİTTİ HAKEM_R9_s42 rc=0 sure=122.0s hakem_r9_full_ndcg@10=0.14194887711693221, hakem_r9_full_hit@10=0.271523178807947, hakem_r9_uni_ndcg_gozlenen=0.6088178995273836, hakem_r9_uni_ndcg_beklenen=0.610380630175772, hakem_r9_uni_ndcg_se=0.001903143089524877, hakem_r9_uni_ndcg_z=-0.8211314519595839
+2026-10-14T00:21:26 BAŞLADI HAKEM_R9_s1234 pid=25161 varyant=HAKEM_R9 seed=1234
+2026-10-14T00:23:28 BİTTİ HAKEM_R9_s1234 rc=0 sure=121.9s hakem_r9_full_ndcg@10=0.1439521201818353, hakem_r9_full_hit@10=0.2720198675496689, hakem_r9_uni_ndcg_gozlenen=0.6110641088892004, hakem_r9_uni_ndcg_beklenen=0.6124050436554093, hakem_r9_uni_ndcg_se=0.0019063797135922636, hakem_r9_uni_ndcg_z=-0.7033933253948217
+2026-10-14T00:23:32 BAŞLADI HAKEM_R9_s2020 pid=25349 varyant=HAKEM_R9 seed=2020
+2026-10-14T00:25:36 BİTTİ HAKEM_R9_s2020 rc=0 sure=123.3s hakem_r9_full_ndcg@10=0.14199840697676835, hakem_r9_full_hit@10=0.2716887417218543, hakem_r9_uni_ndcg_gozlenen=0.6117422290090999, hakem_r9_uni_ndcg_beklenen=0.6106772341268119, hakem_r9_uni_ndcg_se=0.0019056441617595244, hakem_r9_uni_ndcg_z=0.5588634560739439
+2026-10-14T10:40:16 BAŞLADI HAKEM_R14_s42 pid=26710 varyant=HAKEM_R14 seed=42
+2026-10-14T10:40:41 BİTTİ HAKEM_R14_s42 rc=0 sure=25.6s egitim_sure_sn=None, epoch_sure_sn=None, tepe_bellek_mb=None, cihaz=cpu (arm64) — yalnız çıkarım (hakem kontrolü), param_sayisi=350144, en_iyi_epoch=49
+2026-10-14T10:40:41 BAŞLADI HAKEM_R14_s1234 pid=26742 varyant=HAKEM_R14 seed=1234
+2026-10-14T10:41:08 BİTTİ HAKEM_R14_s1234 rc=0 sure=26.5s egitim_sure_sn=None, epoch_sure_sn=None, tepe_bellek_mb=None, cihaz=cpu (arm64) — yalnız çıkarım (hakem kontrolü), param_sayisi=350144, en_iyi_epoch=38
+2026-10-14T10:41:08 BAŞLADI HAKEM_R14_s2020 pid=26771 varyant=HAKEM_R14 seed=2020
+2026-10-14T10:41:34 BİTTİ HAKEM_R14_s2020 rc=0 sure=26.5s egitim_sure_sn=None, epoch_sure_sn=None, tepe_bellek_mb=None, cihaz=cpu (arm64) — yalnız çıkarım (hakem kontrolü), param_sayisi=350144, en_iyi_epoch=47
+2026-10-14T10:41:34 BAŞLADI HAKEM_R12_s42 pid=26797 varyant=HAKEM_R12 seed=42
+2026-10-14T10:41:48 BİTTİ HAKEM_R12_s42 rc=0 sure=13.9s egitim_sure_sn=None, epoch_sure_sn=None, tepe_bellek_mb=None, cihaz=cpu (arm64) — yalnız çıkarım (hakem kontrolü), param_sayisi=340544, en_iyi_epoch=41
+2026-10-14T10:41:48 BAŞLADI HAKEM_R12_s1234 pid=26819 varyant=HAKEM_R12 seed=1234
+2026-10-14T10:42:02 BİTTİ HAKEM_R12_s1234 rc=0 sure=13.7s egitim_sure_sn=None, epoch_sure_sn=None, tepe_bellek_mb=None, cihaz=cpu (arm64) — yalnız çıkarım (hakem kontrolü), param_sayisi=340544, en_iyi_epoch=49
+2026-10-14T10:42:02 BAŞLADI HAKEM_R12_s2020 pid=26835 varyant=HAKEM_R12 seed=2020
+2026-10-14T10:42:16 BİTTİ HAKEM_R12_s2020 rc=0 sure=13.7s egitim_sure_sn=None, epoch_sure_sn=None, tepe_bellek_mb=None, cihaz=cpu (arm64) — yalnız çıkarım (hakem kontrolü), param_sayisi=340544, en_iyi_epoch=54
+2026-10-14T10:42:16 BAŞLADI HAKEM_R11_s42 pid=26851 varyant=HAKEM_R11 seed=42
+2026-10-14T10:50:07 BİTTİ HAKEM_R11_s42 rc=0 sure=470.8s egitim_sure_sn=None, epoch_sure_sn=None, tepe_bellek_mb=None, cihaz=cpu (arm64) — yalnız çıkarım (hakem R11), param_sayisi=340544, degerlendirme_sure_sn=454.5
+2026-10-14T10:50:07 BAŞLADI HAKEM_R11_s1234 pid=26943 varyant=HAKEM_R11 seed=1234
+2026-10-14T10:57:57 BİTTİ HAKEM_R11_s1234 rc=0 sure=470.8s egitim_sure_sn=None, epoch_sure_sn=None, tepe_bellek_mb=None, cihaz=cpu (arm64) — yalnız çıkarım (hakem R11), param_sayisi=340544, degerlendirme_sure_sn=454.6
+2026-10-14T10:57:58 BAŞLADI HAKEM_R11_s2020 pid=27140 varyant=HAKEM_R11 seed=2020
+2026-10-14T11:05:46 BİTTİ HAKEM_R11_s2020 rc=0 sure=469.0s egitim_sure_sn=None, epoch_sure_sn=None, tepe_bellek_mb=None, cihaz=cpu (arm64) — yalnız çıkarım (hakem R11), param_sayisi=340544, degerlendirme_sure_sn=452.6
+2026-10-14T22:25:10 BAŞLADI H04_gru4rec_duman_s2020 pid=38229 varyant=H04_gru4rec seed=2020
+2026-10-14T22:28:35 BİTTİ H04_gru4rec_duman_s2020 rc=0 sure=205.2s val_recall@10=0.0457, val_mrr@10=0.0153, val_ndcg@10=0.0223, val_hit@10=0.0457, val_precision@10=0.0046, val_ndcg@10_kullanici_ort=0.022252
+2026-10-14T22:28:35 BAŞLADI H04ref_SASRec_duman_s2020 pid=38355 varyant=H04ref_SASRec seed=2020
+2026-10-14T22:28:58 BAŞLADI SINIR_A1_s42 pid=38380 varyant=SINIR_A1 seed=42
+2026-10-14T22:31:23 BİTTİ SINIR_A1_s42 rc=0 sure=145.8s egitim_sure_sn=None, epoch_sure_sn=None, tepe_bellek_mb=None, cihaz=cpu (arm64) — yalnız çıkarım (SINIR A1), param_sayisi=340544, degerlendirme_sure_sn=92.99
+2026-10-14T22:31:33 BAŞLADI SINIR_A1_s1234 pid=38469 varyant=SINIR_A1 seed=1234
+2026-10-14T22:33:58 BİTTİ SINIR_A1_s1234 rc=0 sure=144.7s egitim_sure_sn=None, epoch_sure_sn=None, tepe_bellek_mb=None, cihaz=cpu (arm64) — yalnız çıkarım (SINIR A1), param_sayisi=340544, degerlendirme_sure_sn=92.21
+2026-10-14T22:34:03 BAŞLADI SINIR_A1_s2020 pid=38541 varyant=SINIR_A1 seed=2020
+2026-10-14T22:36:29 BİTTİ SINIR_A1_s2020 rc=0 sure=145.8s egitim_sure_sn=None, epoch_sure_sn=None, tepe_bellek_mb=None, cihaz=cpu (arm64) — yalnız çıkarım (SINIR A1), param_sayisi=340544, degerlendirme_sure_sn=93.49
+2026-10-14T22:36:40 BAŞLADI SINIR_A2-test_s42 pid=38616 varyant=SINIR_A2-test seed=42
+2026-10-14T22:36:42 BİTTİ SINIR_A2-test_s42 rc=0 sure=2.0s egitim_sure_sn=None, epoch_sure_sn=None, tepe_bellek_mb=None, cihaz=cpu (arm64) — yalnız çıkarım (SINIR A2, model yüklenmedi; mevcut preds_test.csv okundu), param_sayisi=None, degerlendirme_sure_sn=0.57
+2026-10-14T22:36:42 BAŞLADI SINIR_A2-test_s1234 pid=38626 varyant=SINIR_A2-test seed=1234
+2026-10-14T22:36:44 BİTTİ SINIR_A2-test_s1234 rc=0 sure=1.8s egitim_sure_sn=None, epoch_sure_sn=None, tepe_bellek_mb=None, cihaz=cpu (arm64) — yalnız çıkarım (SINIR A2, model yüklenmedi; mevcut preds_test.csv okundu), param_sayisi=None, degerlendirme_sure_sn=0.56
+2026-10-14T22:36:44 BAŞLADI SINIR_A2-test_s2020 pid=38638 varyant=SINIR_A2-test seed=2020
+2026-10-14T22:36:46 BİTTİ SINIR_A2-test_s2020 rc=0 sure=1.8s egitim_sure_sn=None, epoch_sure_sn=None, tepe_bellek_mb=None, cihaz=cpu (arm64) — yalnız çıkarım (SINIR A2, model yüklenmedi; mevcut preds_test.csv okundu), param_sayisi=None, degerlendirme_sure_sn=0.55
+2026-10-14T22:37:00 BAŞLADI SINIR_A3_s42 pid=38655 varyant=SINIR_A3 seed=42
+2026-10-14T22:37:01 BİTTİ H04ref_SASRec_duman_s2020 rc=0 sure=506.0s val_recall@10=0.1432, val_mrr@10=0.0488, val_ndcg@10=0.0706, val_hit@10=0.1432, val_precision@10=0.0143, val_ndcg@10_kullanici_ort=0.070626
+2026-10-14T22:37:11 BİTTİ SINIR_A3_s42 rc=0 sure=11.5s egitim_sure_sn=None, epoch_sure_sn=None, tepe_bellek_mb=None, cihaz=cpu (arm64) — yalnız çıkarım (SINIR A3), param_sayisi=340544, degerlendirme_sure_sn=1.2
+2026-10-14T22:37:11 BAŞLADI SINIR_A3_s1234 pid=38675 varyant=SINIR_A3 seed=1234
+2026-10-14T22:37:23 BİTTİ SINIR_A3_s1234 rc=0 sure=11.3s egitim_sure_sn=None, epoch_sure_sn=None, tepe_bellek_mb=None, cihaz=cpu (arm64) — yalnız çıkarım (SINIR A3), param_sayisi=340544, degerlendirme_sure_sn=1.2
+2026-10-14T22:37:23 BAŞLADI SINIR_A3_s2020 pid=38696 varyant=SINIR_A3 seed=2020
+2026-10-14T22:37:34 BİTTİ SINIR_A3_s2020 rc=0 sure=11.0s egitim_sure_sn=None, epoch_sure_sn=None, tepe_bellek_mb=None, cihaz=cpu (arm64) — yalnız çıkarım (SINIR A3), param_sayisi=340544, degerlendirme_sure_sn=1.21
+2026-10-15T00:33:37 BAŞLADI H04_betimsel_s42 pid=41619 varyant=H04_betimsel seed=42
+2026-10-15T00:34:51 BİTTİ H04_betimsel_s42 rc=0 sure=73.6s egitim_sure_sn=None, epoch_sure_sn=None, tepe_bellek_mb=None, cihaz=cpu (arm64) — yalnız çıkarım (H04 betimsel, KIRMIZI kart), param_sayisi=319232, param_sayisi_kol={'G': 319232, 'L50': 340544}
+2026-10-15T00:35:00 BAŞLADI H04_betimsel_s1234 pid=41647 varyant=H04_betimsel seed=1234
+2026-10-15T00:36:14 BİTTİ H04_betimsel_s1234 rc=0 sure=73.5s egitim_sure_sn=None, epoch_sure_sn=None, tepe_bellek_mb=None, cihaz=cpu (arm64) — yalnız çıkarım (H04 betimsel, KIRMIZI kart), param_sayisi=319232, param_sayisi_kol={'G': 319232, 'L50': 340544}
+2026-10-15T00:36:14 BAŞLADI H04_betimsel_s2020 pid=41665 varyant=H04_betimsel seed=2020
+2026-10-15T00:37:27 BİTTİ H04_betimsel_s2020 rc=0 sure=73.7s egitim_sure_sn=None, epoch_sure_sn=None, tepe_bellek_mb=None, cihaz=cpu (arm64) — yalnız çıkarım (H04 betimsel, KIRMIZI kart), param_sayisi=319232, param_sayisi_kol={'G': 319232, 'L50': 340544}

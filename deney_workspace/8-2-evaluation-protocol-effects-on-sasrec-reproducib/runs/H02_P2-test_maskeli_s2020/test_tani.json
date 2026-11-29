@@ -1,0 +1,264 @@
+{
+  "zaman_utc": "2026-10-13T10:15:20+00:00",
+  "seed": 2020,
+  "protokol": "maskeli",
+  "mod": "full",
+  "eval_args": {
+    "split": {
+      "RS": [
+        0.8,
+        0.1,
+        0.1
+      ]
+    },
+    "order": "TO",
+    "group_by": null,
+    "mode": {
+      "valid": "full",
+      "test": "full"
+    }
+  },
+  "maske_tanimi": "her örnek için kullanıcının o örnekten ÖNCEKİ tüm etkileşimleri (RecBole sırası g[:k]: train + valid + aynı kullanıcının daha önceki test örnekleri), L'ye kırpılmadan; hedef maskelenmez; valid'de de g[:k]",
+  "orneklenmis_not": null,
+  "checkpoint": {
+    "yol": "ckpt/H02_P2_tam_s2020/SASRec-best.pth",
+    "sha256": "7ac9aed39f51a57773f53d8789370b57b8a106088efd42664a4e7a3bd84e50f0",
+    "cfg_kaynagi": "ckpt/H02_P2_tam_s2020/SASRec-last.pth",
+    "cfg_sha256": "9a606933a1d69b2c45a04904c5117da05d047ba7867d1d1f0931a96a27fd4d73",
+    "muhur": "sonuclar/muhurlu/H02_MUHUR.json",
+    "en_iyi_epoch": 136,
+    "best_valid_score_ckpt": 0.1482
+  },
+  "config_farki_yol_cihaz_haric": {},
+  "kimlik_kapisi": {
+    "kaynak": "runs/H02_P2_tam_s2020/metrics.json + valid_per_sample.csv",
+    "uygulandi": true,
+    "metrik_4ondalik": {
+      "ndcg@10": [
+        0.1482,
+        0.1482
+      ],
+      "hit@10": [
+        0.2778,
+        0.2778
+      ],
+      "mrr@10": [
+        0.1089,
+        0.1089
+      ],
+      "recall@10": [
+        0.2778,
+        0.2778
+      ],
+      "precision@10": [
+        0.0278,
+        0.0278
+      ]
+    },
+    "kullanici_ort_6ondalik": [
+      0.125662,
+      0.125662
+    ],
+    "n_ornek": [
+      99416,
+      99416,
+      99416
+    ],
+    "anahtar_kumesi_esit": true,
+    "sira_farki_ornek": 8,
+    "esit_skor_farki_ornek": 3,
+    "sira_farki_ilk": [
+      [
+        "1073",
+        "1945",
+        [
+          15,
+          0
+        ],
+        [
+          16,
+          0
+        ]
+      ],
+      [
+        "543",
+        "2735",
+        [
+          1596,
+          0
+        ],
+        [
+          1597,
+          0
+        ]
+      ],
+      [
+        "505",
+        "577",
+        [
+          339,
+          0
+        ],
+        [
+          338,
+          1
+        ]
+      ],
+      [
+        "346",
+        "637",
+        [
+          1460,
+          0
+        ],
+        [
+          1459,
+          0
+        ]
+      ],
+      [
+        "301",
+        "3298",
+        [
+          13,
+          0
+        ],
+        [
+          12,
+          1
+        ]
+      ],
+      [
+        "284",
+        "2078",
+        [
+          18,
+          0
+        ],
+        [
+          17,
+          0
+        ]
+      ],
+      [
+        "144",
+        "1797",
+        [
+          2262,
+          0
+        ],
+        [
+          2263,
+          0
+        ]
+      ],
+      [
+        "68",
+        "1947",
+        [
+          132,
+          0
+        ],
+        [
+          133,
+          0
+        ]
+      ]
+    ],
+    "en_iyi_epoch_ckpt": 136,
+    "en_iyi_epoch_metrics": 136,
+    "best_valid_score_ckpt": 0.1482,
+    "tolerans": {
+      "tanim": "metrikler (NDCG/HR/MRR/recall/precision@10) 4 ondalıkta ve kullanıcı-ort NDCG@10 6 ondalıkta aynı; valid_per_sample.csv'den farklı örneklerde |Δsıra| ≤ 1, top-10 sınırını geçen 0, örnek NDCG@10 farkı toplamı 0; örnek anahtar kümesi ve sayısı aynı; checkpoint en iyi epoch = metrics.json en_iyi_epoch",
+      "gerekce": "Colab GPU ↔ yerel CPU float32 farkı: ilk kapıda 5/4/9 örnek, hepsi göreli skor farkı ≤1e-6 eşik-yakını öğelerde, |Δsıra|=1; karşıt last.pth %88 örnekte farklı (kapi/kapi_tani_s*.json)",
+      "onay": "kullanıcı onayı, 2026-10-13 (koordinatör iletisi)",
+      "onceki_olcut": "örnek düzeyinde birebir (sıra + eşit skor sayısı); 2026-10-13 00:41–00:42 üç seed'de GEÇMEDİ, test çağrılmadı"
+    },
+    "tolerans_olcum": {
+      "farkli_ornek": 9,
+      "max_abs_delta_sira": 1,
+      "top10_siniri_gecen": 0,
+      "ornek_ndcg_farki_toplam": 0.0
+    },
+    "gecti": true
+  },
+  "recbole_valid": {
+    "recall@10": 0.2778,
+    "mrr@10": 0.1089,
+    "ndcg@10": 0.1482,
+    "hit@10": 0.2778,
+    "precision@10": 0.0278
+  },
+  "recbole_test": {
+    "recall@10": 0.1759,
+    "mrr@10": 0.0663,
+    "ndcg@10": 0.0918,
+    "hit@10": 0.1759,
+    "precision@10": 0.0176
+  },
+  "ornek_bazli": {
+    "valid": {
+      "n_ornek": 99416,
+      "n_kullanici": 1135,
+      "ndcg@10": 0.14820188369294912,
+      "ndcg@10_kullanici_ort": 0.12566154442602767,
+      "hit@10": 0.2777621308441297,
+      "hit@10_kullanici_ort": 0.23488296603537545,
+      "mrr@10": 0.1088943277949575,
+      "mrr@10_kullanici_ort": 0.0925156563533184,
+      "maskeli": {
+        "n_ornek": 99416,
+        "n_kullanici": 1135,
+        "ndcg@10": 0.1909092278844369,
+        "ndcg@10_kullanici_ort": 0.15845740038672063,
+        "hit@10": 0.3363140741932888,
+        "hit@10_kullanici_ort": 0.2781341426779685,
+        "mrr@10": 0.14643475037073653,
+        "mrr@10_kullanici_ort": 0.12188623983271482
+      },
+      "max_abs_fark_recbole": 3.786915587028483e-05
+    },
+    "test": {
+      "n_ornek": 99416,
+      "n_kullanici": 1206,
+      "ndcg@10": 0.0917524802398821,
+      "ndcg@10_kullanici_ort": 0.08225284185017279,
+      "hit@10": 0.17585700490866663,
+      "hit@10_kullanici_ort": 0.15848331379923597,
+      "mrr@10": 0.06632342403445647,
+      "mrr@10_kullanici_ort": 0.059173181666998684,
+      "maskeli": {
+        "n_ornek": 99416,
+        "n_kullanici": 1206,
+        "ndcg@10": 0.12809781999675168,
+        "ndcg@10_kullanici_ort": 0.11200539479733836,
+        "hit@10": 0.22757906172044742,
+        "hit@10_kullanici_ort": 0.1999327499708355,
+        "mrr@10": 0.0977170365410186,
+        "mrr@10_kullanici_ort": 0.08517579451815475
+      },
+      "max_abs_fark_recbole": 4.751976011790893e-05
+    }
+  },
+  "negatif_sha256": null,
+  "veri": {
+    "user_num": 6041,
+    "item_num": 3707,
+    "veri_hazirlama_sn": 6.2
+  },
+  "ortam": {
+    "python": "3.9.6",
+    "torch": "2.8.0",
+    "recbole": "1.2.1",
+    "numpy": "1.26.4",
+    "platform": "macOS-26.6.2-arm64-arm-64bit",
+    "PYTHONHASHSEED": "2020",
+    "deterministic": true,
+    "torch_threads": 5
+  },
+  "sure": {
+    "toplam_sn": 31.6,
+    "valid_sn": 11.23,
+    "test_sn": 11.2
+  }
+}

@@ -1,0 +1,10 @@
+# Ön-kayıt mührü: BEKLENTI.md dosyalarının sha256 değeri, hiçbir HAKEM koşumundan (duman dahil) önce.
+# İlk yazım mtime'ları: R9 21:10:10Z, R13 21:10:44Z, R11 21:11:44Z, R12 21:12:16Z, R14 21:13:11Z (2026-10-13). Bu mühürden önce yalnız 'Yazılma zamanı' satırları gerçek mtime'la düzeltildi; içerik/eşik değişmedi.
+# Mühür zamanı: 2026-10-13T21:13:38Z
+b0472fa0852ce41fe27b5c35f5a497558b6f594ed535d39cda7eb7d916b8226d  varyantlar/HAKEM_R11/BEKLENTI.md
+6b5922abca7e0aa9a2ae8de6c05e6e2cee884949fbe1721ccb87108d704984d3  varyantlar/HAKEM_R12/BEKLENTI.md
+2dd66cab9e5f1786d4ad899ad8d3556bab24287e2e83ae14cabead2b1551a5c7  varyantlar/HAKEM_R13/BEKLENTI.md
+4560485d91ef0d519d50548f1c17fcf686a6e13821ad2200952f2eab3aaff72b  varyantlar/HAKEM_R14/BEKLENTI.md
+d5faf37038812fc3f37658a912547e7bbd084e157c686a32245fc56d29cb62d7  varyantlar/HAKEM_R9/BEKLENTI.md
+# Ek mühür 2026-10-14T07:35:49Z: HAKEM_R11/BEKLENTI.md 'Ek 1' eklendi (R9 analitik öngörüsü; eşik değişmedi). Yeni sha256: (yazım düzeltmesi: kabuk tırnağı nedeniyle düşen `runs/` kelimesi geri kondu)
+bdde075478bc3a0eec0e08f5d8ceea4a8a68b1a48e3d4c5d52eb0517dce0b250  varyantlar/HAKEM_R11/BEKLENTI.md

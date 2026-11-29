@@ -1,0 +1,119 @@
+{
+  "olusturma_utc": "2026-10-14T21:07:36+00:00",
+  "aciklama": "H04 içe aktarım mührü (Colab NVIDIA A100-SXM4-40GB; ön-uçuş + tam aşama). Kaynak zip kullanıcıdan; runs/ ve ckpt/ içeriği zip ile bayt bayt aynı (diff -r). Kesik oturum yok (zip'te runs_kesik/ yok). Birincil mühür: 3 tam GRU4Rec-best.pth (kart §Test planı (ii)); diğerleri bilgi. Yükleme: kısıtlı unpickler.",
+  "kaynak_zip": {
+    "yol": "sonuclar/h04-sonuc.zip",
+    "sha256": "c43a39af8b32e0c44bb1e469d818bc145ab1268b47dd6be7d3c32e3844ae2234",
+    "bayt": 44415245
+  },
+  "paket": {
+    "yol": "colab/h04-paket.zip",
+    "sha256": "dcbaf17a3cac4247cc0863fe2265a9077052b6c2f780f8e58cb85a41e847cdb7",
+    "not": "orkestrasyon_durumu 2026-10-14 kaydı dcbaf17a… ile aynı; paketteki 14 dosya yereldekiyle bayt bayt aynı"
+  },
+  "defter": {
+    "yol": "colab/h04-gru4rec-a100.ipynb",
+    "sha256": "0570e8a5380336e88a612833515fb12eef807a4b1c4d09d7307b3d49dd23c36b",
+    "not": "paketteki kopyayla aynı"
+  },
+  "kart": {
+    "yol": "hipotezler/H04.md",
+    "sha256": "1fd4f3e205c8cd14cbc916838db709141993a13fb8450b85d023db968bf21ca2",
+    "onkayit_kopyasi_ayni": true
+  },
+  "beklenti": {
+    "yol": "kuyruk/h04-gru4rec.beklenti.json",
+    "sha256": "a75c60f19a3a89d0eb9d7260e2b25f925b67e3596f69b2b66e2cf0ee27b9611d"
+  },
+  "birincil_best": {
+    "ckpt/H04_gru4rec_tam_s1234/GRU4Rec-best.pth": "15480b445b691464e6ad8097eb7b6b8a5fb52ff500decd2c78045502eb65e921",
+    "ckpt/H04_gru4rec_tam_s2020/GRU4Rec-best.pth": "c528d4a2674377c46bced9038bdf8461b453f78bb694c6462a50e815b9fb526b",
+    "ckpt/H04_gru4rec_tam_s42/GRU4Rec-best.pth": "1800a3865301e02574090c614e6b9bf781cdaebfd47c1ab8057dabaef4cf75cb"
+  },
+  "checkpointler": {
+    "ckpt/H04_gru4rec_onucus_s1234/GRU4Rec-best.pth": {
+      "sha256": "91fff541c57ee31801e5674eb21ffdffeefd1d36a2aeb155fbb8dd0da532f59d",
+      "bayt": 3845771,
+      "run_id": "H04_gru4rec_onucus_s1234",
+      "tur": "best",
+      "asama": 2
+    },
+    "ckpt/H04_gru4rec_onucus_s1234/GRU4Rec-last.pth": {
+      "sha256": "77e874a161bb01e89048e73ffd263cfbba95780268765467b5834f22d76df09d",
+      "bayt": 3859037,
+      "run_id": "H04_gru4rec_onucus_s1234",
+      "tur": "last",
+      "asama": 2
+    },
+    "ckpt/H04_gru4rec_onucus_s42/GRU4Rec-best.pth": {
+      "sha256": "b25be722bdb980a936cd37568bb3934653d31861521e83fca5cef2d76c1dba04",
+      "bayt": 3845771,
+      "run_id": "H04_gru4rec_onucus_s42",
+      "tur": "best",
+      "asama": 2
+    },
+    "ckpt/H04_gru4rec_onucus_s42/GRU4Rec-last.pth": {
+      "sha256": "2b8fdecc5ef0cf0503111bc84267d5e3fdd217f628457ca6bd3a9750ba0b56ad",
+      "bayt": 3859037,
+      "run_id": "H04_gru4rec_onucus_s42",
+      "tur": "last",
+      "asama": 2
+    },
+    "ckpt/H04_gru4rec_tam_s1234/GRU4Rec-best.pth": {
+      "sha256": "15480b445b691464e6ad8097eb7b6b8a5fb52ff500decd2c78045502eb65e921",
+      "bayt": 3845771,
+      "run_id": "H04_gru4rec_tam_s1234",
+      "tur": "best",
+      "asama": 3
+    },
+    "ckpt/H04_gru4rec_tam_s1234/GRU4Rec-last.pth": {
+      "sha256": "7fede2875bee9e11f61d8e8521bf1c4b0a237523a771fec521095f66be4a161c",
+      "bayt": 3864413,
+      "run_id": "H04_gru4rec_tam_s1234",
+      "tur": "last",
+      "asama": 3
+    },
+    "ckpt/H04_gru4rec_tam_s2020/GRU4Rec-best.pth": {
+      "sha256": "c528d4a2674377c46bced9038bdf8461b453f78bb694c6462a50e815b9fb526b",
+      "bayt": 3845771,
+      "run_id": "H04_gru4rec_tam_s2020",
+      "tur": "best",
+      "asama": 3
+    },
+    "ckpt/H04_gru4rec_tam_s2020/GRU4Rec-last.pth": {
+      "sha256": "581b1b7f31ac97d98ceadf63e918f0324377df78a4e9f087bc532ef6904fe29d",
+      "bayt": 3865437,
+      "run_id": "H04_gru4rec_tam_s2020",
+      "tur": "last",
+      "asama": 3
+    },
+    "ckpt/H04_gru4rec_tam_s42/GRU4Rec-best.pth": {
+      "sha256": "1800a3865301e02574090c614e6b9bf781cdaebfd47c1ab8057dabaef4cf75cb",
+      "bayt": 3845771,
+      "run_id": "H04_gru4rec_tam_s42",
+      "tur": "best",
+      "asama": 3
+    },
+    "ckpt/H04_gru4rec_tam_s42/GRU4Rec-last.pth": {
+      "sha256": "077c7c91e9f545b732f00c552b11b0c858e7e413a5bf905c19356ffd32523f8c",
+      "bayt": 3862301,
+      "run_id": "H04_gru4rec_tam_s42",
+      "tur": "last",
+      "asama": 3
+    },
+    "ckpt/H04ref_SASRec_onucus_s42/SASRec-best.pth": {
+      "sha256": "4383ef6bfe8958c7c16ba3573f79276ac7d5704625f5348106c434987f3815c3",
+      "bayt": 4134607,
+      "run_id": "H04ref_SASRec_onucus_s42",
+      "tur": "best",
+      "asama": 2
+    },
+    "ckpt/H04ref_SASRec_onucus_s42/SASRec-last.pth": {
+      "sha256": "dec022918dcd01d5ec6cafe36141d6fe7d2128bb99e4edaf5f533c6b5a6d8e96",
+      "bayt": 4146273,
+      "run_id": "H04ref_SASRec_onucus_s42",
+      "tur": "last",
+      "asama": 2
+    }
+  }
+}

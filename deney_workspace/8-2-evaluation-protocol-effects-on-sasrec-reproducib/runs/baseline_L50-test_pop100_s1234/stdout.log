@@ -1,0 +1,22 @@
+# 2026-10-12T23:19:40 $ /Users/yagmurbetultugcu/Desktop/ostimtech/YZL516-YapayZeka/.venv/bin/python varyantlar/K5_test/test_degerlendir.py --ckpt ckpt/baseline_L50_tam_s1234/SASRec-best.pth --cfg runs/baseline_L50_tam_s1234/h03_ayrinti.json --muhur sonuclar/muhurlu/H03_MUHUR.json --protokol pop100 --seed 1234 --kontrol-kaynak 'YOK — bu kolda pop100 valid daha önce ölçülmedi; yalnız ölçülür, negatifler kollar arası sha ile denetlenir' --out /Users/yagmurbetultugcu/Desktop/ostimtech/YZL516-YapayZeka/yzmakaleuretimskill/deney_workspace/8-2-evaluation-protocol-effects-on-sasrec-reproducib/runs/baseline_L50-test_pop100_s1234/metrics.json
+[k5] protokol=pop100 seed=1234 ckpt=ckpt/baseline_L50_tam_s1234/SASRec-best.pth sha256 eşleşme: {'best': True}
+command line args [--ckpt ckpt/baseline_L50_tam_s1234/SASRec-best.pth --cfg runs/baseline_L50_tam_s1234/h03_ayrinti.json --muhur sonuclar/muhurlu/H03_MUHUR.json --protokol pop100 --seed 1234 --kontrol-kaynak YOK — bu kolda pop100 valid daha önce ölçülmedi; yalnız ölçülür, negatifler kollar arası sha ile denetlenir --out /Users/yagmurbetultugcu/Desktop/ostimtech/YZL516-YapayZeka/yzmakaleuretimskill/deney_workspace/8-2-evaluation-protocol-effects-on-sasrec-reproducib/runs/baseline_L50-test_pop100_s1234/metrics.json] will not be used in RecBole
+[k5] config farkı (yol/cihaz hariç): ['eval_args', 'test_neg_sample_args', 'valid_neg_sample_args']
+/Users/yagmurbetultugcu/Desktop/ostimtech/YZL516-YapayZeka/.venv/lib/python3.9/site-packages/recbole/data/dataset/dataset.py:648: FutureWarning: A value is trying to be set on a copy of a DataFrame or Series through chained assignment using an inplace method.
+The behavior will change in pandas 3.0. This inplace method will never work because the intermediate object on which we are setting values always behaves as a copy.
+
+For example, when doing 'df[col].method(value, inplace=True)', try using 'df.method({col: value}, inplace=True)' or df[col] = df[col].method(value) instead, to perform the operation inplace on the original object.
+
+
+  feat[field].fillna(value=0, inplace=True)
+/Users/yagmurbetultugcu/Desktop/ostimtech/YZL516-YapayZeka/.venv/lib/python3.9/site-packages/recbole/data/dataset/dataset.py:650: FutureWarning: A value is trying to be set on a copy of a DataFrame or Series through chained assignment using an inplace method.
+The behavior will change in pandas 3.0. This inplace method will never work because the intermediate object on which we are setting values always behaves as a copy.
+
+For example, when doing 'df[col].method(value, inplace=True)', try using 'df.method({col: value}, inplace=True)' or df[col] = df[col].method(value) instead, to perform the operation inplace on the original object.
+
+
+  feat[field].fillna(value=feat[field].mean(), inplace=True)
+[k5] valid(pop100) {'recall@10': 0.701, 'mrr@10': 0.4138, 'ndcg@10': 0.4826, 'hit@10': 0.701, 'precision@10': 0.0701}  (45.5s)
+[k5] test(pop100) {'recall@10': 0.6652, 'mrr@10': 0.3865, 'ndcg@10': 0.453, 'hit@10': 0.6652, 'precision@10': 0.0665}  (45.2s)
+[k5] valid kontrolü: {'kaynak': 'YOK — bu kolda pop100 valid daha önce ölçülmedi; yalnız ölçülür, negatifler kollar arası sha ile denetlenir', 'beklenen_valid_ndcg@10': None, 'olculen_valid_ndcg@10': 0.4826, 'valid_esit': None, 'valid_negatif_sha256': '935a127444986df1692f3054f2ec82b6826f5f8700b05bbf417ca9ae5d96f510'}
+[k5] seed 1234 pop100 L=50: TEST NDCG@10 0.4530 HR@10 0.6652 MRR@10 0.3865 | valid kontrol 0.4826 vs None

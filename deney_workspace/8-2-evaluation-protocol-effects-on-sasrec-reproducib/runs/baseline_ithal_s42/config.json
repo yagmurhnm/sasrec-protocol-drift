@@ -1,0 +1,27 @@
+{
+  "run_id": "baseline_ithal_s42",
+  "varyant": "baseline",
+  "seed": "42",
+  "etiket": "SASRec RecBole 1.2.1 resmî protokol (P1 LOO full) — Colab T4 checkpoint içe aktarımı, CPU yeniden değerlendirme",
+  "ebeveyn": null,
+  "hipotez": "K3",
+  "kuyruk": null,
+  "asama": 3,
+  "kural": null,
+  "komut": [
+    "/Users/yagmurbetultugcu/Desktop/ostimtech/YZL516-YapayZeka/.venv/bin/python",
+    "scripts/ithal_et.py",
+    "--seed",
+    "42",
+    "--out",
+    "/Users/yagmurbetultugcu/Desktop/ostimtech/YZL516-YapayZeka/yzmakaleuretimskill/deney_workspace/8-2-evaluation-protocol-effects-on-sasrec-reproducib/runs/baseline_ithal_s42/metrics.json"
+  ],
+  "cwd": "/Users/yagmurbetultugcu/Desktop/ostimtech/YZL516-YapayZeka/yzmakaleuretimskill/deney_workspace/8-2-evaluation-protocol-effects-on-sasrec-reproducib",
+  "baslangic": "2026-10-09T11:52:34",
+  "makine": "Yagmur-MacBook-Pro.local",
+  "kaynak_turu": "ithal",
+  "zorunlu_anahtar": [],
+  "python": "/Users/yagmurbetultugcu/Desktop/ostimtech/YZL516-YapayZeka/.venv/bin/python",
+  "platform": "macOS-26.6.2-arm64-arm-64bit",
+  "sarmalayici": "WS/scripts/kosum.py"
+}

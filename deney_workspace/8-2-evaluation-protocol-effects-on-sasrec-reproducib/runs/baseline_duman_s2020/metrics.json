@@ -1,0 +1,23 @@
+{
+  "val_recall@10": 0.1432,
+  "val_mrr@10": 0.0488,
+  "val_ndcg@10": 0.0706,
+  "val_hit@10": 0.1432,
+  "val_precision@10": 0.0143,
+  "val_ndcg@10_kullanici_ort": 0.070626,
+  "val_ornek_sayisi": 6040,
+  "val_kullanici_sayisi": 6040,
+  "ornek_ndcg_resmi_farki": 2.6e-05,
+  "en_iyi_epoch": 0,
+  "toplam_epoch": 1,
+  "epoch_sure_sn": 523.44,
+  "epoch_egitim_sn": 522.15,
+  "egitim_sure_sn": 523.4,
+  "tepe_bellek_mb": 0,
+  "cihaz": "cpu (arm64)",
+  "param_sayisi": 340544,
+  "devam_sayisi": 0,
+  "protokol": "P1",
+  "sizinti_valid": 0.0,
+  "sizinti_test": 0.0
+}

@@ -1,0 +1,107 @@
+/Users/yagmurbetultugcu/Desktop/ostimtech/YZL516-YapayZeka/yzmakaleuretimskill/deney_workspace/8-2-evaluation-protocol-effects-on-sasrec-reproducib/varyantlar/H04_gru4rec/k2_config_farki.py:30: DeprecationWarning: `np.bool8` is a deprecated alias for `np.bool_`.  (Deprecated NumPy 1.24)
+  if not hasattr(np, _ad):
+{
+ "run": "H04_gru4rec_tam_s1234",
+ "model": "GRU4Rec",
+ "asama": 3,
+ "referans": {
+  "run": "runs/baseline_L50_tam_s42",
+  "ckpt": "ckpt/baseline_L50_tam_s42/SASRec-best.pth",
+  "ckpt_sha256": "c7b936e4ef3041ef4c54a06033860d6016090e20732c736e5a1c8a15b0e3419e"
+ },
+ "haric_anahtarlar": [
+  "checkpoint_dir",
+  "data_path",
+  "device",
+  "gpu_id",
+  "local_rank",
+  "seed",
+  "show_progress",
+  "single_spec"
+ ],
+ "config_dict_farki": {},
+ "config_dict_asama_farki": {},
+ "final_config_farki": {
+  "attn_dropout_prob": {
+   "baseline_L50": 0.5,
+   "H04": "<yok>"
+  },
+  "dropout_prob": {
+   "baseline_L50": "<yok>",
+   "H04": 0.3
+  },
+  "embedding_size": {
+   "baseline_L50": "<yok>",
+   "H04": 64
+  },
+  "hidden_act": {
+   "baseline_L50": "gelu",
+   "H04": "<yok>"
+  },
+  "hidden_dropout_prob": {
+   "baseline_L50": 0.5,
+   "H04": "<yok>"
+  },
+  "hidden_size": {
+   "baseline_L50": 64,
+   "H04": 128
+  },
+  "initializer_range": {
+   "baseline_L50": 0.02,
+   "H04": "<yok>"
+  },
+  "inner_size": {
+   "baseline_L50": 256,
+   "H04": "<yok>"
+  },
+  "layer_norm_eps": {
+   "baseline_L50": 1e-12,
+   "H04": "<yok>"
+  },
+  "model": {
+   "baseline_L50": "SASRec",
+   "H04": "GRU4Rec"
+  },
+  "n_heads": {
+   "baseline_L50": 2,
+   "H04": "<yok>"
+  },
+  "n_layers": {
+   "baseline_L50": 2,
+   "H04": "<yok>"
+  },
+  "num_layers": {
+   "baseline_L50": "<yok>",
+   "H04": 1
+  }
+ },
+ "final_fark_yalniz_GRU4Rec_yaml": [
+  "dropout_prob",
+  "embedding_size",
+  "hidden_size",
+  "num_layers"
+ ],
+ "final_fark_yalniz_SASRec_yaml": [
+  "attn_dropout_prob",
+  "hidden_act",
+  "hidden_dropout_prob",
+  "initializer_range",
+  "inner_size",
+  "layer_norm_eps",
+  "n_heads",
+  "n_layers"
+ ],
+ "izin_disi_fark": [],
+ "gru4rec_anahtarlari": {
+  "embedding_size": 64,
+  "hidden_size": 128,
+  "num_layers": 1,
+  "dropout_prob": 0.3,
+  "loss_type": "CE"
+ },
+ "gru4rec_anahtarlari_ok": true,
+ "param_sayisi": 319232,
+ "param_beklenen": 319232,
+ "param_ok": true,
+ "karar": "GEÇTİ"
+}

@@ -1,0 +1,39 @@
+{
+  "rc": 0,
+  "sure_sn": 1293.9,
+  "bitis": "2026-10-12T13:15:41",
+  "metrics_var": true,
+  "metrics": {
+    "val_recall@10": 0.2647,
+    "val_mrr@10": 0.0994,
+    "val_ndcg@10": 0.1379,
+    "val_hit@10": 0.2647,
+    "val_precision@10": 0.0265,
+    "val_ornek_sayisi": 6040,
+    "ornek_ndcg_resmi_farki": -2.3e-05,
+    "alt_grup": {
+      "val_ndcg@10_gecmis_51_200": 0.137025,
+      "val_ndcg@10_gecmis_gt200": 0.093368,
+      "val_ndcg@10_gecmis_le50": 0.176135,
+      "n_gecmis_51_200": 2605,
+      "n_gecmis_gt200": 1561,
+      "n_gecmis_le50": 1874
+    },
+    "uzunluk_tutarsiz": 0,
+    "MAX_ITEM_LIST_LENGTH": 200,
+    "en_iyi_epoch": 47,
+    "toplam_epoch": 59,
+    "epoch_sure_sn": 326.65,
+    "epoch_egitim_sn": 326.16,
+    "egitim_sure_sn": 19272.3,
+    "tepe_bellek_mb": 9507,
+    "cihaz": "NVIDIA A100-SXM4-80GB",
+    "paralel_kosum": 6,
+    "tf32": false,
+    "amp": false,
+    "param_sayisi": 350144,
+    "devam_sayisi": 3,
+    "sizinti_valid": 0.0,
+    "sizinti_test": 0.0
+  }
+}

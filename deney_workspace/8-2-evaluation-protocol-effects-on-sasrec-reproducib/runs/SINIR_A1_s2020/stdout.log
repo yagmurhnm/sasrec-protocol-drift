@@ -1,0 +1,123 @@
+# 2026-10-14T22:34:03 $ /Users/yagmurbetultugcu/Desktop/ostimtech/YZL516-YapayZeka/.venv/bin/python varyantlar/SINIR_ortak/sinir_kontrol.py a1 --seed 2020 --cihaz cpu --out /Users/yagmurbetultugcu/Desktop/ostimtech/YZL516-YapayZeka/yzmakaleuretimskill/deney_workspace/8-2-evaluation-protocol-effects-on-sasrec-reproducib/runs/SINIR_A1_s2020/metrics.json
+command line args [a1 --seed 2020 --cihaz cpu --out /Users/yagmurbetultugcu/Desktop/ostimtech/YZL516-YapayZeka/yzmakaleuretimskill/deney_workspace/8-2-evaluation-protocol-effects-on-sasrec-reproducib/runs/SINIR_A1_s2020/metrics.json] will not be used in RecBole
+/Users/yagmurbetultugcu/Desktop/ostimtech/YZL516-YapayZeka/.venv/lib/python3.9/site-packages/recbole/data/dataset/dataset.py:648: FutureWarning: A value is trying to be set on a copy of a DataFrame or Series through chained assignment using an inplace method.
+The behavior will change in pandas 3.0. This inplace method will never work because the intermediate object on which we are setting values always behaves as a copy.
+
+For example, when doing 'df[col].method(value, inplace=True)', try using 'df.method({col: value}, inplace=True)' or df[col] = df[col].method(value) instead, to perform the operation inplace on the original object.
+
+
+  feat[field].fillna(value=0, inplace=True)
+/Users/yagmurbetultugcu/Desktop/ostimtech/YZL516-YapayZeka/.venv/lib/python3.9/site-packages/recbole/data/dataset/dataset.py:650: FutureWarning: A value is trying to be set on a copy of a DataFrame or Series through chained assignment using an inplace method.
+The behavior will change in pandas 3.0. This inplace method will never work because the intermediate object on which we are setting values always behaves as a copy.
+
+For example, when doing 'df[col].method(value, inplace=True)', try using 'df.method({col: value}, inplace=True)' or df[col] = df[col].method(value) instead, to perform the operation inplace on the original object.
+
+
+  feat[field].fillna(value=feat[field].mean(), inplace=True)
+[a1] s2020 pop100 ebeveyn n2020: NDCG 0.4859 HR 0.7078 (2.4s, n=6040)
+[a1] s2020 pop100 ebeveyn n101: NDCG 0.4825 HR 0.7040 (2.4s, n=6040)
+[a1] s2020 pop100 ebeveyn n202: NDCG 0.4847 HR 0.7094 (2.4s, n=6040)
+[a1] s2020 pop100 ebeveyn n303: NDCG 0.4841 HR 0.7084 (2.3s, n=6040)
+[a1] s2020 pop100 ebeveyn n404: NDCG 0.4871 HR 0.7103 (2.4s, n=6040)
+command line args [a1 --seed 2020 --cihaz cpu --out /Users/yagmurbetultugcu/Desktop/ostimtech/YZL516-YapayZeka/yzmakaleuretimskill/deney_workspace/8-2-evaluation-protocol-effects-on-sasrec-reproducib/runs/SINIR_A1_s2020/metrics.json] will not be used in RecBole
+/Users/yagmurbetultugcu/Desktop/ostimtech/YZL516-YapayZeka/.venv/lib/python3.9/site-packages/recbole/data/dataset/dataset.py:648: FutureWarning: A value is trying to be set on a copy of a DataFrame or Series through chained assignment using an inplace method.
+The behavior will change in pandas 3.0. This inplace method will never work because the intermediate object on which we are setting values always behaves as a copy.
+
+For example, when doing 'df[col].method(value, inplace=True)', try using 'df.method({col: value}, inplace=True)' or df[col] = df[col].method(value) instead, to perform the operation inplace on the original object.
+
+
+  feat[field].fillna(value=0, inplace=True)
+/Users/yagmurbetultugcu/Desktop/ostimtech/YZL516-YapayZeka/.venv/lib/python3.9/site-packages/recbole/data/dataset/dataset.py:650: FutureWarning: A value is trying to be set on a copy of a DataFrame or Series through chained assignment using an inplace method.
+The behavior will change in pandas 3.0. This inplace method will never work because the intermediate object on which we are setting values always behaves as a copy.
+
+For example, when doing 'df[col].method(value, inplace=True)', try using 'df.method({col: value}, inplace=True)' or df[col] = df[col].method(value) instead, to perform the operation inplace on the original object.
+
+
+  feat[field].fillna(value=feat[field].mean(), inplace=True)
+[a1] s2020 pop100 L50     n2020: NDCG 0.4724 HR 0.6960 (2.4s, n=6040)
+[a1] s2020 pop100 L50     n101: NDCG 0.4752 HR 0.6978 (2.4s, n=6040)
+[a1] s2020 pop100 L50     n202: NDCG 0.4730 HR 0.7025 (2.4s, n=6040)
+[a1] s2020 pop100 L50     n303: NDCG 0.4772 HR 0.6995 (2.4s, n=6040)
+[a1] s2020 pop100 L50     n404: NDCG 0.4747 HR 0.6975 (2.4s, n=6040)
+command line args [a1 --seed 2020 --cihaz cpu --out /Users/yagmurbetultugcu/Desktop/ostimtech/YZL516-YapayZeka/yzmakaleuretimskill/deney_workspace/8-2-evaluation-protocol-effects-on-sasrec-reproducib/runs/SINIR_A1_s2020/metrics.json] will not be used in RecBole
+/Users/yagmurbetultugcu/Desktop/ostimtech/YZL516-YapayZeka/.venv/lib/python3.9/site-packages/recbole/data/dataset/dataset.py:648: FutureWarning: A value is trying to be set on a copy of a DataFrame or Series through chained assignment using an inplace method.
+The behavior will change in pandas 3.0. This inplace method will never work because the intermediate object on which we are setting values always behaves as a copy.
+
+For example, when doing 'df[col].method(value, inplace=True)', try using 'df.method({col: value}, inplace=True)' or df[col] = df[col].method(value) instead, to perform the operation inplace on the original object.
+
+
+  feat[field].fillna(value=0, inplace=True)
+/Users/yagmurbetultugcu/Desktop/ostimtech/YZL516-YapayZeka/.venv/lib/python3.9/site-packages/recbole/data/dataset/dataset.py:650: FutureWarning: A value is trying to be set on a copy of a DataFrame or Series through chained assignment using an inplace method.
+The behavior will change in pandas 3.0. This inplace method will never work because the intermediate object on which we are setting values always behaves as a copy.
+
+For example, when doing 'df[col].method(value, inplace=True)', try using 'df.method({col: value}, inplace=True)' or df[col] = df[col].method(value) instead, to perform the operation inplace on the original object.
+
+
+  feat[field].fillna(value=feat[field].mean(), inplace=True)
+[a1] s2020 pop100 L200    n2020: NDCG 0.4791 HR 0.7033 (5.1s, n=6040)
+[a1] s2020 pop100 L200    n101: NDCG 0.4759 HR 0.6990 (5.1s, n=6040)
+[a1] s2020 pop100 L200    n202: NDCG 0.4765 HR 0.7015 (5.0s, n=6040)
+[a1] s2020 pop100 L200    n303: NDCG 0.4792 HR 0.7040 (5.1s, n=6040)
+[a1] s2020 pop100 L200    n404: NDCG 0.4775 HR 0.7013 (5.0s, n=6040)
+[a1] kimlik pop100: K1 True (R11 sıra farkı 0), K2 True, K3 True → GEÇTİ
+command line args [a1 --seed 2020 --cihaz cpu --out /Users/yagmurbetultugcu/Desktop/ostimtech/YZL516-YapayZeka/yzmakaleuretimskill/deney_workspace/8-2-evaluation-protocol-effects-on-sasrec-reproducib/runs/SINIR_A1_s2020/metrics.json] will not be used in RecBole
+/Users/yagmurbetultugcu/Desktop/ostimtech/YZL516-YapayZeka/.venv/lib/python3.9/site-packages/recbole/data/dataset/dataset.py:648: FutureWarning: A value is trying to be set on a copy of a DataFrame or Series through chained assignment using an inplace method.
+The behavior will change in pandas 3.0. This inplace method will never work because the intermediate object on which we are setting values always behaves as a copy.
+
+For example, when doing 'df[col].method(value, inplace=True)', try using 'df.method({col: value}, inplace=True)' or df[col] = df[col].method(value) instead, to perform the operation inplace on the original object.
+
+
+  feat[field].fillna(value=0, inplace=True)
+/Users/yagmurbetultugcu/Desktop/ostimtech/YZL516-YapayZeka/.venv/lib/python3.9/site-packages/recbole/data/dataset/dataset.py:650: FutureWarning: A value is trying to be set on a copy of a DataFrame or Series through chained assignment using an inplace method.
+The behavior will change in pandas 3.0. This inplace method will never work because the intermediate object on which we are setting values always behaves as a copy.
+
+For example, when doing 'df[col].method(value, inplace=True)', try using 'df.method({col: value}, inplace=True)' or df[col] = df[col].method(value) instead, to perform the operation inplace on the original object.
+
+
+  feat[field].fillna(value=feat[field].mean(), inplace=True)
+[a1] s2020 uni100 ebeveyn n2020: NDCG 0.6117 HR 0.8202 (2.1s, n=6040)
+[a1] s2020 uni100 ebeveyn n101: NDCG 0.6140 HR 0.8207 (2.1s, n=6040)
+[a1] s2020 uni100 ebeveyn n202: NDCG 0.6108 HR 0.8185 (2.1s, n=6040)
+[a1] s2020 uni100 ebeveyn n303: NDCG 0.6105 HR 0.8210 (2.1s, n=6040)
+[a1] s2020 uni100 ebeveyn n404: NDCG 0.6106 HR 0.8179 (2.1s, n=6040)
+command line args [a1 --seed 2020 --cihaz cpu --out /Users/yagmurbetultugcu/Desktop/ostimtech/YZL516-YapayZeka/yzmakaleuretimskill/deney_workspace/8-2-evaluation-protocol-effects-on-sasrec-reproducib/runs/SINIR_A1_s2020/metrics.json] will not be used in RecBole
+/Users/yagmurbetultugcu/Desktop/ostimtech/YZL516-YapayZeka/.venv/lib/python3.9/site-packages/recbole/data/dataset/dataset.py:648: FutureWarning: A value is trying to be set on a copy of a DataFrame or Series through chained assignment using an inplace method.
+The behavior will change in pandas 3.0. This inplace method will never work because the intermediate object on which we are setting values always behaves as a copy.
+
+For example, when doing 'df[col].method(value, inplace=True)', try using 'df.method({col: value}, inplace=True)' or df[col] = df[col].method(value) instead, to perform the operation inplace on the original object.
+
+
+  feat[field].fillna(value=0, inplace=True)
+/Users/yagmurbetultugcu/Desktop/ostimtech/YZL516-YapayZeka/.venv/lib/python3.9/site-packages/recbole/data/dataset/dataset.py:650: FutureWarning: A value is trying to be set on a copy of a DataFrame or Series through chained assignment using an inplace method.
+The behavior will change in pandas 3.0. This inplace method will never work because the intermediate object on which we are setting values always behaves as a copy.
+
+For example, when doing 'df[col].method(value, inplace=True)', try using 'df.method({col: value}, inplace=True)' or df[col] = df[col].method(value) instead, to perform the operation inplace on the original object.
+
+
+  feat[field].fillna(value=feat[field].mean(), inplace=True)
+[a1] s2020 uni100 L50     n2020: NDCG 0.6047 HR 0.8129 (2.1s, n=6040)
+[a1] s2020 uni100 L50     n101: NDCG 0.6082 HR 0.8152 (2.1s, n=6040)
+[a1] s2020 uni100 L50     n202: NDCG 0.6031 HR 0.8126 (2.1s, n=6040)
+[a1] s2020 uni100 L50     n303: NDCG 0.6063 HR 0.8144 (2.0s, n=6040)
+[a1] s2020 uni100 L50     n404: NDCG 0.6058 HR 0.8127 (2.1s, n=6040)
+command line args [a1 --seed 2020 --cihaz cpu --out /Users/yagmurbetultugcu/Desktop/ostimtech/YZL516-YapayZeka/yzmakaleuretimskill/deney_workspace/8-2-evaluation-protocol-effects-on-sasrec-reproducib/runs/SINIR_A1_s2020/metrics.json] will not be used in RecBole
+/Users/yagmurbetultugcu/Desktop/ostimtech/YZL516-YapayZeka/.venv/lib/python3.9/site-packages/recbole/data/dataset/dataset.py:648: FutureWarning: A value is trying to be set on a copy of a DataFrame or Series through chained assignment using an inplace method.
+The behavior will change in pandas 3.0. This inplace method will never work because the intermediate object on which we are setting values always behaves as a copy.
+
+For example, when doing 'df[col].method(value, inplace=True)', try using 'df.method({col: value}, inplace=True)' or df[col] = df[col].method(value) instead, to perform the operation inplace on the original object.
+
+
+  feat[field].fillna(value=0, inplace=True)
+/Users/yagmurbetultugcu/Desktop/ostimtech/YZL516-YapayZeka/.venv/lib/python3.9/site-packages/recbole/data/dataset/dataset.py:650: FutureWarning: A value is trying to be set on a copy of a DataFrame or Series through chained assignment using an inplace method.
+The behavior will change in pandas 3.0. This inplace method will never work because the intermediate object on which we are setting values always behaves as a copy.
+
+For example, when doing 'df[col].method(value, inplace=True)', try using 'df.method({col: value}, inplace=True)' or df[col] = df[col].method(value) instead, to perform the operation inplace on the original object.
+
+
+  feat[field].fillna(value=feat[field].mean(), inplace=True)
+[a1] s2020 uni100 L200    n2020: NDCG 0.6077 HR 0.8161 (4.8s, n=6040)
+[a1] s2020 uni100 L200    n101: NDCG 0.6124 HR 0.8212 (4.8s, n=6040)
+[a1] s2020 uni100 L200    n202: NDCG 0.6067 HR 0.8152 (4.7s, n=6040)
+[a1] s2020 uni100 L200    n303: NDCG 0.6068 HR 0.8174 (4.7s, n=6040)
+[a1] s2020 uni100 L200    n404: NDCG 0.6059 HR 0.8157 (4.7s, n=6040)
+[a1] kimlik uni100: K1 True (R11 sıra farkı 0), K2 True, K3 True → GEÇTİ

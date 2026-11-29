@@ -1,0 +1,15 @@
+Wed 14 Oct 2026 20:06:30 INFO  [Training]: train_batch_size = [2048] train_neg_sample_args: [{'distribution': 'none', 'sample_num': 'none', 'alpha': 'none', 'dynamic': False, 'candidate_num': 0}]
+Wed 14 Oct 2026 20:06:30 INFO  [Evaluation]: eval_batch_size = [4096] eval_args: [{'split': {'LS': 'valid_and_test'}, 'order': 'TO', 'group_by': 'user', 'mode': {'valid': 'full', 'test': 'full'}}]
+Wed 14 Oct 2026 20:07:30 INFO  epoch 0 training [time: 58.66s, train loss: 3361.7413]
+Wed 14 Oct 2026 20:07:30 INFO  epoch 0 evaluating [time: 0.13s, valid_score: 0.067500]
+Wed 14 Oct 2026 20:07:30 INFO  valid result: 
+recall@10 : 0.1387    mrr@10 : 0.046    ndcg@10 : 0.0675    hit@10 : 0.1387    precision@10 : 0.0139
+Wed 14 Oct 2026 20:08:27 INFO  epoch 1 training [time: 56.52s, train loss: 2957.6858]
+Wed 14 Oct 2026 20:08:27 INFO  epoch 1 evaluating [time: 0.08s, valid_score: 0.098000]
+Wed 14 Oct 2026 20:08:27 INFO  valid result: 
+recall@10 : 0.199    mrr@10 : 0.0675    ndcg@10 : 0.098    hit@10 : 0.199    precision@10 : 0.0199
+Wed 14 Oct 2026 20:09:22 INFO  epoch 2 training [time: 55.45s, train loss: 2852.0687]
+Wed 14 Oct 2026 20:09:22 INFO  epoch 2 evaluating [time: 0.08s, valid_score: 0.109200]
+Wed 14 Oct 2026 20:09:22 INFO  valid result: 
+recall@10 : 0.2172    mrr@10 : 0.0766    ndcg@10 : 0.1092    hit@10 : 0.2172    precision@10 : 0.0217
+Wed 14 Oct 2026 20:09:23 INFO  Loading model structure and parameters from /content/drive/MyDrive/Colab Notebooks/yzl516_h04/ws/ckpt/H04ref_SASRec_onucus_s42/SASRec-best.pth

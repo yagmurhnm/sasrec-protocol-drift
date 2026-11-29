@@ -1,0 +1,108 @@
+command line args [--tmp /private/tmp/claude-501/-Users-yagmurbetultugcu-Desktop-ostimtech-YZL516-YapayZeka-yzmakaleuretimskill/fe5989dc-3d24-41e3-8bc7-2a5b910c2897/scratchpad/teshis_tmp --run H04_gru4rec_tam_s42 H04_gru4rec_tam_s1234 H04_gru4rec_tam_s2020 baseline_L50_tam_s42 baseline_L50_tam_s1234 baseline_L50_tam_s2020] will not be used in RecBole
+/Users/yagmurbetultugcu/Desktop/ostimtech/YZL516-YapayZeka/.venv/lib/python3.9/site-packages/recbole/data/dataset/dataset.py:648: FutureWarning: A value is trying to be set on a copy of a DataFrame or Series through chained assignment using an inplace method.
+The behavior will change in pandas 3.0. This inplace method will never work because the intermediate object on which we are setting values always behaves as a copy.
+
+For example, when doing 'df[col].method(value, inplace=True)', try using 'df.method({col: value}, inplace=True)' or df[col] = df[col].method(value) instead, to perform the operation inplace on the original object.
+
+
+  feat[field].fillna(value=0, inplace=True)
+/Users/yagmurbetultugcu/Desktop/ostimtech/YZL516-YapayZeka/.venv/lib/python3.9/site-packages/recbole/data/dataset/dataset.py:650: FutureWarning: A value is trying to be set on a copy of a DataFrame or Series through chained assignment using an inplace method.
+The behavior will change in pandas 3.0. This inplace method will never work because the intermediate object on which we are setting values always behaves as a copy.
+
+For example, when doing 'df[col].method(value, inplace=True)', try using 'df.method({col: value}, inplace=True)' or df[col] = df[col].method(value) instead, to perform the operation inplace on the original object.
+
+
+  feat[field].fillna(value=feat[field].mean(), inplace=True)
+[teshis] H04_gru4rec_tam_s42 kimlik={"resmi_metrik": {"recall@10": {"colab": 0.3084, "cpu": 0.3084, "ayni_4": true}, "mrr@10": {"colab": 0.1355, "cpu": 0.1355, "ayni_4": true}, "ndcg@10": {"colab": 0.1758, "cpu": 0.1758, "ayni_4": true}, "hit@10": {"colab": 0.3084, "cpu": 0.3084, "ayni_4": true}, "precision@10": {"colab": 0.0308, "cpu": 0.0308, "ayni_4": true}}, "resmi_hepsi_ayni_4": true, "kullanici_ort_cpu": 0.175841, "kullanici_ort_colab": 0.175841, "kullanici_ort_colab_csv": 0.175841, "kullanici_ort_ayni_6": true, "sira_farkli_n": 5, "max_abs_dsira": 1, "top10_sinir_gecen": 0, "ornek_ndcg_fark_toplami": 0.0, "sapmalar": [["5482", 383, 382], ["3688", 984, 985], ["3473", 979, 978], ["1724", 2298, 2299], ["48", 2411, 2410]]}
+[teshis] H04_gru4rec_tam_s42 girdi={"hedef_eslesme_n": 6040, "hedef_girdide_n": 0, "hedef_gecmiste_n": 0, "uzunluk_ok_n": 6040, "girdi_son_L_esit_n": 6040, "dolgu_sag_sifir_n": 6040, "girdi_uzunlugu_dagilim": {"min": 18, "max": 50, "L_dolu_n": 4205}, "nedensellik_dolguya_hedef_max_abs_fark": 0.0, "nedensellik_sinanan_satir": 1835, "paketli_gru_son_durum_max_abs_fark": 5.7220458984375e-06, "esit_skorlu_kullanici_n": 1}
+[teshis] H04_gru4rec_tam_s42 maskeli={"ndcg_full": 0.17584118672876276, "ndcg_maskeli": 0.21673088567576154, "hit_full": 0.3084437086092715, "hit_maskeli": 0.3612582781456954, "h10_ort_gecmis_top10": 3.3735099337748347, "gecmis_ustte_ort": 37.63311258278146, "gecmis_ustte_medyan": 8.0, "maskeli_gt_full_n": 0} k2_ayni=True
+command line args [--tmp /private/tmp/claude-501/-Users-yagmurbetultugcu-Desktop-ostimtech-YZL516-YapayZeka-yzmakaleuretimskill/fe5989dc-3d24-41e3-8bc7-2a5b910c2897/scratchpad/teshis_tmp --run H04_gru4rec_tam_s42 H04_gru4rec_tam_s1234 H04_gru4rec_tam_s2020 baseline_L50_tam_s42 baseline_L50_tam_s1234 baseline_L50_tam_s2020] will not be used in RecBole
+/Users/yagmurbetultugcu/Desktop/ostimtech/YZL516-YapayZeka/.venv/lib/python3.9/site-packages/recbole/data/dataset/dataset.py:648: FutureWarning: A value is trying to be set on a copy of a DataFrame or Series through chained assignment using an inplace method.
+The behavior will change in pandas 3.0. This inplace method will never work because the intermediate object on which we are setting values always behaves as a copy.
+
+For example, when doing 'df[col].method(value, inplace=True)', try using 'df.method({col: value}, inplace=True)' or df[col] = df[col].method(value) instead, to perform the operation inplace on the original object.
+
+
+  feat[field].fillna(value=0, inplace=True)
+/Users/yagmurbetultugcu/Desktop/ostimtech/YZL516-YapayZeka/.venv/lib/python3.9/site-packages/recbole/data/dataset/dataset.py:650: FutureWarning: A value is trying to be set on a copy of a DataFrame or Series through chained assignment using an inplace method.
+The behavior will change in pandas 3.0. This inplace method will never work because the intermediate object on which we are setting values always behaves as a copy.
+
+For example, when doing 'df[col].method(value, inplace=True)', try using 'df.method({col: value}, inplace=True)' or df[col] = df[col].method(value) instead, to perform the operation inplace on the original object.
+
+
+  feat[field].fillna(value=feat[field].mean(), inplace=True)
+[teshis] H04_gru4rec_tam_s1234 kimlik={"resmi_metrik": {"recall@10": {"colab": 0.3195, "cpu": 0.3195, "ayni_4": true}, "mrr@10": {"colab": 0.1418, "cpu": 0.1418, "ayni_4": true}, "ndcg@10": {"colab": 0.1833, "cpu": 0.1833, "ayni_4": true}, "hit@10": {"colab": 0.3195, "cpu": 0.3195, "ayni_4": true}, "precision@10": {"colab": 0.032, "cpu": 0.032, "ayni_4": true}}, "resmi_hepsi_ayni_4": true, "kullanici_ort_cpu": 0.183345, "kullanici_ort_colab": 0.183345, "kullanici_ort_colab_csv": 0.183345, "kullanici_ort_ayni_6": true, "sira_farkli_n": 3, "max_abs_dsira": 1, "top10_sinir_gecen": 0, "ornek_ndcg_fark_toplami": 0.0, "sapmalar": [["5111", 139, 138], ["2581", 319, 318], ["166", 556, 555]]}
+[teshis] H04_gru4rec_tam_s1234 girdi={"hedef_eslesme_n": 6040, "hedef_girdide_n": 0, "hedef_gecmiste_n": 0, "uzunluk_ok_n": 6040, "girdi_son_L_esit_n": 6040, "dolgu_sag_sifir_n": 6040, "girdi_uzunlugu_dagilim": {"min": 18, "max": 50, "L_dolu_n": 4205}, "nedensellik_dolguya_hedef_max_abs_fark": 0.0, "nedensellik_sinanan_satir": 1835, "paketli_gru_son_durum_max_abs_fark": 4.76837158203125e-06, "esit_skorlu_kullanici_n": 0}
+[teshis] H04_gru4rec_tam_s1234 maskeli={"ndcg_full": 0.18334506244179227, "ndcg_maskeli": 0.22394245719024222, "hit_full": 0.3195364238410596, "hit_maskeli": 0.3758278145695364, "h10_ort_gecmis_top10": 3.2996688741721854, "gecmis_ustte_ort": 36.83145695364239, "gecmis_ustte_medyan": 8.0, "maskeli_gt_full_n": 0} k2_ayni=True
+command line args [--tmp /private/tmp/claude-501/-Users-yagmurbetultugcu-Desktop-ostimtech-YZL516-YapayZeka-yzmakaleuretimskill/fe5989dc-3d24-41e3-8bc7-2a5b910c2897/scratchpad/teshis_tmp --run H04_gru4rec_tam_s42 H04_gru4rec_tam_s1234 H04_gru4rec_tam_s2020 baseline_L50_tam_s42 baseline_L50_tam_s1234 baseline_L50_tam_s2020] will not be used in RecBole
+/Users/yagmurbetultugcu/Desktop/ostimtech/YZL516-YapayZeka/.venv/lib/python3.9/site-packages/recbole/data/dataset/dataset.py:648: FutureWarning: A value is trying to be set on a copy of a DataFrame or Series through chained assignment using an inplace method.
+The behavior will change in pandas 3.0. This inplace method will never work because the intermediate object on which we are setting values always behaves as a copy.
+
+For example, when doing 'df[col].method(value, inplace=True)', try using 'df.method({col: value}, inplace=True)' or df[col] = df[col].method(value) instead, to perform the operation inplace on the original object.
+
+
+  feat[field].fillna(value=0, inplace=True)
+/Users/yagmurbetultugcu/Desktop/ostimtech/YZL516-YapayZeka/.venv/lib/python3.9/site-packages/recbole/data/dataset/dataset.py:650: FutureWarning: A value is trying to be set on a copy of a DataFrame or Series through chained assignment using an inplace method.
+The behavior will change in pandas 3.0. This inplace method will never work because the intermediate object on which we are setting values always behaves as a copy.
+
+For example, when doing 'df[col].method(value, inplace=True)', try using 'df.method({col: value}, inplace=True)' or df[col] = df[col].method(value) instead, to perform the operation inplace on the original object.
+
+
+  feat[field].fillna(value=feat[field].mean(), inplace=True)
+[teshis] H04_gru4rec_tam_s2020 kimlik={"resmi_metrik": {"recall@10": {"colab": 0.3225, "cpu": 0.3225, "ayni_4": true}, "mrr@10": {"colab": 0.1463, "cpu": 0.1463, "ayni_4": true}, "ndcg@10": {"colab": 0.1875, "cpu": 0.1875, "ayni_4": true}, "hit@10": {"colab": 0.3225, "cpu": 0.3225, "ayni_4": true}, "precision@10": {"colab": 0.0323, "cpu": 0.0323, "ayni_4": true}}, "resmi_hepsi_ayni_4": true, "kullanici_ort_cpu": 0.1875, "kullanici_ort_colab": 0.1875, "kullanici_ort_colab_csv": 0.1875, "kullanici_ort_ayni_6": true, "sira_farkli_n": 5, "max_abs_dsira": 1, "top10_sinir_gecen": 0, "ornek_ndcg_fark_toplami": 0.0, "sapmalar": [["5552", 63, 62], ["4126", 950, 949], ["3971", 659, 660], ["3695", 1915, 1916], ["1827", 1438, 1439]]}
+[teshis] H04_gru4rec_tam_s2020 girdi={"hedef_eslesme_n": 6040, "hedef_girdide_n": 0, "hedef_gecmiste_n": 0, "uzunluk_ok_n": 6040, "girdi_son_L_esit_n": 6040, "dolgu_sag_sifir_n": 6040, "girdi_uzunlugu_dagilim": {"min": 18, "max": 50, "L_dolu_n": 4205}, "nedensellik_dolguya_hedef_max_abs_fark": 0.0, "nedensellik_sinanan_satir": 1835, "paketli_gru_son_durum_max_abs_fark": 4.76837158203125e-06, "esit_skorlu_kullanici_n": 0}
+[teshis] H04_gru4rec_tam_s2020 maskeli={"ndcg_full": 0.187499603362253, "ndcg_maskeli": 0.2290172012469424, "hit_full": 0.32251655629139075, "hit_maskeli": 0.37996688741721857, "h10_ort_gecmis_top10": 3.3056291390728476, "gecmis_ustte_ort": 36.18460264900662, "gecmis_ustte_medyan": 7.0, "maskeli_gt_full_n": 0} k2_ayni=True
+command line args [--tmp /private/tmp/claude-501/-Users-yagmurbetultugcu-Desktop-ostimtech-YZL516-YapayZeka-yzmakaleuretimskill/fe5989dc-3d24-41e3-8bc7-2a5b910c2897/scratchpad/teshis_tmp --run H04_gru4rec_tam_s42 H04_gru4rec_tam_s1234 H04_gru4rec_tam_s2020 baseline_L50_tam_s42 baseline_L50_tam_s1234 baseline_L50_tam_s2020] will not be used in RecBole
+/Users/yagmurbetultugcu/Desktop/ostimtech/YZL516-YapayZeka/.venv/lib/python3.9/site-packages/recbole/data/dataset/dataset.py:648: FutureWarning: A value is trying to be set on a copy of a DataFrame or Series through chained assignment using an inplace method.
+The behavior will change in pandas 3.0. This inplace method will never work because the intermediate object on which we are setting values always behaves as a copy.
+
+For example, when doing 'df[col].method(value, inplace=True)', try using 'df.method({col: value}, inplace=True)' or df[col] = df[col].method(value) instead, to perform the operation inplace on the original object.
+
+
+  feat[field].fillna(value=0, inplace=True)
+/Users/yagmurbetultugcu/Desktop/ostimtech/YZL516-YapayZeka/.venv/lib/python3.9/site-packages/recbole/data/dataset/dataset.py:650: FutureWarning: A value is trying to be set on a copy of a DataFrame or Series through chained assignment using an inplace method.
+The behavior will change in pandas 3.0. This inplace method will never work because the intermediate object on which we are setting values always behaves as a copy.
+
+For example, when doing 'df[col].method(value, inplace=True)', try using 'df.method({col: value}, inplace=True)' or df[col] = df[col].method(value) instead, to perform the operation inplace on the original object.
+
+
+  feat[field].fillna(value=feat[field].mean(), inplace=True)
+[teshis] baseline_L50_tam_s42 kimlik={"resmi_metrik": {"recall@10": {"colab": 0.2707, "cpu": 0.2707, "ayni_4": true}, "mrr@10": {"colab": 0.1065, "cpu": 0.1065, "ayni_4": true}, "ndcg@10": {"colab": 0.1447, "cpu": 0.1447, "ayni_4": true}, "hit@10": {"colab": 0.2707, "cpu": 0.2707, "ayni_4": true}, "precision@10": {"colab": 0.0271, "cpu": 0.0271, "ayni_4": true}}, "resmi_hepsi_ayni_4": true, "kullanici_ort_cpu": 0.144687, "kullanici_ort_colab": null, "kullanici_ort_colab_csv": 0.144687, "kullanici_ort_ayni_6": true, "sira_farkli_n": 0, "max_abs_dsira": 0, "top10_sinir_gecen": 0, "ornek_ndcg_fark_toplami": 0.0, "sapmalar": []}
+[teshis] baseline_L50_tam_s42 girdi={"hedef_eslesme_n": 6040, "hedef_girdide_n": 0, "hedef_gecmiste_n": 0, "uzunluk_ok_n": 6040, "girdi_son_L_esit_n": 6040, "dolgu_sag_sifir_n": 6040, "girdi_uzunlugu_dagilim": {"min": 18, "max": 50, "L_dolu_n": 4205}, "nedensellik_dolguya_hedef_max_abs_fark": 0.0, "nedensellik_sinanan_satir": 1835, "paketli_gru_son_durum_max_abs_fark": null, "esit_skorlu_kullanici_n": 0}
+[teshis] baseline_L50_tam_s42 maskeli={"ndcg_full": 0.14468743778060053, "ndcg_maskeli": 0.18975035966077688, "hit_full": 0.2706953642384106, "hit_maskeli": 0.32781456953642385, "h10_ort_gecmis_top10": 3.26523178807947, "gecmis_ustte_ort": 37.519867549668874, "gecmis_ustte_medyan": 8.0, "maskeli_gt_full_n": 0} k2_ayni=True
+command line args [--tmp /private/tmp/claude-501/-Users-yagmurbetultugcu-Desktop-ostimtech-YZL516-YapayZeka-yzmakaleuretimskill/fe5989dc-3d24-41e3-8bc7-2a5b910c2897/scratchpad/teshis_tmp --run H04_gru4rec_tam_s42 H04_gru4rec_tam_s1234 H04_gru4rec_tam_s2020 baseline_L50_tam_s42 baseline_L50_tam_s1234 baseline_L50_tam_s2020] will not be used in RecBole
+/Users/yagmurbetultugcu/Desktop/ostimtech/YZL516-YapayZeka/.venv/lib/python3.9/site-packages/recbole/data/dataset/dataset.py:648: FutureWarning: A value is trying to be set on a copy of a DataFrame or Series through chained assignment using an inplace method.
+The behavior will change in pandas 3.0. This inplace method will never work because the intermediate object on which we are setting values always behaves as a copy.
+
+For example, when doing 'df[col].method(value, inplace=True)', try using 'df.method({col: value}, inplace=True)' or df[col] = df[col].method(value) instead, to perform the operation inplace on the original object.
+
+
+  feat[field].fillna(value=0, inplace=True)
+/Users/yagmurbetultugcu/Desktop/ostimtech/YZL516-YapayZeka/.venv/lib/python3.9/site-packages/recbole/data/dataset/dataset.py:650: FutureWarning: A value is trying to be set on a copy of a DataFrame or Series through chained assignment using an inplace method.
+The behavior will change in pandas 3.0. This inplace method will never work because the intermediate object on which we are setting values always behaves as a copy.
+
+For example, when doing 'df[col].method(value, inplace=True)', try using 'df.method({col: value}, inplace=True)' or df[col] = df[col].method(value) instead, to perform the operation inplace on the original object.
+
+
+  feat[field].fillna(value=feat[field].mean(), inplace=True)
+[teshis] baseline_L50_tam_s1234 kimlik={"resmi_metrik": {"recall@10": {"colab": 0.2689, "cpu": 0.2689, "ayni_4": true}, "mrr@10": {"colab": 0.1041, "cpu": 0.1041, "ayni_4": true}, "ndcg@10": {"colab": 0.1424, "cpu": 0.1424, "ayni_4": true}, "hit@10": {"colab": 0.2689, "cpu": 0.2689, "ayni_4": true}, "precision@10": {"colab": 0.0269, "cpu": 0.0269, "ayni_4": true}}, "resmi_hepsi_ayni_4": true, "kullanici_ort_cpu": 0.14244, "kullanici_ort_colab": null, "kullanici_ort_colab_csv": 0.14244, "kullanici_ort_ayni_6": true, "sira_farkli_n": 0, "max_abs_dsira": 0, "top10_sinir_gecen": 0, "ornek_ndcg_fark_toplami": 0.0, "sapmalar": []}
+[teshis] baseline_L50_tam_s1234 girdi={"hedef_eslesme_n": 6040, "hedef_girdide_n": 0, "hedef_gecmiste_n": 0, "uzunluk_ok_n": 6040, "girdi_son_L_esit_n": 6040, "dolgu_sag_sifir_n": 6040, "girdi_uzunlugu_dagilim": {"min": 18, "max": 50, "L_dolu_n": 4205}, "nedensellik_dolguya_hedef_max_abs_fark": 0.0, "nedensellik_sinanan_satir": 1835, "paketli_gru_son_durum_max_abs_fark": null, "esit_skorlu_kullanici_n": 0}
+[teshis] baseline_L50_tam_s1234 maskeli={"ndcg_full": 0.14244001404113207, "ndcg_maskeli": 0.18658060869701995, "hit_full": 0.26887417218543047, "hit_maskeli": 0.32417218543046356, "h10_ort_gecmis_top10": 3.2380794701986755, "gecmis_ustte_ort": 37.045198675496685, "gecmis_ustte_medyan": 9.0, "maskeli_gt_full_n": 0} k2_ayni=True
+command line args [--tmp /private/tmp/claude-501/-Users-yagmurbetultugcu-Desktop-ostimtech-YZL516-YapayZeka-yzmakaleuretimskill/fe5989dc-3d24-41e3-8bc7-2a5b910c2897/scratchpad/teshis_tmp --run H04_gru4rec_tam_s42 H04_gru4rec_tam_s1234 H04_gru4rec_tam_s2020 baseline_L50_tam_s42 baseline_L50_tam_s1234 baseline_L50_tam_s2020] will not be used in RecBole
+/Users/yagmurbetultugcu/Desktop/ostimtech/YZL516-YapayZeka/.venv/lib/python3.9/site-packages/recbole/data/dataset/dataset.py:648: FutureWarning: A value is trying to be set on a copy of a DataFrame or Series through chained assignment using an inplace method.
+The behavior will change in pandas 3.0. This inplace method will never work because the intermediate object on which we are setting values always behaves as a copy.
+
+For example, when doing 'df[col].method(value, inplace=True)', try using 'df.method({col: value}, inplace=True)' or df[col] = df[col].method(value) instead, to perform the operation inplace on the original object.
+
+
+  feat[field].fillna(value=0, inplace=True)
+/Users/yagmurbetultugcu/Desktop/ostimtech/YZL516-YapayZeka/.venv/lib/python3.9/site-packages/recbole/data/dataset/dataset.py:650: FutureWarning: A value is trying to be set on a copy of a DataFrame or Series through chained assignment using an inplace method.
+The behavior will change in pandas 3.0. This inplace method will never work because the intermediate object on which we are setting values always behaves as a copy.
+
+For example, when doing 'df[col].method(value, inplace=True)', try using 'df.method({col: value}, inplace=True)' or df[col] = df[col].method(value) instead, to perform the operation inplace on the original object.
+
+
+  feat[field].fillna(value=feat[field].mean(), inplace=True)
+[teshis] baseline_L50_tam_s2020 kimlik={"resmi_metrik": {"recall@10": {"colab": 0.2611, "cpu": 0.2611, "ayni_4": true}, "mrr@10": {"colab": 0.1023, "cpu": 0.1023, "ayni_4": true}, "ndcg@10": {"colab": 0.1393, "cpu": 0.1393, "ayni_4": true}, "hit@10": {"colab": 0.2611, "cpu": 0.2611, "ayni_4": true}, "precision@10": {"colab": 0.0261, "cpu": 0.0261, "ayni_4": true}}, "resmi_hepsi_ayni_4": true, "kullanici_ort_cpu": 0.139269, "kullanici_ort_colab": null, "kullanici_ort_colab_csv": 0.139269, "kullanici_ort_ayni_6": true, "sira_farkli_n": 0, "max_abs_dsira": 0, "top10_sinir_gecen": 0, "ornek_ndcg_fark_toplami": 0.0, "sapmalar": []}
+[teshis] baseline_L50_tam_s2020 girdi={"hedef_eslesme_n": 6040, "hedef_girdide_n": 0, "hedef_gecmiste_n": 0, "uzunluk_ok_n": 6040, "girdi_son_L_esit_n": 6040, "dolgu_sag_sifir_n": 6040, "girdi_uzunlugu_dagilim": {"min": 18, "max": 50, "L_dolu_n": 4205}, "nedensellik_dolguya_hedef_max_abs_fark": 0.0, "nedensellik_sinanan_satir": 1835, "paketli_gru_son_durum_max_abs_fark": null, "esit_skorlu_kullanici_n": 0}
+[teshis] baseline_L50_tam_s2020 maskeli={"ndcg_full": 0.13926851830509376, "ndcg_maskeli": 0.1862539272971103, "hit_full": 0.26109271523178806, "hit_maskeli": 0.322682119205298, "h10_ort_gecmis_top10": 3.3642384105960264, "gecmis_ustte_ort": 37.850331125827815, "gecmis_ustte_medyan": 9.0, "maskeli_gt_full_n": 0} k2_ayni=True

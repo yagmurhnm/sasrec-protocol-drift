@@ -1,0 +1,12 @@
+2026-10-14T20:03:13 BAŞLADI H04_gru4rec_onucus_s42 pid=3912 varyant=H04_gru4rec seed=42
+2026-10-14T20:04:28 BİTTİ H04_gru4rec_onucus_s42 rc=0 sure=75.0s val_recall@10=0.1412, val_mrr@10=0.0477, val_ndcg@10=0.0694, val_hit@10=0.1412, val_precision@10=0.0141, val_ndcg@10_kullanici_ort=0.069387
+2026-10-14T20:04:43 BAŞLADI H04_gru4rec_onucus_s1234 pid=4385 varyant=H04_gru4rec seed=1234
+2026-10-14T20:05:53 BİTTİ H04_gru4rec_onucus_s1234 rc=0 sure=70.6s val_recall@10=0.1382, val_mrr@10=0.0474, val_ndcg@10=0.0684, val_hit@10=0.1382, val_precision@10=0.0138, val_ndcg@10_kullanici_ort=0.068432
+2026-10-14T20:05:58 BAŞLADI H04ref_SASRec_onucus_s42 pid=4790 varyant=H04ref_SASRec seed=42
+2026-10-14T20:09:26 BİTTİ H04ref_SASRec_onucus_s42 rc=0 sure=208.4s val_recall@10=0.2172, val_mrr@10=0.0766, val_ndcg@10=0.1092, val_hit@10=0.2172, val_precision@10=0.0217, val_ndcg@10_kullanici_ort=0.109239
+2026-10-14T20:09:43 BAŞLADI H04_gru4rec_tam_s42 pid=5861 varyant=H04_gru4rec seed=42
+2026-10-14T20:21:20 BİTTİ H04_gru4rec_tam_s42 rc=0 sure=696.8s val_recall@10=0.3084, val_mrr@10=0.1355, val_ndcg@10=0.1758, val_hit@10=0.3084, val_precision@10=0.0308, val_ndcg@10_kullanici_ort=0.175841
+2026-10-14T20:21:29 BAŞLADI H04_gru4rec_tam_s1234 pid=9034 varyant=H04_gru4rec seed=1234
+2026-10-14T20:39:22 BİTTİ H04_gru4rec_tam_s1234 rc=0 sure=1072.8s val_recall@10=0.3195, val_mrr@10=0.1418, val_ndcg@10=0.1833, val_hit@10=0.3195, val_precision@10=0.032, val_ndcg@10_kullanici_ort=0.183345
+2026-10-14T20:39:30 BAŞLADI H04_gru4rec_tam_s2020 pid=13649 varyant=H04_gru4rec seed=2020
+2026-10-14T21:00:34 BİTTİ H04_gru4rec_tam_s2020 rc=0 sure=1264.1s val_recall@10=0.3225, val_mrr@10=0.1463, val_ndcg@10=0.1875, val_hit@10=0.3225, val_precision@10=0.0323, val_ndcg@10_kullanici_ort=0.1875

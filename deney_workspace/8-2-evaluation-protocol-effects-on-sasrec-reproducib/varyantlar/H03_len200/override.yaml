@@ -1,0 +1,3 @@
+# H03 kartı "Uygulama notu": tek değişken MAX_ITEM_LIST_LENGTH. train_batch_size açıkça sabit (RecBole varsayılanı).
+MAX_ITEM_LIST_LENGTH: 200
+train_batch_size: 2048

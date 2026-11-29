@@ -1,0 +1,115 @@
+{
+  "seed": 42,
+  "kapi": {
+    "kaynak": "runs/H02_P2_tam_s42/metrics.json + valid_per_sample.csv",
+    "uygulandi": true,
+    "metrik_4ondalik": {
+      "ndcg@10": [
+        0.1466,
+        0.1466
+      ],
+      "hit@10": [
+        0.2759,
+        0.2759
+      ],
+      "mrr@10": [
+        0.1074,
+        0.1074
+      ],
+      "recall@10": [
+        0.2759,
+        0.2759
+      ],
+      "precision@10": [
+        0.0276,
+        0.0276
+      ]
+    },
+    "kullanici_ort_6ondalik": [
+      0.126018,
+      0.126018
+    ],
+    "n_ornek": [
+      99416,
+      99416,
+      99416
+    ],
+    "anahtar_kumesi_esit": true,
+    "sira_farki_ornek": 3,
+    "esit_skor_farki_ornek": 2,
+    "sira_farki_ilk": [
+      [
+        "216",
+        "3169",
+        [
+          762,
+          0
+        ],
+        [
+          763,
+          0
+        ]
+      ],
+      [
+        "2362",
+        "3302",
+        [
+          380,
+          0
+        ],
+        [
+          381,
+          0
+        ]
+      ],
+      [
+        "35",
+        "2947",
+        [
+          393,
+          0
+        ],
+        [
+          392,
+          0
+        ]
+      ]
+    ],
+    "en_iyi_epoch_ckpt": 91,
+    "en_iyi_epoch_metrics": 91,
+    "best_valid_score_ckpt": 0.1466,
+    "gecti": false
+  },
+  "recbole_valid": {
+    "recall@10": 0.2759,
+    "mrr@10": 0.1074,
+    "ndcg@10": 0.1466,
+    "hit@10": 0.2759,
+    "precision@10": 0.0276
+  },
+  "kb_valid": {
+    "n_ornek": 99416,
+    "n_kullanici": 1135,
+    "ndcg@10": 0.14659383018138558,
+    "ndcg@10_kullanici_ort": 0.12601805130401553,
+    "hit@10": 0.27593143960730665,
+    "hit@10_kullanici_ort": 0.23606876644443,
+    "mrr@10": 0.10737133829820118,
+    "mrr@10_kullanici_ort": 0.0926421707781058,
+    "maskeli": {
+      "n_ornek": 99416,
+      "n_kullanici": 1135,
+      "ndcg@10": 0.18964146285114228,
+      "ndcg@10_kullanici_ort": 0.15982817395354956,
+      "hit@10": 0.3348052627343687,
+      "hit@10_kullanici_ort": 0.27955526399262864,
+      "mrr@10": 0.14527608295940359,
+      "mrr@10_kullanici_ort": 0.12329172557287822
+    },
+    "max_abs_fark_recbole": 3.143960730667139e-05
+  },
+  "checkpoint_sha256": {
+    "best": "ebf8748267079be09cec5cda71763b3b2d53d835a1fca5f2e3f0a459f509e7c1",
+    "cfg": "8a35de71553e881329733110cfb0a001b9ee091b257cbfca6f8177652a90e87f"
+  }
+}

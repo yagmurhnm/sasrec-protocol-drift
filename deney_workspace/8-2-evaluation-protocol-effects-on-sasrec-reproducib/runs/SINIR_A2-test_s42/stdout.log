@@ -1,0 +1,2 @@
+# 2026-10-14T22:36:40 $ /Users/yagmurbetultugcu/Desktop/ostimtech/YZL516-YapayZeka/.venv/bin/python varyantlar/SINIR_ortak/sinir_kontrol.py a2 --seed 42 --cihaz cpu --out /Users/yagmurbetultugcu/Desktop/ostimtech/YZL516-YapayZeka/yzmakaleuretimskill/deney_workspace/8-2-evaluation-protocol-effects-on-sasrec-reproducib/runs/SINIR_A2-test_s42/metrics.json
+[a2] kimlik: kademe [741, 1111, 1853] valid [3738, 1699, 603] test [3739, 1679, 622] kova [1874, 2605, 1561]; dosya 24/24 → GEÇTİ

@@ -1,0 +1,26 @@
+%% OTOMATİK ÜRETİLDİ — evidence/scripts/build_tables.py; elle düzenleme yapmayın.
+%% Kanıt id'leri: G4R-001, G4R-005, G4R-011, G4R-012, G4R-013, G4R-014, G4R-015, G4R-016, G4R-019, G4R-037, G4R-038, G4R-039, G4R-040, G4R-041, G4R-042, G4R-043, G4R-044, G4R-045, G4R-046, G4R-047, G4R-048, G4R-049, G4R-050, G4R-051, G4R-052, G4R-053, G4R-054, G4R-055, G4R-056, G4R-057, G4R-058, G4R-059, G4R-060, G4R-061, G4R-062, G4R-063, G4R-068, G4R-069, G4R-070, G4R-071, G4R-072, G4R-073, G4R-074, G4R-075, G4R-076, G4R-077, G4R-078, G4R-079, G4R-080, G4R-081, G4R-082, G4R-083, G4R-084, G4R-085, G4R-086, G4R-087, G4R-088, G4R-089, G4R-090
+\begin{table}[!htbp]
+\centering\small
+\caption{İkinci model: GRU4Rec (RecBole varsayılanı) ve SASRec L50 doğrulama merdiveni, ort.\,$\pm$\,std (3 seed); G$-$S köşelide \%95 kullanıcı GA. KIRMIZI replikasyon kapısı, betimsel, test yok.}\label{tab:ek-gru4rec}
+\begin{tabularx}{\textwidth}{@{}l c c Y c@{}}
+\toprule
+Protokol & GRU4Rec (G) & SASRec L50 (S) & G $-$ S [\%95 GA] & Oran$^{a}$ G / S \\
+\midrule
+\multicolumn{5}{@{}l}{\textit{NDCG@10}} \\
+\quad full & 0.1822$\pm$0.0059 & 0.1421$\pm$0.0027 & $+$0.0401\newline [$+$0.0353, $+$0.0449] & $\times$1 / $\times$1 \\
+\quad maskeli & 0.2232$\pm$0.0062 & 0.1875$\pm$0.0019 & $+$0.0357\newline [$+$0.0305, $+$0.0407] & $\times$1.23 / $\times$1.32 \\
+\quad pop100 & 0.4952$\pm$0.0085 & 0.4789$\pm$0.0057 & $+$0.0163\newline [$+$0.0115, $+$0.0213] & $\times$2.72 / $\times$3.37 \\
+\quad uni100 & 0.6377$\pm$0.0045 & 0.6074$\pm$0.0027 & $+$0.0303\newline [$+$0.0256, $+$0.0350] & $\times$3.50 / $\times$4.27 \\
+\quad Kang & 0.6658$\pm$0.0035 & 0.6360$\pm$0.0027 & $+$0.0298\newline [$+$0.0256, $+$0.0340] & $\times$3.66 / $\times$4.48 \\
+\midrule
+\multicolumn{5}{@{}l}{\textit{HR@10}} \\
+\quad full & 0.3168$\pm$0.0074 & 0.2669$\pm$0.0051 & $+$0.0499\newline [$+$0.0422, $+$0.0576] & $\times$1 / $\times$1 \\
+\quad maskeli & 0.3724$\pm$0.0098 & 0.3249$\pm$0.0026 & $+$0.0475\newline [$+$0.0396, $+$0.0554] & $\times$1.18 / $\times$1.22 \\
+\quad pop100 & 0.7092$\pm$0.0050 & 0.7007$\pm$0.0046 & $+$0.0085\newline [$+$0.0019, $+$0.0150] & $\times$2.24 / $\times$2.63 \\
+\quad uni100 & 0.8348$\pm$0.0033 & 0.8157$\pm$0.0027 & $+$0.0190\newline [$+$0.0136, $+$0.0244] & $\times$2.64 / $\times$3.06 \\
+\quad Kang & 0.8491$\pm$0.0018 & 0.8288$\pm$0.0020 & $+$0.0203\newline [$+$0.0154, $+$0.0251] & $\times$2.68 / $\times$3.11 \\
+\botrule
+\end{tabularx}
+\footnotetext{$^{a}$Protokol değerinin full'e oranı, seed ortalaması. Aynı veri, P1 bölmesi, $L=50$ ve eğitim döngüsü (CE, erken durdurma); GRU4Rec Colab A100-40GB'de eğitildi (gömme 64, gizli 128, 1 katman, dropout 0.3); SASRec L50, merdivenin (Tablo~\ref{tab:merdiven}) L50 (A100) koludur. pop100 ve uni100 ana negatif çekilişi (iki kol aynı negatifler), Kang beş çekiliş ortalamasıdır. GA kullanıcı düzeyi yüzdelik bootstrap, seed varyansı hariç. Replikasyon kapısı: GRU4Rec 0.1822 $>$ kartın üst sınırı 0.1788 (literatür bandı 0.0671--0.1648, test değerlerinden). Teşhis: hedefin model girdisinde ya da geçmişinde görülmesi 0 (3 seed $\times$ 6,040), model dışı yapılandırma farkı yok (3/3), doğrulama değerleri CPU'da 4 hanede yeniden üretildi (3/3). Ön-kayıtlı karar kuralları uygulanmadı; renk ve sınıf yoktur, test kümesi bu kol için açılmadı.}
+\end{table}

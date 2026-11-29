@@ -1,0 +1,29 @@
+{
+  "run_id": "H02_P2-test_full_s2020",
+  "varyant": "H02_P2_full-test",
+  "seed": "2020",
+  "etiket": "K5 ikinci test açılışı (H02_P2, ayrı beyan): P2 checkpoint, test full, yerel CPU çıkarım",
+  "ebeveyn": "H02_P2_tam_s2020",
+  "hipotez": "K5-H02",
+  "kuyruk": "k5-test-h02",
+  "asama": 3,
+  "kural": null,
+  "komut": [
+    "/Users/yagmurbetultugcu/Desktop/ostimtech/YZL516-YapayZeka/.venv/bin/python",
+    "varyantlar/K5_test_H02/test_degerlendir_p2.py",
+    "--protokol",
+    "full",
+    "--seed",
+    "2020",
+    "--out",
+    "/Users/yagmurbetultugcu/Desktop/ostimtech/YZL516-YapayZeka/yzmakaleuretimskill/deney_workspace/8-2-evaluation-protocol-effects-on-sasrec-reproducib/runs/H02_P2-test_full_s2020/metrics.json"
+  ],
+  "cwd": "/Users/yagmurbetultugcu/Desktop/ostimtech/YZL516-YapayZeka/yzmakaleuretimskill/deney_workspace/8-2-evaluation-protocol-effects-on-sasrec-reproducib",
+  "baslangic": "2026-10-13T13:14:13",
+  "makine": "Yagmur-MacBook-Pro.local",
+  "kaynak_turu": "yeniden_degerlendirme",
+  "zorunlu_anahtar": [],
+  "python": "/Users/yagmurbetultugcu/Desktop/ostimtech/YZL516-YapayZeka/.venv/bin/python",
+  "platform": "macOS-26.6.2-arm64-arm-64bit",
+  "sarmalayici": "WS/scripts/kosum.py"
+}

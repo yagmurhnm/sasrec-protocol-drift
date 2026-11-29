@@ -1,0 +1,26 @@
+%% OTOMATİK ÜRETİLDİ — evidence/scripts/build_tables.py; elle düzenleme yapmayın.
+%% Kanıt id'leri: H02-001, H02-002, H02-004, H02-005, H02-006, H02-007, H02-008, H02-017, H02-018, H02-019, H02-020, H02-021, H02-023, H02-024, H02-036, H02-037, H02-038, H02-041, H02-043, H02-044, H02-056, H02-057, H02-058, H02-061, H02-063, H02-064, H02-076, H02-077, H02-078, H02-081, H02-083, H02-084, H02-096, H02-097, H02-098, H02-111, H02-112, H02-114, H02-115, H02-127, H02-128, H02-129, H02-132, H02-133, H02-135, H02-136, H02-148, H02-149, H02-150, H02-153, H02-154, H02-156, H02-157, H02-169, H02-170, H02-171, H02-248, H02-249, H02-251, H02-252, H02-254, H02-255, H02-257, H02-258, H02-260, H02-261, H02-263, H02-264, H02-266, H02-267, H02-269, H02-270
+\begin{table}[!htbp]
+\centering\small
+\caption{H02, NDCG@10, dört protokol: P2 örnek / kullanıcı ortalaması, P2$-$P1 farkları ve örnek-ortalama farkının bileşenleri; doğrulama ve test (ikinci açılış). Köşeli: \%95 GA.}\label{tab:h02-protokol}
+\begin{tabularx}{\textwidth}{@{}l >{\centering\arraybackslash}p{1.45cm} Y Y c Y c@{}}
+\toprule
+ & & & & \multicolumn{3}{c}{Bileşenler$^{\mathrm{PH}}$ (sıra 1)} \\
+\cmidrule(l){5-7}
+Protokol & P2 örnek\newline / kull. & $\Delta$ örnek-ort. & $\Delta$ kullanıcı-ort. & Ağırlık & Sabit popülasyon & Popülasyon \\
+\midrule
+\multicolumn{7}{@{}l}{\textit{Doğrulama}} \\
+full & 0.1471 /\newline 0.1261 & $+$0.0045\newline [$-$0.0053, $+$0.0141] & $-$0.0165\newline [$-$0.0252, $-$0.0078] & $+$0.0210 & $+$0.0153\newline [$+$0.0012, $+$0.0291] & $-$0.0318 \\
+maskeli$^{\mathrm{PH}}$ & 0.1901 /\newline 0.1593 & $+$0.0012\newline [$-$0.0108, $+$0.0130] & $-$0.0295\newline [$-$0.0399, $-$0.0192] & $+$0.0308 & $+$0.0119\newline [$-$0.0044, $+$0.0276] & $-$0.0414 \\
+pop100$^{\mathrm{K}}$ & 0.4955 /\newline 0.4084 & $+$0.0124\newline [$-$0.0047, $+$0.0290] & $-$0.0748\newline [$-$0.0900, $-$0.0599] & $+$0.0872 & $+$0.0184\newline [$-$0.0028, $+$0.0394] & $-$0.0932 \\
+uni100$^{\mathrm{K}}$ & 0.6425 /\newline 0.5611 & $+$0.0320\newline [$+$0.0160, $+$0.0475] & $-$0.0494\newline [$-$0.0652, $-$0.0338] & $+$0.0814 & $+$0.0455\newline [$+$0.0242, $+$0.0668] & $-$0.0949 \\
+\midrule
+\multicolumn{7}{@{}l}{\textit{Test (ikinci açılış)}} \\
+full & 0.0907 /\newline 0.0819 & $-$0.0436\newline [$-$0.0520, $-$0.0350] & $-$0.0524\newline [$-$0.0602, $-$0.0446] & $+$0.0088 & $+$0.0138\newline [$+$0.0034, $+$0.0237] & $-$0.0662 \\
+maskeli$^{\mathrm{PH}}$ & 0.1276 /\newline 0.1125 & $-$0.0532\newline [$-$0.0637, $-$0.0427] & $-$0.0683\newline [$-$0.0778, $-$0.0588] & $+$0.0151 & $+$0.0142\newline [$+$0.0015, $+$0.0266] & $-$0.0825 \\
+pop100$^{\mathrm{K}}$ & 0.3626 /\newline 0.3281 & $-$0.0924\newline [$-$0.1105, $-$0.0746] & $-$0.1269\newline [$-$0.1409, $-$0.1122] & $+$0.0345 & $+$0.0417\newline [$+$0.0237, $+$0.0597] & $-$0.1687 \\
+uni100$^{\mathrm{K}}$ & 0.4907 /\newline 0.4627 & $-$0.0873\newline [$-$0.1055, $-$0.0689] & $-$0.1153\newline [$-$0.1298, $-$0.1002] & $+$0.0280 & $+$0.0689\newline [$+$0.0492, $+$0.0887] & $-$0.1842 \\
+\botrule
+\end{tabularx}
+\footnotetext{Bileşenler sıra 1'e göredir (önce ağırlık, sonra bölme); iki sıranın karşılaştırması full için Tablo~\ref{tab:h02}'dedir. H02 kartı yalnız full protokolü ön-kayıtlıyordu. Ön-kayıt durumu: işaretsiz satırlar ön-kayıtlı; $^{\mathrm{K}}$ keşifsel (ön-kayıtsız ölçüm); $^{\mathrm{PH}}$ post-hoc (ön-kayıtsız, sonuçlar görüldükten sonra eklenen protokol ya da ayrıştırma); $^{\mathrm{TS}}$ test kümesi açıldıktan sonra eklendi.}
+\end{table}

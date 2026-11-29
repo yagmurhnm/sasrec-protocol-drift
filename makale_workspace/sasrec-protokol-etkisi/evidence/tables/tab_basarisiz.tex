@@ -1,0 +1,17 @@
+%% OTOMATİK ÜRETİLDİ — evidence/scripts/build_tables.py; elle düzenleme yapmayın.
+%% Kanıt id'leri: D2T-031, D2T-032, FRK-001, FRK-037, FRK-040, FRK-046, H02-004, LIT-004, REP-007, REP-008, REP-009
+\begin{table}[!htbp]
+\centering\small
+\caption{Başarısız ya da geçersiz sayılan denemeler ve karar.}\label{tab:basarisiz}
+\begin{tabularx}{\textwidth}{@{}>{\raggedright\arraybackslash}p{3.4cm} >{\raggedright\arraybackslash}X >{\raggedright\arraybackslash}p{3.0cm}@{}}
+\toprule
+Deneme & Ölçülen & Karar \\
+\midrule
+H03: $L$ 50$\to$200 (CE, dropout 0.5), ön-kayıtlı & doğrulama $\Delta$ $-$0.0041 (maskeli $-$0.0007, uni100 $+$0.0005); test $-$0.0051. Literatür beklentisi pozitif~\cite{kang_2018_sasrec,klenitskiy_2023_dross} & ÖLDÜR (kural 1); kayıp 51--200 kovasında; test sonrası teşhis$^{\mathrm{TS}}$: arıza yok, ağırlık kaynaklı okuma \\
+Önceki çalışmanın zaman kesiti değerlendirmesi & test NDCG@10 0.0950 / 0.0955; test çiftlerinin \%97.6'sı eğitimde & GEÇERSİZ (sızıntı); içe aktarılmadı \\
+H02 ön-kayıtlı $|\Delta|\ge0.01$ iddiası & örnek-ort.\ $\Delta$ $+$0.0045, GA hem 0'ı hem $+0.01$'i kapsıyor & Desteklenmedi; nokta kestirimi küçük etki bandında (kural 5) \\
+Süreç arızası: H02 seed 1234 için elle yazılmış rc$=$0 damgası & koşum tamamlanmamıştı; değer başka seed'in ara skoru & Karantina; koşum yeniden tamamlandı \\
+\botrule
+\end{tabularx}
+\footnotetext{Ön-kayıt durumu: işaretsiz satırlar ön-kayıtlı; $^{\mathrm{K}}$ keşifsel (ön-kayıtsız ölçüm); $^{\mathrm{PH}}$ post-hoc (ön-kayıtsız, sonuçlar görüldükten sonra eklenen protokol ya da ayrıştırma); $^{\mathrm{TS}}$ test kümesi açıldıktan sonra eklendi.}
+\end{table}

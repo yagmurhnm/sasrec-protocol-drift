@@ -1,0 +1,37 @@
+{
+  "run_id": "baseline_duman_s2020",
+  "varyant": "baseline",
+  "seed": "2020",
+  "etiket": "H02 duman yerel CPU 1 epoch",
+  "ebeveyn": null,
+  "hipotez": "H02",
+  "kuyruk": "h02-p2-split",
+  "asama": 1,
+  "kural": null,
+  "komut": [
+    "/Users/yagmurbetultugcu/Desktop/ostimtech/YZL516-YapayZeka/.venv/bin/python",
+    "scripts/h02_egit.py",
+    "--ws",
+    "/Users/yagmurbetultugcu/Desktop/ostimtech/YZL516-YapayZeka/yzmakaleuretimskill/deney_workspace/8-2-evaluation-protocol-effects-on-sasrec-reproducib",
+    "--protokol",
+    "P1",
+    "--seed",
+    "2020",
+    "--epochs",
+    "1",
+    "--ckpt-dir",
+    "/Users/yagmurbetultugcu/Desktop/ostimtech/YZL516-YapayZeka/yzmakaleuretimskill/deney_workspace/8-2-evaluation-protocol-effects-on-sasrec-reproducib/runs/baseline_duman_s2020/ckpt",
+    "--out-dir",
+    "/Users/yagmurbetultugcu/Desktop/ostimtech/YZL516-YapayZeka/yzmakaleuretimskill/deney_workspace/8-2-evaluation-protocol-effects-on-sasrec-reproducib/runs/baseline_duman_s2020"
+  ],
+  "cwd": "/Users/yagmurbetultugcu/Desktop/ostimtech/YZL516-YapayZeka/yzmakaleuretimskill/deney_workspace/8-2-evaluation-protocol-effects-on-sasrec-reproducib",
+  "baslangic": "2026-10-09T12:14:11",
+  "makine": "Yagmur-MacBook-Pro.local",
+  "kaynak_turu": "egitim",
+  "zorunlu_anahtar": [
+    "epoch_sure_sn"
+  ],
+  "python": "/Users/yagmurbetultugcu/Desktop/ostimtech/YZL516-YapayZeka/.venv/bin/python",
+  "platform": "macOS-26.6.2-arm64-arm-64bit",
+  "sarmalayici": "WS/scripts/kosum.py"
+}

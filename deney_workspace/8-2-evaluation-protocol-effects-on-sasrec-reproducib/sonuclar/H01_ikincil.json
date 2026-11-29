@@ -1,0 +1,305 @@
+{
+  "asama": "3",
+  "run_ids": {
+    "full_s42": "h01a3_full_s42",
+    "full_s1234": "h01a3_full_s1234",
+    "full_s2020": "h01a3_full_s2020",
+    "uni100_s42": "h01a3_uni100_s42",
+    "uni100_s1234": "h01a3_uni100_s1234",
+    "uni100_s2020": "h01a3_uni100_s2020",
+    "pop100_s42": "h01a3_pop100_s42",
+    "pop100_s1234": "h01a3_pop100_s1234",
+    "pop100_s2020": "h01a3_pop100_s2020"
+  },
+  "seed": {
+    "42": {
+      "full_val_ndcg@10": 0.1419,
+      "uni100_val_ndcg@10": 0.6088,
+      "pop100_val_ndcg@10": 0.4799,
+      "oran_uni100_full_val_ndcg@10": 4.2903,
+      "oran_pop100_full_val_ndcg@10": 3.382,
+      "full_val_hit@10": 0.2715,
+      "uni100_val_hit@10": 0.8166,
+      "pop100_val_hit@10": 0.7081,
+      "oran_uni100_full_val_hit@10": 3.0077,
+      "oran_pop100_full_val_hit@10": 2.6081,
+      "full_val_mrr@10": 0.1027,
+      "uni100_val_mrr@10": 0.5426,
+      "pop100_val_mrr@10": 0.408,
+      "oran_uni100_full_val_mrr@10": 5.2833,
+      "oran_pop100_full_val_mrr@10": 3.9727,
+      "kayma_uni100": {
+        "full_sira_gt500_ve_uni100_top10": 12,
+        "full_sira_gt500": 874,
+        "full_top10_degil_ve_uni100_top10": 3292,
+        "full_top10_ve_uni100_top10_degil": 0
+      },
+      "kayma_pop100": {
+        "full_sira_gt500_ve_pop100_top10": 1,
+        "full_sira_gt500": 874,
+        "full_top10_degil_ve_pop100_top10": 2637,
+        "full_top10_ve_pop100_top10_degil": 0
+      },
+      "alt_grup_full": {
+        "val_ndcg@10_gecmis_51_200": 0.147445,
+        "val_ndcg@10_gecmis_gt200": 0.094691,
+        "val_ndcg@10_gecmis_le50": 0.173674,
+        "val_ndcg@10_hedefpop_q1": 0.090211,
+        "val_ndcg@10_hedefpop_q2": 0.135681,
+        "val_ndcg@10_hedefpop_q3": 0.155298,
+        "val_ndcg@10_hedefpop_q4": 0.186406
+      },
+      "alt_grup_uni100": {
+        "val_ndcg@10_gecmis_51_200": 0.621808,
+        "val_ndcg@10_gecmis_gt200": 0.482479,
+        "val_ndcg@10_gecmis_le50": 0.695998,
+        "val_ndcg@10_hedefpop_q1": 0.501938,
+        "val_ndcg@10_hedefpop_q2": 0.601237,
+        "val_ndcg@10_hedefpop_q3": 0.644416,
+        "val_ndcg@10_hedefpop_q4": 0.687309
+      },
+      "alt_grup_pop100": {
+        "val_ndcg@10_gecmis_51_200": 0.493632,
+        "val_ndcg@10_gecmis_gt200": 0.393906,
+        "val_ndcg@10_gecmis_le50": 0.532281,
+        "val_ndcg@10_hedefpop_q1": 0.431613,
+        "val_ndcg@10_hedefpop_q2": 0.48277,
+        "val_ndcg@10_hedefpop_q3": 0.489907,
+        "val_ndcg@10_hedefpop_q4": 0.515001
+      },
+      "alt_grup_fark_uni100_eksi_full": {
+        "val_ndcg@10_gecmis_51_200": 0.474363,
+        "val_ndcg@10_gecmis_gt200": 0.387788,
+        "val_ndcg@10_gecmis_le50": 0.522324,
+        "val_ndcg@10_hedefpop_q1": 0.411727,
+        "val_ndcg@10_hedefpop_q2": 0.465556,
+        "val_ndcg@10_hedefpop_q3": 0.489118,
+        "val_ndcg@10_hedefpop_q4": 0.500903
+      },
+      "neg_tani_uni100": {
+        "neg_gecmiste_oran": 0.044003,
+        "kullanici_gecmiste_neg_var_oran": 0.825,
+        "neg_tekrar_oran": 0.013078,
+        "ort_aday_sayisi": 99.692
+      },
+      "alt_grup_fark_pop100_eksi_full": {
+        "val_ndcg@10_gecmis_51_200": 0.346187,
+        "val_ndcg@10_gecmis_gt200": 0.299215,
+        "val_ndcg@10_gecmis_le50": 0.358607,
+        "val_ndcg@10_hedefpop_q1": 0.341402,
+        "val_ndcg@10_hedefpop_q2": 0.347089,
+        "val_ndcg@10_hedefpop_q3": 0.334609,
+        "val_ndcg@10_hedefpop_q4": 0.328595
+      },
+      "neg_tani_pop100": {
+        "neg_gecmiste_oran": 0.133407,
+        "kullanici_gecmiste_neg_var_oran": 0.980795,
+        "neg_tekrar_oran": 0.038227,
+        "ort_aday_sayisi": 97.177
+      }
+    },
+    "1234": {
+      "full_val_ndcg@10": 0.144,
+      "uni100_val_ndcg@10": 0.6111,
+      "pop100_val_ndcg@10": 0.4837,
+      "oran_uni100_full_val_ndcg@10": 4.2438,
+      "oran_pop100_full_val_ndcg@10": 3.359,
+      "full_val_hit@10": 0.272,
+      "uni100_val_hit@10": 0.8197,
+      "pop100_val_hit@10": 0.7078,
+      "oran_uni100_full_val_hit@10": 3.0136,
+      "oran_pop100_full_val_hit@10": 2.6022,
+      "full_val_mrr@10": 0.1052,
+      "uni100_val_mrr@10": 0.5445,
+      "pop100_val_mrr@10": 0.4132,
+      "oran_uni100_full_val_mrr@10": 5.1759,
+      "oran_pop100_full_val_mrr@10": 3.9278,
+      "kayma_uni100": {
+        "full_sira_gt500_ve_uni100_top10": 14,
+        "full_sira_gt500": 866,
+        "full_top10_degil_ve_uni100_top10": 3308,
+        "full_top10_ve_uni100_top10_degil": 0
+      },
+      "kayma_pop100": {
+        "full_sira_gt500_ve_pop100_top10": 1,
+        "full_sira_gt500": 866,
+        "full_top10_degil_ve_pop100_top10": 2632,
+        "full_top10_ve_pop100_top10_degil": 0
+      },
+      "alt_grup_full": {
+        "val_ndcg@10_gecmis_51_200": 0.146971,
+        "val_ndcg@10_gecmis_gt200": 0.097049,
+        "val_ndcg@10_gecmis_le50": 0.178824,
+        "val_ndcg@10_hedefpop_q1": 0.091022,
+        "val_ndcg@10_hedefpop_q2": 0.137955,
+        "val_ndcg@10_hedefpop_q3": 0.159007,
+        "val_ndcg@10_hedefpop_q4": 0.187623
+      },
+      "alt_grup_uni100": {
+        "val_ndcg@10_gecmis_51_200": 0.627285,
+        "val_ndcg@10_gecmis_gt200": 0.482355,
+        "val_ndcg@10_gecmis_le50": 0.695728,
+        "val_ndcg@10_hedefpop_q1": 0.508063,
+        "val_ndcg@10_hedefpop_q2": 0.600089,
+        "val_ndcg@10_hedefpop_q3": 0.648718,
+        "val_ndcg@10_hedefpop_q4": 0.686994
+      },
+      "alt_grup_pop100": {
+        "val_ndcg@10_gecmis_51_200": 0.492484,
+        "val_ndcg@10_gecmis_gt200": 0.399952,
+        "val_ndcg@10_gecmis_le50": 0.541235,
+        "val_ndcg@10_hedefpop_q1": 0.435849,
+        "val_ndcg@10_hedefpop_q2": 0.486268,
+        "val_ndcg@10_hedefpop_q3": 0.496177,
+        "val_ndcg@10_hedefpop_q4": 0.516376
+      },
+      "alt_grup_fark_uni100_eksi_full": {
+        "val_ndcg@10_gecmis_51_200": 0.480314,
+        "val_ndcg@10_gecmis_gt200": 0.385306,
+        "val_ndcg@10_gecmis_le50": 0.516904,
+        "val_ndcg@10_hedefpop_q1": 0.417041,
+        "val_ndcg@10_hedefpop_q2": 0.462134,
+        "val_ndcg@10_hedefpop_q3": 0.489711,
+        "val_ndcg@10_hedefpop_q4": 0.499371
+      },
+      "neg_tani_uni100": {
+        "neg_gecmiste_oran": 0.044316,
+        "kullanici_gecmiste_neg_var_oran": 0.831954,
+        "neg_tekrar_oran": 0.01326,
+        "ort_aday_sayisi": 99.674
+      },
+      "alt_grup_fark_pop100_eksi_full": {
+        "val_ndcg@10_gecmis_51_200": 0.345513,
+        "val_ndcg@10_gecmis_gt200": 0.302903,
+        "val_ndcg@10_gecmis_le50": 0.362411,
+        "val_ndcg@10_hedefpop_q1": 0.344827,
+        "val_ndcg@10_hedefpop_q2": 0.348313,
+        "val_ndcg@10_hedefpop_q3": 0.33717,
+        "val_ndcg@10_hedefpop_q4": 0.328753
+      },
+      "neg_tani_pop100": {
+        "neg_gecmiste_oran": 0.132695,
+        "kullanici_gecmiste_neg_var_oran": 0.978477,
+        "neg_tekrar_oran": 0.038949,
+        "ort_aday_sayisi": 97.105
+      }
+    },
+    "2020": {
+      "full_val_ndcg@10": 0.142,
+      "uni100_val_ndcg@10": 0.6117,
+      "pop100_val_ndcg@10": 0.4859,
+      "oran_uni100_full_val_ndcg@10": 4.3077,
+      "oran_pop100_full_val_ndcg@10": 3.4218,
+      "full_val_hit@10": 0.2717,
+      "uni100_val_hit@10": 0.8202,
+      "pop100_val_hit@10": 0.7078,
+      "oran_uni100_full_val_hit@10": 3.0188,
+      "oran_pop100_full_val_hit@10": 2.6051,
+      "full_val_mrr@10": 0.1026,
+      "uni100_val_mrr@10": 0.5455,
+      "pop100_val_mrr@10": 0.4162,
+      "oran_uni100_full_val_mrr@10": 5.3168,
+      "oran_pop100_full_val_mrr@10": 4.0565,
+      "kayma_uni100": {
+        "full_sira_gt500_ve_uni100_top10": 10,
+        "full_sira_gt500": 881,
+        "full_top10_degil_ve_uni100_top10": 3313,
+        "full_top10_ve_uni100_top10_degil": 0
+      },
+      "kayma_pop100": {
+        "full_sira_gt500_ve_pop100_top10": 0,
+        "full_sira_gt500": 881,
+        "full_top10_degil_ve_pop100_top10": 2634,
+        "full_top10_ve_pop100_top10_degil": 0
+      },
+      "alt_grup_full": {
+        "val_ndcg@10_gecmis_51_200": 0.143379,
+        "val_ndcg@10_gecmis_gt200": 0.097428,
+        "val_ndcg@10_gecmis_le50": 0.177206,
+        "val_ndcg@10_hedefpop_q1": 0.08648,
+        "val_ndcg@10_hedefpop_q2": 0.135019,
+        "val_ndcg@10_hedefpop_q3": 0.163344,
+        "val_ndcg@10_hedefpop_q4": 0.18293
+      },
+      "alt_grup_uni100": {
+        "val_ndcg@10_gecmis_51_200": 0.628658,
+        "val_ndcg@10_gecmis_gt200": 0.486962,
+        "val_ndcg@10_gecmis_le50": 0.692167,
+        "val_ndcg@10_hedefpop_q1": 0.509528,
+        "val_ndcg@10_hedefpop_q2": 0.601515,
+        "val_ndcg@10_hedefpop_q3": 0.652828,
+        "val_ndcg@10_hedefpop_q4": 0.682714
+      },
+      "alt_grup_pop100": {
+        "val_ndcg@10_gecmis_51_200": 0.497696,
+        "val_ndcg@10_gecmis_gt200": 0.406134,
+        "val_ndcg@10_gecmis_le50": 0.536028,
+        "val_ndcg@10_hedefpop_q1": 0.438001,
+        "val_ndcg@10_hedefpop_q2": 0.489646,
+        "val_ndcg@10_hedefpop_q3": 0.504934,
+        "val_ndcg@10_hedefpop_q4": 0.511012
+      },
+      "alt_grup_fark_uni100_eksi_full": {
+        "val_ndcg@10_gecmis_51_200": 0.485279,
+        "val_ndcg@10_gecmis_gt200": 0.389534,
+        "val_ndcg@10_gecmis_le50": 0.514961,
+        "val_ndcg@10_hedefpop_q1": 0.423048,
+        "val_ndcg@10_hedefpop_q2": 0.466496,
+        "val_ndcg@10_hedefpop_q3": 0.489484,
+        "val_ndcg@10_hedefpop_q4": 0.499784
+      },
+      "neg_tani_uni100": {
+        "neg_gecmiste_oran": 0.044267,
+        "kullanici_gecmiste_neg_var_oran": 0.831291,
+        "neg_tekrar_oran": 0.013465,
+        "ort_aday_sayisi": 99.653
+      },
+      "alt_grup_fark_pop100_eksi_full": {
+        "val_ndcg@10_gecmis_51_200": 0.354317,
+        "val_ndcg@10_gecmis_gt200": 0.308706,
+        "val_ndcg@10_gecmis_le50": 0.358822,
+        "val_ndcg@10_hedefpop_q1": 0.351521,
+        "val_ndcg@10_hedefpop_q2": 0.354627,
+        "val_ndcg@10_hedefpop_q3": 0.34159,
+        "val_ndcg@10_hedefpop_q4": 0.328082
+      },
+      "neg_tani_pop100": {
+        "neg_gecmiste_oran": 0.13349,
+        "kullanici_gecmiste_neg_var_oran": 0.981623,
+        "neg_tekrar_oran": 0.038583,
+        "ort_aday_sayisi": 97.142
+      }
+    }
+  },
+  "ozet": {
+    "seed_sirasi_ndcg_full": [
+      "1234",
+      "2020",
+      "42"
+    ],
+    "seed_sirasi_ndcg_uni100": [
+      "2020",
+      "1234",
+      "42"
+    ],
+    "seed_sirasi_ndcg_pop100": [
+      "2020",
+      "1234",
+      "42"
+    ],
+    "seed_sirasi_full_uni100_ayni": false,
+    "seed_sirasi_full_pop100_ayni": false,
+    "oran_uni100_full_ndcg_seedler": [
+      4.2903,
+      4.2438,
+      4.3077
+    ],
+    "oran_uni100_full_ndcg_ort_degerlerin_orani": 4.2804,
+    "oran_pop100_full_ndcg_seedler": [
+      3.382,
+      3.359,
+      3.4218
+    ],
+    "oran_pop100_full_ndcg_ort_degerlerin_orani": 3.3875
+  }
+}
