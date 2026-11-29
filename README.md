@@ -1,8 +1,8 @@
 <div align="center">
 
-# Same Weights, Four Protocols
+# Same Weights, Four Different Results
 
-**Sensitivity of RecBole SASRec's NDCG@10 on MovieLens-1M to the evaluation protocol**
+**The measured effect of the evaluation protocol on SASRec in MovieLens-1M**
 
 **English** · [Türkçe](README.tr.md)
 
@@ -17,8 +17,8 @@
 This repository holds the code, configurations, pre-registration records, checkpoints and per-user results
 behind the manuscript
 
-> Y. B. Tuğcu, U. Asıl. *Same Weights, Four Protocols: Sensitivity of RecBole SASRec's NDCG@10 on MovieLens-1M
-> to the Evaluation Protocol.* Manuscript, not yet published.
+> Y. B. Tuğcu, U. Asıl. *Same Weights, Four Different Results: The Measured Effect of the Evaluation Protocol on
+> SASRec in MovieLens-1M.* Manuscript, not yet published.
 
 <p align="center">
   <img src="docs/figures/en/fig1_protocol_ladder.svg" width="100%"
@@ -41,11 +41,11 @@ the number about **87 times** as much as that model change does.
 | 1 | Same checkpoints, four protocols: test NDCG@10 | 0.1343 → 0.1808 → 0.4550 → 0.5780 | pre-registered¹ |
 | 2 | Pre-registered L = 50 → 200, full ranking, test | −0.0051 [−0.0074, −0.0028], seed-paired *p* = 0.073 | pre-registered, **killed** |
 | 3 | Protocol gap ÷ model change | 0.4437 / 0.0051 ≈ **87×** | derived |
-| 4 | Three independently trained arms, same protocol | differ by ≤ 0.0069 | pre-registered¹ |
-| 5 | Sign of L200 − L50 flips between full ranking and uni100 (test) | −0.0051 vs +0.0016 [−0.0008, +0.0040] | pre-registered |
+| 4 | Three trained arms (two training runs at L = 50, one at L = 200), same protocol | differ by ≤ 0.0069 | pre-registered¹ |
+| 5 | L200 − L50 loss under full ranking is no longer detectable under uni100 (test) | −0.0051 vs +0.0016 [−0.0008, +0.0040] | pre-registered |
 | 6 | Sampled/full ratio across user subgroups (uni100, validation) | ×3.18 to ×12.84 | exploratory |
 | 7 | Global temporal split (P2) vs leave-one-out (P1), test | −0.0436 [−0.0520, −0.0350]; mostly a population effect | pre-registered (full) |
-| 8 | RecBole stores timestamps as float32 | 98.4 % rounded; 32.7 % of users would get another validation target | measured |
+| 8 | RecBole stores timestamps as float32 (test-target shift reported earlier by Rogers et al., 2026; confirmed here) | 98.4 % rounded; 32.7 % of users would get another validation target | measured |
 
 ¹ Except the post-hoc history-masked protocol and the parent arm's uni100 value, which was measured before the
 hypothesis card was written (exploratory). Every row of the article tables carries its status; see
@@ -87,8 +87,8 @@ negatives) gives a still higher validation value on the same checkpoints: 0.6403
 
 The pre-registered hypothesis H03 expected L = 200 to *raise* validation NDCG@10 by +0.007 to +0.026
 (literature: Kang & McAuley 2018; Klenitskiy & Vasilev 2023). It fell by 0.0041 on validation and by 0.0051 on
-test, and the card's kill rule ended it. Under uni100 the same difference turns positive (+0.0016, interval
-includes 0), so the sign of a model comparison can depend on the protocol.
+test, and the card's kill rule ended it. Under uni100 the full-ranking loss is no longer detectable (+0.0016,
+interval includes 0), so a sampled protocol can hide a difference that full ranking shows.
 
 ### 3 · Inflation is not uniform across users
 
@@ -122,6 +122,13 @@ quality ([`tab_h02.tex`](makale_workspace/sasrec-protokol-etkisi/evidence/tables
 
 <details>
 <summary><b>float32 timestamps in RecBole 1.2.1</b></summary>
+
+The float32 cast was first reported by the community in RecBole issues
+[#1653](https://github.com/RUCAIBox/RecBole/issues/1653) (2023) and
+[#2204](https://github.com/RUCAIBox/RecBole/issues/2204) (2026), and Rogers et al. (2026, arXiv:2608.24079)
+reported that it changes the leave-one-out test target on MovieLens-1M for 1,190 users. We confirm this
+independently (1,191 users; the difference may come from the ordering of equal raw seconds) and extend the
+measurement to the validation target, which drives early stopping and checkpoint selection.
 
 | Measurement on MovieLens-1M | Value |
 |---|---|
@@ -164,8 +171,8 @@ Source: [`tab_ek_gru4rec.tex`](makale_workspace/sasrec-protokol-etkisi/evidence/
 <summary><b>Replication gate and failed attempts</b></summary>
 
 The parent checkpoints passed the replication gate before any hypothesis was run: validation NDCG@10
-0.1426 ± 0.0012, re-scored to 0.0000 difference from the recorded values on all three seeds; test 0.1343 lies
-inside the pre-fixed band [0.084, 0.1757] around the literature range 0.0910–0.1687
+0.1426 ± 0.0012, re-scored to 0.0000 difference from the recorded values on all three seeds, which lies inside
+the pre-fixed band [0.084, 0.1757] around the literature range 0.0910–0.1687
 ([`tab_replikasyon.tex`](makale_workspace/sasrec-protokol-etkisi/evidence/tables/tab_replikasyon.tex)).
 Failed or invalid attempts (H03 killed, a leaking earlier time-split evaluation, the unsupported H02 claim, a
 quarantined process error) are listed in
@@ -184,8 +191,9 @@ quarantined process error) are listed in
 Each card, its expected effect size and its stopping rules were written before the corresponding runs and sealed
 with sha256 digests in
 [`sonuclar/muhurlu/`](deney_workspace/8-2-evaluation-protocol-effects-on-sasrec-reproducib/sonuclar/muhurlu).
-The test set was opened once for the SASRec arms and a second time only for the P2 arm. All 138 stamped runs
-finished with exit code 0.
+The test set was opened once for the SASRec arms and a second time only for the P2 arm. The test lock was not
+fully closed for the parent arm: its full-ranking and uni100 test values were already known from the earlier
+study. All 138 stamped runs finished with exit code 0.
 
 ```bash
 python tools/verify_seals.py   # how many sealed digests match a file in this repository
@@ -285,8 +293,8 @@ Until the article is published, please cite the repository (GitHub's "Cite this 
 ```bibtex
 @misc{tugcu2026sameweights,
   author       = {Tuğcu, Yağmur Betül and Asıl, Ufuk},
-  title        = {Same Weights, Four Protocols: Sensitivity of {RecBole} {SASRec}'s {NDCG@10}
-                  on {MovieLens-1M} to the Evaluation Protocol},
+  title        = {Same Weights, Four Different Results: The Measured Effect of the Evaluation
+                  Protocol on {SASRec} in {MovieLens-1M}},
   year         = {2026},
   howpublished = {\url{https://github.com/yagmurhnm/sasrec-protocol-drift}},
   note         = {Code, configurations and results. Manuscript}
