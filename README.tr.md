@@ -168,9 +168,8 @@ Ebeveyn checkpoint'ler, hiçbir hipotez koşulmadan önce replikasyon kapısınd
 0.1426 ± 0.0012, yeniden puanlamada üç seed'de de kayıtlı değerden fark 0.0000; test değeri 0.1343, literatür
 aralığı 0.0910–0.1687 etrafında önceden sabitlenmiş [0.084, 0.1757] bandının içinde
 ([`tab_replikasyon.tex`](makale_workspace/sasrec-protokol-etkisi/evidence/tables/tab_replikasyon.tex)).
-Başarısız ya da geçersiz denemeler (öldürülen H03, sızıntılı eski bir zaman kesiti değerlendirmesi, desteklenmeyen
-H02 iddiası, karantinaya alınan bir süreç hatası)
-[`tab_basarisiz.tex`](makale_workspace/sasrec-protokol-etkisi/evidence/tables/tab_basarisiz.tex) dosyasında.
+Önceki keşifsel veya kapsam dışı bırakılan koşumlar (desteklenmeyen H03, sızıntılı eski bir zaman kesiti değerlendirmesi, desteklenmeyen H02 etki büyüklüğü iddiası ve kapsam dışı bırakılan bir ara kayıt)
+[`tab_basarisiz.tex`](makale_workspace/sasrec-protokol-etkisi/evidence/tables/tab_basarisiz.tex) dosyasında belgelenmiştir.
 </details>
 
 ## Ön-kayıt ve mühürler
