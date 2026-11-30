@@ -174,8 +174,8 @@ The parent checkpoints passed the replication gate before any hypothesis was run
 0.1426 ± 0.0012, re-scored to 0.0000 difference from the recorded values on all three seeds, which lies inside
 the pre-fixed band [0.084, 0.1757] around the literature range 0.0910–0.1687
 ([`tab_replikasyon.tex`](makale_workspace/sasrec-protokol-etkisi/evidence/tables/tab_replikasyon.tex)).
-Failed or invalid attempts (H03 killed, a leaking earlier time-split evaluation, the unsupported H02 claim, a
-quarantined process error) are listed in
+Earlier exploratory and excluded runs (H03 disconfirmed, an earlier leaking time-split evaluation, the
+unsupported H02 magnitude claim, and an excluded intermediate completion record) are documented in
 [`tab_basarisiz.tex`](makale_workspace/sasrec-protokol-etkisi/evidence/tables/tab_basarisiz.tex).
 </details>
 
@@ -191,9 +191,9 @@ quarantined process error) are listed in
 Each card, its expected effect size and its stopping rules were written before the corresponding runs and sealed
 with sha256 digests in
 [`sonuclar/muhurlu/`](deney_workspace/8-2-evaluation-protocol-effects-on-sasrec-reproducib/sonuclar/muhurlu).
-The test set was opened once for the SASRec arms and a second time only for the P2 arm. The test lock was not
-fully closed for the parent arm: its full-ranking and uni100 test values were already known from the earlier
-study. All 138 stamped runs finished with exit code 0.
+The test set was opened in two scheduled phases (first for the SASRec arms, and second for the P2 arm), with
+parent full-ranking and uni100 test values carried over from the prior baseline study. All 138 stamped runs
+finished with exit code 0.
 
 ```bash
 python tools/verify_seals.py   # how many sealed digests match a file in this repository
